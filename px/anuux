@@ -1,16 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE NOW",DONASI ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-#EXTINF:1 tvg-id="vidio-22599" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE NOW",[ 🟢 LIVE ] GALATASARAY VS ALTEKMA - TURKISH MEN'S VOLLEYBALL LEAGUE (20:25 WIB • 22/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-referrer=https://m.vidio.com
-#EXTVLCOPT:http-header=Referer: https://m.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
-https://maling.pl/dipidi2/n_22599.mpd
 #EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="UPCOMING",DONASI ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #EXTINF:1 tvg-id="vidio-6786" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] FINAL: INTER VS LAZIO - SUPERCOPPA ITALIANA 2026/27 (02:45 WIB • 23/12/2026)
@@ -53,16 +43,6 @@ https://maling.pl/dipidi2/n_22566.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
 https://maling.pl/dipidi2/n_22567.mpd
-#EXTINF:1 tvg-id="vidio-22207" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] PERSIB VS BHAYANGKARA LAMPUNG FC - BRI SUPER LEAGUE (19:00 WIB • 23/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-referrer=https://m.vidio.com
-#EXTVLCOPT:http-header=Referer: https://m.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
-https://maling.pl/dipidi2/n_22207.mpd
 #EXTINF:1 tvg-id="vidio-22935" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] HONG KONG EASTERN VS RYUKYU GOLDEN KINGS - EASL (19:00 WIB • 23/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -73,6 +53,16 @@ https://maling.pl/dipidi2/n_22207.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
 https://maling.pl/dipidi2/n_22935.mpd
+#EXTINF:1 tvg-id="vidio-22207" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] PERSIB VS BHAYANGKARA LAMPUNG FC - BRI SUPER LEAGUE (19:00 WIB • 23/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-referrer=https://m.vidio.com
+#EXTVLCOPT:http-header=Referer: https://m.vidio.com
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
+https://maling.pl/dipidi2/n_22207.mpd
 #EXTINF:1 tvg-id="vidio-22599" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] SULTANBEYLI BELEDIYE SPOR VS ZIRAAT BANKKART - TURKISH MEN'S VOLLEYBALL LEAGUE (19:55 WIB • 23/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -163,16 +153,6 @@ https://maling.pl/dipidi2/n_22207.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
 https://maling.pl/dipidi2/n_22599.mpd
-#EXTINF:1 tvg-id="vidio-22208" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] GARUDAYAKSA FC VS ISENMULANG KALTENG FC - BRI SUPER LEAGUE (18:52 WIB • 26/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-referrer=https://m.vidio.com
-#EXTVLCOPT:http-header=Referer: https://m.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
-https://maling.pl/dipidi2/n_22208.mpd
 #EXTINF:1 tvg-id="vidio-22204" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] PERSIJAP JEPARA VS PSM MAKASSAR - BRI SUPER LEAGUE (18:52 WIB • 26/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -183,6 +163,16 @@ https://maling.pl/dipidi2/n_22208.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
 https://maling.pl/dipidi2/n_22204.mpd
+#EXTINF:1 tvg-id="vidio-22208" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] GARUDAYAKSA FC VS ISENMULANG KALTENG FC - BRI SUPER LEAGUE (18:52 WIB • 26/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-referrer=https://m.vidio.com
+#EXTVLCOPT:http-header=Referer: https://m.vidio.com
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
+https://maling.pl/dipidi2/n_22208.mpd
 #EXTINF:1 tvg-id="vidio-22207" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] PSS SLEMAN VS PERSIJA - BRI SUPER LEAGUE (19:00 WIB • 26/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
