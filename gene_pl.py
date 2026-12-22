@@ -7,6 +7,9 @@ SOURCE_URL = "https://maling.pl/dipidi2/newpidioya_ck.m3u"
 OUTPUT_FOLDER = "px"
 OUTPUT_FILE = os.path.join(OUTPUT_FOLDER, "anuux")
 
+# Ubah nama siaran & tvg-name menjadi HURUF KAPITAL SEMUA
+UPPERCASE_NAMES = True
+
 # 1. Mapping Kategori (Kiri: nama asli di sumber, Kanan: nama baru)
 CATEGORY_MAP = {
     "JADWAL VIDIO": "UPCOMING",
@@ -16,6 +19,7 @@ CATEGORY_MAP = {
 # 2. Mapping Prefix / Awalan Nama Siaran
 PREFIX_MAP = {
     "[🔴LIVE]": "[ 🟢 LIVE ]",
+    "🔴 [Live]": "[ 🟢 LIVE ]",
     "⏳ [Upcoming]": "[ ⏳ BELUM MULAI ]",
 }
 
@@ -52,6 +56,11 @@ DONASI_URL = "https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4"
 # =====================================================
 
 
+def format_name_case(text: str) -> str:
+    """Mengubah teks ke huruf kapital semua jika UPPERCASE_NAMES aktif."""
+    return text.upper() if UPPERCASE_NAMES else text
+
+
 def get_attr(line: str, attr: str) -> str:
     """Mengambil nilai atribut dari baris #EXTINF."""
     match = re.search(rf'{attr}="([^"]*)"', line)
@@ -69,15 +78,18 @@ def set_attr(line: str, attr: str, value: str) -> str:
 
 
 def apply_text_replacements(text: str) -> str:
-    """Mengganti prefix dan nama siaran sesuai konfigurasi."""
+    """Mengganti prefix, nama siaran, lalu menyeragamkan kapitalisasi."""
     for old_prefix, new_prefix in PREFIX_MAP.items():
         if old_prefix in text:
             text = text.replace(old_prefix, new_prefix)
+        elif old_prefix.lower() in text.lower():
+            text = re.sub(re.escape(old_prefix), new_prefix, text, flags=re.IGNORECASE)
 
     for old_name, new_name in NAME_OVERRIDE.items():
         if old_name.lower() in text.lower():
             text = re.sub(re.escape(old_name), new_name, text, flags=re.IGNORECASE)
-    return text
+
+    return format_name_case(text)
 
 
 def resolve_logo(
@@ -109,9 +121,11 @@ def resolve_logo(
 
 def build_donasi_entry(group_title: str) -> str:
     """Membuat baris siaran Donasi ++ untuk ditaruh di awal kategori."""
+    donasi_label = format_name_case(DONASI_NAME)
+    group_label = format_name_case(group_title) if UPPERCASE_NAMES else group_title
     return (
-        f'#EXTINF:-1 tvg-id="" tvg-name="{DONASI_NAME}" '
-        f'tvg-logo="{DONASI_LOGO}" group-title="{group_title}",{DONASI_NAME}\n'
+        f'#EXTINF:-1 tvg-id="" tvg-name="{donasi_label}" '
+        f'tvg-logo="{DONASI_LOGO}" group-title="{group_label}",{donasi_label}\n'
         f'{DONASI_URL}\n'
     )
 
@@ -142,6 +156,7 @@ def parse_m3u(content: str) -> dict:
 
             if raw_group_key in category_lookup:
                 new_group = category_lookup[raw_group_key]
+                group_output = format_name_case(new_group) if UPPERCASE_NAMES else new_group
 
                 if "," in extinf_line:
                     meta, display_name = extinf_line.rsplit(",", 1)
@@ -164,7 +179,7 @@ def parse_m3u(content: str) -> dict:
                     new_group=new_group,
                 )
 
-                meta = set_attr(meta, "group-title", new_group)
+                meta = set_attr(meta, "group-title", group_output)
                 meta = set_attr(meta, "tvg-name", new_tvg_name)
                 if new_logo:
                     meta = set_attr(meta, "tvg-logo", new_logo)
