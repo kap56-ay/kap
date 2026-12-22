@@ -1,41 +1,43 @@
-name: Update pl
+name: Update Pl
 
 on:
-  repository_dispatch:
-    types: [update-m3u] # Dipicu oleh cron-job.org setiap 10 menit
-  workflow_dispatch:    # Tetap bisa klik Run workflow manual di GitHub
-
-concurrency:
-  group: update-m3u-playlist
-  cancel-in-progress: false # Antre rapi kalau ada trigger berdekatan
+  workflow_dispatch: # Cuma bisa di-run manual & ditembak cron-job.org
+  # schedule: # INI DIMATIIN DULU, BIAR GAK BENTROK
+  #   - cron: '*/15 * * * *'
 
 permissions:
   contents: write
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
+concurrency:
+  group: update-rama2
+  cancel-in-progress: false
 
+jobs:
+  update:
+    runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
-      - name: Install dependencies
+      - name: Install requests
         run: pip install requests
 
-      - name: Run script
+      - name: Jalankan upd.py
         run: python gene_pl.py
 
-      - name: Commit & Push perubahan
+      - name: Commit & Push hasil
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add px/anuux
-          git diff --staged --quiet || git commit -m "Auto update pl [cron-job.org]"
-          git pull --rebase --autostash origin main
-          git push
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add pl/rama2
+          git diff --cached --quiet && echo "Tidak ada perubahan, skip push" || git commit -m "Update pl otomatis"
+          git push || echo "Gagal push, mungkin tidak ada perubahan"
