@@ -30,7 +30,7 @@ NAME_OVERRIDE = {
 # - FORCE_DEFAULT_LOGO: True = semua siaran pakai DEFAULT_LOGO (kecuali kena override)
 #                       False = pakai logo asli, kecuali kena CATEGORY_LOGO / LOGO_OVERRIDE
 DEFAULT_LOGO = "https://defira.my.id/sett/ev-kecil.webp"
-FORCE_DEFAULT_LOGO = true
+FORCE_DEFAULT_LOGO = True
 
 # - CATEGORY_LOGO: ganti logo berdasarkan nama kategori BARU (atau nama asli)
 CATEGORY_LOGO = {
