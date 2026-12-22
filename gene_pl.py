@@ -26,6 +26,12 @@ CATEGORY_MAP = {
     "LIVE VIDEO": "LIVE NOW",
 }
 
+# Urutan kategori di file output (LIVE NOW di awal setelah Donasi ++)
+CATEGORY_ORDER = [
+    "LIVE NOW",
+    "UPCOMING",
+]
+
 # 2. Mapping Prefix / Awalan Nama Siaran
 PREFIX_MAP = {
     "[🔴LIVE]": "[ 🟢 LIVE ]",
@@ -254,6 +260,26 @@ def build_donasi_entry(group_title: str) -> str:
     )
 
 
+def get_ordered_groups() -> list[str]:
+    mapped_groups = list(dict.fromkeys(CATEGORY_MAP.values()))
+    ordered = []
+    seen = set()
+
+    for group in CATEGORY_ORDER:
+        key = group.strip().upper()
+        for mapped in mapped_groups:
+            if mapped.strip().upper() == key and mapped not in seen:
+                ordered.append(mapped)
+                seen.add(mapped)
+
+    for mapped in mapped_groups:
+        if mapped not in seen:
+            ordered.append(mapped)
+            seen.add(mapped)
+
+    return ordered
+
+
 def parse_m3u(content: str) -> tuple[dict, dict]:
     tz = timezone(timedelta(hours=TIMEZONE_OFFSET_HOURS))
     now_tz = datetime.now(tz)
@@ -265,7 +291,7 @@ def parse_m3u(content: str) -> tuple[dict, dict]:
 
     lines = [line.strip() for line in content.splitlines() if line.strip()]
     category_lookup = {k.strip().upper(): v for k, v in CATEGORY_MAP.items()}
-    grouped_entries = {new_name: [] for new_name in CATEGORY_MAP.values()}
+    grouped_entries = {new_name: [] for new_name in dict.fromkeys(CATEGORY_MAP.values())}
 
     i = 0
     while i < len(lines):
@@ -355,7 +381,7 @@ def main():
     output_lines = ["#EXTM3U\n"]
     total_channels = 0
 
-    for new_group in CATEGORY_MAP.values():
+    for new_group in get_ordered_groups():
         output_lines.append(build_donasi_entry(new_group))
 
         entries = grouped.get(new_group, [])
