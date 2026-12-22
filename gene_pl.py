@@ -15,7 +15,7 @@ CATEGORY_MAP = {
 
 # 2. Mapping Prefix / Awalan Nama Siaran
 PREFIX_MAP = {
-    "[🔴LIVE]": "[🔴 LIVE ]",
+    "[🔴LIVE]": "[🟢 LIVE ]",
     "⏳ [Upcoming]": "⏳ [ SEGERA ]",
 }
 
