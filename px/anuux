@@ -110,7 +110,7 @@ https://maling.pl/dipidi2/n_6786.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+https://maling.pl/dipidi2/n_205.mpd
 #EXTINF:1 tvg-id="vidio-22566" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] NAGASAKI VELCA VS TAIPEI FUBON BRAVE - EASL (17:00 WIB • 23/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -152,6 +152,16 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 #EXTINF:1 tvg-id="vidio-22599" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] SULTANBEYLI BELEDIYE SPOR VS ZIRAAT BANKKART - TURKISH MEN'S VOLLEYBALL LEAGUE (19:55 WIB • 23/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-referrer=https://m.vidio.com
+#EXTVLCOPT:http-header=Referer: https://m.vidio.com
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/ckstore.php
+https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+#EXTINF:1 tvg-id="vidio-17139" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] FINAL: AL-AHLI VS AL-NASSR - SAUDI SUPER CUP (22:55 WIB • 23/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-referrer=https://m.vidio.com
