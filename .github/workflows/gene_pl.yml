@@ -1,0 +1,36 @@
+name: Update PL
+
+on:
+  schedule:
+    - cron: "0 * * * *" # Jalan otomatis setiap 1 jam
+  workflow_dispatch:    # Bisa dijalankan manual dari tab Actions
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run script
+        run: python gene_pl.py
+
+      - name: Commit & Push perubahan
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add playlist/vidio.m3u
+          git diff --staged --quiet || git commit -m "Auto update pl"
+          git push
