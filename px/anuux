@@ -1,16 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE NOW",DONASI ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-#EXTINF:1 tvg-id="vidio-23035" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE NOW",[ 🟢 LIVE ] MEGABOX ONDULATI DEL SAVIO VALLEFOGLIA VS SAVINO DEL BENE SCANDICCI - COPPA ITALIA WOMEN'S VOLLEYBALL (02:25 WIB • 24/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-referrer=https://m.vidio.com
-#EXTVLCOPT:http-header=Referer: https://m.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/23035.drm
-https://maling.pl/dipidi2/23035.mpd
 #EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="UPCOMING",DONASI ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #EXTINF:1 tvg-id="vidio-22207" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] BORNEO FC SAMARINDA VS AREMA FC - BRI SUPER LEAGUE (15:30 WIB • 24/12/2026)
