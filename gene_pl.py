@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 # ==================== KONFIGURASI ====================
-SOURCE_URL = "https://maling.pl/dipidi2/newpidioya_ck.m3u"
+SOURCE_URL = "https://maling.pl/dipidi2/all.m3u"
 OUTPUT_FOLDER = "px"
 OUTPUT_FILE = os.path.join(OUTPUT_FOLDER, "anuux")
 
