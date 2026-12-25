@@ -1,25 +1,12 @@
 #EXTM3U
-# LIVE CHANNELS COUNT: 11
+# LIVE CHANNELS COUNT: 7
 # UPCOMING CHANNELS COUNT: 0
-# TOTAL CHANNELS COUNT: 11
-# LIVE EVENTS: 3
+# TOTAL CHANNELS COUNT: 7
+# LIVE EVENTS: 2
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 26-12-2026 04:58:11 WIB
+# LAST UPDATED: 26-12-2026 05:31:45 WIB
 # WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
-#EXTINF:-1 tvg-id="22872" tvg-name="Boston Celtics vs Miami Heat" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3422%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3435%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Boston Celtics vs Miami Heat - LiveXo HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63398/load-playlist?
-#EXTINF:-1 tvg-id="22872" tvg-name="Boston Celtics vs Miami Heat" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3422%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3435%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Boston Celtics vs Miami Heat - LiveXo NBA
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63399/load-playlist?
-#EXTINF:-1 tvg-id="22872" tvg-name="Boston Celtics vs Miami Heat" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3422%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3435%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Boston Celtics vs Miami Heat - HD QUALITY
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63400/load-playlist?
-#EXTINF:-1 tvg-id="22872" tvg-name="Boston Celtics vs Miami Heat" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3422%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3435%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Boston Celtics vs Miami Heat - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/CCCC.m3u8|Origin=http://www.fawanews.sc
 #EXTINF:-1 tvg-id="22880" tvg-name="Denver Broncos vs Buffalo Bills" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4418%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4414%2Fimage" group-title="LIVEXO - NFL",[🔴 LIVE] Denver Broncos vs Buffalo Bills - TSN SPORTS 1 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
@@ -54,8 +41,6 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 #EXTINF:-1 tvg-id="28" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3428%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3417%2Fimage" group-title="Basketball",[🔴 LIVE] Golden State Warriors vs Denver Nuggets - 26/12/2026 03:30 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="14" tvg-logo="https://iili.io/qwfZeOQ.png" group-title="Boxing",[🔴 LIVE] WWE - 26/12/2026 01:00 WIB | SK LIVE AQ
-https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/smack.m3u8
 #EXTINF:-1 tvg-id="1089" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg" group-title="Boxing",[🟡 UPCOMING] Smack Down - 26/12/2026 07:00 WIB | SD SERVER
 #EXTVLCOPT:http-referrer=https://26hrwgorfcmh.windows-devs.top/
 https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?
@@ -268,8 +253,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/
 #EXTINF:-1 tvg-id="750" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Tottenham vs Bournemouth - 26/12/2026 22:00 WIB | SKY SPORTS EPL - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0mpd
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-#EXTINF:-1 tvg-id="750" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Tottenham vs Bournemouth - 26/12/2026 22:00 WIB | BeIN Arabic HD
-https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 #EXTINF:-1 tvg-id="16166" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Hull City vs Liverpool FC - 27/12/2026 00:30 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-id="752" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Hull vs Liverpool - 27/12/2026 00:30 WIB | SKY SPORTS EPL - FHD
