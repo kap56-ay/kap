@@ -1,4 +1,4 @@
-name: Fetch IPTV pxx1
+name: Fetch IPTV Playlists
 
 on:
   schedule:
@@ -15,12 +15,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch pxx1 with custom User-Agent
+      - name: Fetch playlists with custom User-Agent
         env:
-          pxx1_JSON: ${{ secrets.pxx1_JSON }}
+          PLAYLISTS_JSON: ${{ secrets.PLAYLISTS_JSON }}
         run: |
           set -euo pipefail
-          mkdir -p pxx1
+          mkdir -p playlists
 
           python3 - <<'PY'
 import json
@@ -40,7 +40,7 @@ default_entries = [
     ("event-8-fctv", "https://tvplay.my.id/tvku/event9/index.php?key=9RJQB2"),
 ]
 
-raw_json = os.environ.get("pxx1_JSON", "").strip()
+raw_json = os.environ.get("PLAYLISTS_JSON", "").strip()
 if raw_json:
     data = json.loads(raw_json)
     entries = [(item["name"], item["url"]) for item in data]
@@ -49,15 +49,15 @@ else:
 
 failed = 0
 for name, url in entries:
-    tmp_path = os.path.join("pxx1", f"{name}.tmp")
-    out_path = os.path.join("pxx1", f"{name}")
+    tmp_path = os.path.join("playlists", f"{name}.tmp.m3u")
+    out_path = os.path.join("playlists", f"{name}.m3u")
     print(f"Fetching {name}...")
 
     ok = False
     for attempt in range(1, 4):
         cmd = [
             "curl", "-fsSL",
-            "--max-time", "30",fplaylist
+            "--max-time", "30",
             "-A", "okhttp/4.11.0",
             "-H", "Accept: */*",
             "-H", "Connection: keep-alive",
@@ -99,10 +99,10 @@ PY
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pxx1/*
+          git add playlists/*.m3u
           if git diff --staged --quiet; then
-            echo "Tidak ada perubahan pl."
+            echo "Tidak ada perubahan playlist."
           else
-            git commit -m "chore: update IPTV pxx1"
+            git commit -m "chore: update IPTV playlists"
             git push
           fi
