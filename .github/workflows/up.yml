@@ -1,0 +1,96 @@
+name: Fetch IPTV Playlists
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch playlists with custom User-Agent
+        env:
+          PLAYLISTS_JSON: ${{ secrets.PLAYLISTS_JSON }}
+        run: |
+          set -euo pipefail
+          mkdir -p playlists
+
+          if [ -n "${PLAYLISTS_JSON:-}" ]; then
+            mapfile -t ENTRIES < <(
+              PLAYLISTS_JSON="$PLAYLISTS_JSON" python3 - <<'PY'
+import json, os
+data = json.loads(os.environ["PLAYLISTS_JSON"])
+for item in data:
+    print(f"{item['name']}\t{item['url']}")
+PY
+            )
+          else
+            ENTRIES=(
+              $'event-1\thttps://tvplay.my.id/tvku/event1/index.php?key=PZ7SJB'
+              $'event-2-obiram\thttps://tvplay.my.id/tvku/event2-tes/index.php?key=D4UNEC'
+              $'event-3-kicko\thttps://tvplay.my.id/tvku/event3/index.php?key=2GQHN9'
+              $'event-4-madplay\thttps://tvplay.my.id/tvku/event4/index.php?key=VBWECS'
+              $'event-5-superabit\thttps://tvplay.my.id/tvku/event6/index.php?key=C9C36Y'
+              $'event-6-camel-kilat-beesport\thttps://tvplay.my.id/tvku/event7/index.php?key=YJP3TZ'
+              $'event-7-rkda\thttps://tvplay.my.id/tvku/event8/index.php?key=C7CERE'
+              $'event-8-fctv\thttps://tvplay.my.id/tvku/event9/index.php?key=9RJQB2'
+            )
+          fi
+
+          FAILED=0
+          for entry in "${ENTRIES[@]}"; do
+            NAME="${entry%%$'\t'*}"
+            URL="${entry#*$'\t'}"
+            TMP_FILE="playlists/${NAME}.tmp.m3u"
+            OUT_FILE="playlists/${NAME}.m3u"
+
+            echo "Fetching ${NAME}..."
+            if ! curl -fsSL \
+              --max-time 30 \
+              --retry 3 \
+              --retry-delay 5 \
+              -A "okhttp/4.11.0" \
+              -H "Accept: */*" \
+              -H "Connection: keep-alive" \
+              "$URL" -o "$TMP_FILE"; then
+              echo "GAGAL fetch: ${NAME}"
+              rm -f "$TMP_FILE"
+              FAILED=1
+              continue
+            fi
+
+            if ! grep -q "#EXTM3U" "$TMP_FILE"; then
+              echo "INVALID M3U: ${NAME}"
+              head -n 10 "$TMP_FILE" || true
+              rm -f "$TMP_FILE"
+              FAILED=1
+              continue
+            fi
+
+            mv "$TMP_FILE" "$OUT_FILE"
+            echo "OK: ${OUT_FILE}"
+          done
+
+          if [ "$FAILED" -ne 0 ]; then
+            echo "Sebagian playlist gagal diperbarui; file lama dipertahankan."
+            exit 1
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlists/*.m3u
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan playlist."
+          else
+            git commit -m "chore: update IPTV playlists"
+            git push
+          fi
