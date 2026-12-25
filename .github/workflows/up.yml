@@ -15,85 +15,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch playlists with custom User-Agent
+      - name: Fetch playlists
         env:
           PLAYLISTS_JSON: ${{ secrets.PLAYLISTS_JSON }}
-        run: |
-          set -euo pipefail
-          mkdir -p playlists
-
-          python3 - <<'PY'
-import json
-import os
-import subprocess
-import sys
-import time
-
-default_entries = [
-    ("event-1", "https://tvplay.my.id/tvku/event1/index.php?key=PZ7SJB"),
-    ("event-2-obiram", "https://tvplay.my.id/tvku/event2-tes/index.php?key=D4UNEC"),
-    ("event-3-kicko", "https://tvplay.my.id/tvku/event3/index.php?key=2GQHN9"),
-    ("event-4-madplay", "https://tvplay.my.id/tvku/event4/index.php?key=VBWECS"),
-    ("event-5-superabit", "https://tvplay.my.id/tvku/event6/index.php?key=C9C36Y"),
-    ("event-6-camel-kilat-beesport", "https://tvplay.my.id/tvku/event7/index.php?key=YJP3TZ"),
-    ("event-7-rkda", "https://tvplay.my.id/tvku/event8/index.php?key=C7CERE"),
-    ("event-8-fctv", "https://tvplay.my.id/tvku/event9/index.php?key=9RJQB2"),
-]
-
-raw_json = os.environ.get("PLAYLISTS_JSON", "").strip()
-if raw_json:
-    data = json.loads(raw_json)
-    entries = [(item["name"], item["url"]) for item in data]
-else:
-    entries = default_entries
-
-failed = 0
-for name, url in entries:
-    tmp_path = os.path.join("playlists", f"{name}.tmp.m3u")
-    out_path = os.path.join("playlists", f"{name}.m3u")
-    print(f"Fetching {name}...")
-
-    ok = False
-    for attempt in range(1, 4):
-        cmd = [
-            "curl", "-fsSL",
-            "--max-time", "30",
-            "-A", "okhttp/4.11.0",
-            "-H", "Accept: */*",
-            "-H", "Connection: keep-alive",
-            url, "-o", tmp_path,
-        ]
-        res = subprocess.run(cmd)
-        if res.returncode == 0:
-            ok = True
-            break
-        if os.path.exists(tmp_path):
-            os.remove(tmp_path)
-        if attempt < 3:
-            time.sleep(5)
-
-    if not ok:
-        print(f"GAGAL fetch: {name}")
-        failed = 1
-        continue
-
-    with open(tmp_path, "r", encoding="utf-8", errors="replace") as f:
-        content = f.read(4096)
-
-    if "#EXTM3U" not in content:
-        print(f"INVALID M3U: {name}")
-        print(content[:400])
-        os.remove(tmp_path)
-        failed = 1
-        continue
-
-    os.replace(tmp_path, out_path)
-    print(f"OK: {out_path}")
-
-if failed:
-    print("Sebagian playlist gagal diperbarui; file lama dipertahankan.")
-    sys.exit(1)
-PY
+        run: python3 ft_pl.py
 
       - name: Commit and push if changed
         run: |
