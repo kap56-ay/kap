@@ -60,12 +60,12 @@ def fetch_one(name, url, out_path):
 
 
 def main():
-    os.makedirs("playlists", exist_ok=True)
+    os.makedirs("plx", exist_ok=True)
     entries = load_entries()
     failed = 0
 
     for name, url in entries:
-        out_path = os.path.join("playlists", f"{name}.m3u")
+        out_path = os.path.join("plx", f"{name}.txt")
         print(f"Fetching {name}...")
         if not fetch_one(name, url, out_path):
             failed = 1
