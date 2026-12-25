@@ -1,10 +1,10 @@
 #EXTM3U
-# LIVE CHANNELS COUNT: 4
+# LIVE CHANNELS COUNT: 11
 # UPCOMING CHANNELS COUNT: 0
-# TOTAL CHANNELS COUNT: 4
-# LIVE EVENTS: 1
+# TOTAL CHANNELS COUNT: 11
+# LIVE EVENTS: 3
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 26-12-2026 04:00:45 WIB
+# LAST UPDATED: 26-12-2026 04:58:11 WIB
 # WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
 #EXTINF:-1 tvg-id="22872" tvg-name="Boston Celtics vs Miami Heat" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3422%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3435%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Boston Celtics vs Miami Heat - LiveXo HD
@@ -20,6 +20,42 @@ https://chatgpt.hereisman.net/playlist/63400/load-playlist?
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/CCCC.m3u8|Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-id="22880" tvg-name="Denver Broncos vs Buffalo Bills" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4418%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4414%2Fimage" group-title="LIVEXO - NFL",[🔴 LIVE] Denver Broncos vs Buffalo Bills - TSN SPORTS 1 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="22880" tvg-name="Denver Broncos vs Buffalo Bills" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4418%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4414%2Fimage" group-title="LIVEXO - NFL",[🔴 LIVE] Denver Broncos vs Buffalo Bills - TSN SPORTS 3 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#EXTINF:-1 tvg-id="22880" tvg-name="Denver Broncos vs Buffalo Bills" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4418%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4414%2Fimage" group-title="LIVEXO - NFL",[🔴 LIVE] Denver Broncos vs Buffalo Bills - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.59/hls/L000.m3u8|Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-id="22873" tvg-name="Los Angeles Lakers vs Philadelphia 76ers" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3427%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3420%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Los Angeles Lakers vs Philadelphia 76ers - TSN SPORTS 4 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#EXTINF:-1 tvg-id="22873" tvg-name="Los Angeles Lakers vs Philadelphia 76ers" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3427%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3420%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Los Angeles Lakers vs Philadelphia 76ers - TSN SPORTS 5 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 tvg-id="22873" tvg-name="Los Angeles Lakers vs Philadelphia 76ers" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3427%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3420%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Los Angeles Lakers vs Philadelphia 76ers - NOVA SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="22873" tvg-name="Los Angeles Lakers vs Philadelphia 76ers" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3427%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3420%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Los Angeles Lakers vs Philadelphia 76ers - ESPN DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-id="28" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3428%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3417%2Fimage" group-title="Basketball",[🔴 LIVE] Golden State Warriors vs Denver Nuggets - 26/12/2026 03:30 WIB | SK LIVE
+https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-id="14" tvg-logo="https://iili.io/qwfZeOQ.png" group-title="Boxing",[🔴 LIVE] WWE - 26/12/2026 01:00 WIB | SK LIVE AQ
+https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/smack.m3u8
 #EXTINF:-1 tvg-id="1089" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg" group-title="Boxing",[🟡 UPCOMING] Smack Down - 26/12/2026 07:00 WIB | SD SERVER
 #EXTVLCOPT:http-referrer=https://26hrwgorfcmh.windows-devs.top/
 https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?
@@ -47,6 +83,12 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🟡 UPCOMING] AUS vs NZ - 26/12/2026 06:30 WIB | TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/150.0.0.0+Safari/537.36+Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🟡 UPCOMING] AUS vs NZ - 26/12/2026 06:30 WIB | PTV SPORTS - AQ
 https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🟡 UPCOMING] Australia vs New Zealand - 26/12/2026 06:30 WIB | TNT SPORTS - AQ
@@ -114,6 +156,12 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-id="16187" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187758%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187761%2Fimage" group-title="Cricket",[🟡 UPCOMING] Sydney Thunder vs Melbourne Renegades - 27/12/2026 15:15 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="11" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187765%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187756%2Fimage" group-title="Cricket",[🟡 UPCOMING] IND vs SL - 27/12/2026 20:30 WIB | TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/150.0.0.0+Safari/537.36+Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-id="11" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187765%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187756%2Fimage" group-title="Cricket",[🟡 UPCOMING] IND vs SL - 27/12/2026 20:30 WIB | WILLOW SPORTS - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
@@ -125,8 +173,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-id="16183" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23400%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F47674%2Fimage" group-title="FOOTBALL - AFC Champions League Elite",[🟡 UPCOMING] Al-Nassr vs Al Wasl - 27/12/2026 23:00 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-id="24" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4430%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4387%2Fimage" group-title="FOOTBALL - American Football",[🔴 LIVE] Seattle Seahawks vs Los Angeles Rams - 26/12/2026 01:15 WIB | SK LIVE
-https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-id="1005" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F5%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F6%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Bolton vs Burnley - 26/12/2026 19:30 WIB | CBS GOLAZO AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
@@ -196,6 +242,12 @@ https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tear
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/149.0.0.0+Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 tvg-id="747" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Everton vs Sunderland - 26/12/2026 22:00 WIB | TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/150.0.0.0+Safari/537.36+Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-id="16162" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Everton vs Sunderland - 26/12/2026 22:00 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-id="751" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F43%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F30%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Fulham vs Brighton - 26/12/2026 22:00 WIB | SKY SPORT EPL - FHD
@@ -216,6 +268,8 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/
 #EXTINF:-1 tvg-id="750" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Tottenham vs Bournemouth - 26/12/2026 22:00 WIB | SKY SPORTS EPL - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0mpd
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
+#EXTINF:-1 tvg-id="750" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Tottenham vs Bournemouth - 26/12/2026 22:00 WIB | BeIN Arabic HD
+https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 #EXTINF:-1 tvg-id="16166" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Hull City vs Liverpool FC - 27/12/2026 00:30 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-id="752" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Hull vs Liverpool - 27/12/2026 00:30 WIB | SKY SPORTS EPL - FHD
