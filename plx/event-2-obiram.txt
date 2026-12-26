@@ -1,11 +1,11 @@
 #EXTM3U
-# LIVE CHANNELS COUNT: 44
+# LIVE CHANNELS COUNT: 47
 # UPCOMING CHANNELS COUNT: 0
-# TOTAL CHANNELS COUNT: 44
+# TOTAL CHANNELS COUNT: 47
 # LIVE EVENTS: 15
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 26-12-2026 22:00:48 WIB
-# WEB CACHE: MISS | API CACHE: HIT
+# LAST UPDATED: 26-12-2026 22:15:41 WIB
+# WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
 #EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -33,6 +33,8 @@ http://193.47.62.41/hls/FRFRFRa.m3u8|Origin=http://www.fawanews.sc
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-id="22810" tvg-name="D3 T20 Trophy" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w%26s%3D10&away=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w%26s%3D10" group-title="LIVEXO - D3 T20 TROPHY",[🔴 LIVE] D3 T20 Trophy - T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-id="22810" tvg-name="D3 T20 Trophy" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w%26s%3D10&away=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w%26s%3D10" group-title="LIVEXO - D3 T20 TROPHY",[🔴 LIVE] D3 T20 Trophy - T SPORTS SD
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 tvg-id="22847" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F32%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F50%2Fimage" group-title="LIVEXO - PREMIER LEAGUE",[🔴 LIVE] Ipswich Town vs Brentford - FUBO SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2
@@ -71,6 +73,11 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ybshfot6my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2d3233004eae0b1f37014361c91e3fab:913d93a33feea22e91a67f2561540cf1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0yj34fcf1z/out/v1/9ce3b61d85554af1b728b379a7c380b8/cenc.mpd
+#EXTINF:-1 tvg-id="22856" tvg-name="Blackburn Rovers vs Birmingham City" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F46%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F9%2Fimage" group-title="LIVEXO - CHAMPIONSHIP",[🔴 LIVE] Blackburn Rovers vs Birmingham City - beIN ENGLISH FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-id="22856" tvg-name="Blackburn Rovers vs Birmingham City" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F46%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F9%2Fimage" group-title="LIVEXO - CHAMPIONSHIP",[🔴 LIVE] Blackburn Rovers vs Birmingham City - LiveXo HD
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563768_gqzm.m3u8?auth_key=1798297737-0-0-84eebb92fb0e82e68b15873006a65b3d&token=5cc4ff650df5d4f7&device=4&platform=rrty
 #EXTINF:-1 tvg-id="22856" tvg-name="Blackburn Rovers vs Birmingham City" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F46%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F9%2Fimage" group-title="LIVEXO - CHAMPIONSHIP",[🔴 LIVE] Blackburn Rovers vs Birmingham City - LOW QUALITY
@@ -133,7 +140,10 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mcj4sjuqjr/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/KFFF.m3u8|Origin=http://www.fawanews.sc
-#EXTINF:-1 tvg-id="22894" tvg-name="Leicester City vs AFC Wimbledon" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F31%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23957%2Fimage" group-title="LIVEXO - LEAGUE ONE",[🔴 LIVE] Leicester City vs AFC Wimbledon - LiveXo HD
+#EXTINF:-1 tvg-id="22894" tvg-name="Leicester City vs AFC Wimbledon" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F31%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23957%2Fimage" group-title="LIVEXO - LEAGUE ONE",[🔴 LIVE] Leicester City vs AFC Wimbledon - HD QUALITY
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live1.zelvarmediatransit.com/live/channel23/playlist.m3u8?wsSecret=dc824d6dcff6dc9e916a574d3a545882&wsABSTime=1798315422
+#EXTINF:-1 tvg-id="22894" tvg-name="Leicester City vs AFC Wimbledon" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F31%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23957%2Fimage" group-title="LIVEXO - LEAGUE ONE",[🔴 LIVE] Leicester City vs AFC Wimbledon - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D888AAAA.m3u8|Origin=http://www.fawanews.sc
