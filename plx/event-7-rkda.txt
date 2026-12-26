@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fhull-city.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fliverpool.png" group-title="RKDA Live Events",🔴 ( LIVE ) Hull City vs Liverpool - 27/12/2026 00:30
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=jrh7N0jl3mEquVdTUAguPgYbo6QL0atyy7TT64GKn04zaN9_CIUum-pP98gDYqc_2qvSioDDkbMvQO1TVbghCTCHcl6akA0yHwLDta16lYTHNvzwg3nY7rjwOlDnnAZOSeVdHsP_JR8nNF-wUaNQjIEFtu7g9QxO7b4RfJxNzkI
 #EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fnewcastle-united.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fmanchester-city.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Newcastle United vs Manchester City - 27/12/2026 03:00
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -14,60 +6,80 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=jrh7N0jl3m
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=jrh7N0jl3mEquVdTUAguPgYbo6QL0atyy7TT64GKn04zaN9_CIUum-pP98gDYqc_2qvSioDDkbMvQO1TVbghCTCHcl6akA0yHwLDta16lYTHNvzwg3nY7rjwOlDnnAZOSeVdHsP_JR8nNF-wUaNQjIEFtu7g9QxO7b4RfJxNzkI
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=4DVKiRpQKnvVeNuOKzAwKZOZ2x64V1wxoeThJLsZPK6VZVk1vlpYJz6DHnlgR6gdiNcQWFgVglyMscPum7kYY-zEJvzI0Glz0o9GB-L1CpXGJK5eKRdUSnQwyJYFEDWT1h7g3kmOJwtT2jVf6QHLRg1yO0654QiUsYALY6CD4NQ
 #EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fbhayangkara-surabaya-utd.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpersik-kediri.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Bhayangkara vs Persik Kediri - 27/12/2026 15:30
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=0bd9ba67b7ac&token=0QKQyvPnKv5LrAvlD9F9fNrmu5DupNrYF_OpWpt6twvwBth265UZtMp3W-JAvu5rxcrCI3QFTkuuE5G0SeiffYluUVi7z32kbvtLJNo61PE8DbN-QzzVgHthn9wO0LudVtCfq5fwd0D-gIVz7hIi-dYd586uzIE1vvDTdChj9KE
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=987a763d5209&token=ph2Uy6EHTt4ccbgrOzxf4u6WsSpRTmrGdKFjdcLoGIhThjZTrMh8cFCRuXGvGZq-TfvJcsaWLeTOLzr69xHbbz0AIzQG_3KQxAK5B-OppnViT8fG05ZVaEXPN8HJbTPKJUqy4rkGuViUcGxWvmvbhxnaakcd7vAY7VrV8l5hK1o
 #EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpersib.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpsim-yogyakarta.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Persib vs PSIM Yogyakarta - 27/12/2026 19:00
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=6dc863400874&token=j7xnxDidM6Hrf_1uJk55TNF-o5DokLqnHu1QQGBrQpB8yvGvp-vVRB_v1n6JoXFNAg8LmFyTRI1XDkN5JZqLcz2coOt_Eusj2s0So_wHodOdn7EbfVaVZgCZTr49xXMMXAOelny_zcVXP1hldti5Cn6sHbPQjxNt7IxC4Oakyvk
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fcoventry-city.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fchelsea.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Coventry City vs Chelsea - 27/12/2026 21:00
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=72fc54eb097b&token=S6hhguSj-QCipn6dKHr3FCsBLJIaojJSjfvIFjuBnNe1l-x2VT_V3yovQkDEyt-WrOGU_9Jf9rB0c2I1HXl-M9WN65fIMmtuB8LTRki0l7ynMMkiD2B4JVvUKQvRdu_DDVF7kGL3nf1xDsG2oW23nw6VaNvIGQbhEOZtKezdnXU
+#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fcoventry-city.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fchelsea.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Coventry City vs Chelsea - 27/12/2026 21:00
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fsaudi-arabia%2Flogos%2Fal-nasr.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Funited-arab-emirates%2Flogos%2Fal-wasl.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Al Nassr vs Al Wasl - 27/12/2026 23:00
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=4DVKiRpQKnvVeNuOKzAwKZOZ2x64V1wxoeThJLsZPK6VZVk1vlpYJz6DHnlgR6gdiNcQWFgVglyMscPum7kYY-zEJvzI0Glz0o9GB-L1CpXGJK5eKRdUSnQwyJYFEDWT1h7g3kmOJwtT2jVf6QHLRg1yO0654QiUsYALY6CD4NQ
+#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fsaudi-arabia%2Flogos%2Fal-nasr.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Funited-arab-emirates%2Flogos%2Fal-wasl.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Al Nassr vs Al Wasl - 27/12/2026 23:00
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fmanchester-united.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fnottingham-forest.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Manchester United vs Nottingham Forest - 27/12/2026 23:30
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiIxY2U4MDc1OTQ3OGExYjk2ZDM5YWVhYThhNmY3M2VhOTFkMTU2NmM4NTZmZDYzMzIiLCJjaGFubmVsQ29kZSI6InNvY2NlcmNoIiwic291cmNlUmV2aXNpb24iOjMyLCJzY29wZSI6IkRBU0hfTUFOSUZFU1QiLCJpc3N1ZWRBdCI6MTc5ODMxMzQ3MCwiZXhwaXJlc0F0IjoxNzk4MzEzNTMwLCJub25jZSI6ImI0MTNlYzEzODllNGYxZTkxZDNmNGJmNzhjM2YzNmRkIiwicGxheWJhY2tDb250ZXh0IjoiVFYifQ.yAk8cVVnnC8j3LibkR_vO_3ivc2u1RY4nVBBqdNAAHI
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0b23ed22d98c&token=HZX5jOCrT06huojL4zei95ryQQvtbdd4pRZv9WdDcf-oS-mKAjnt4g4BqyEc1GiL-WWc0LaTQzmqPYJVeRcqj-zWiZpIW9Q3efPC75WO7zuYUkx1U4KEyYINEtmQp1HIP4vkjffp8s7Jru9W6TvBOVfNnnD0WeNb37aqogX3CFE
+#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fmanchester-united.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fnottingham-forest.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Manchester United vs Nottingham Forest - 27/12/2026 23:30
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fcrystal-palace.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Farsenal.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Crystal Palace vs Arsenal - 28/12/2026 02:00
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=4DVKiRpQKnvVeNuOKzAwKZOZ2x64V1wxoeThJLsZPK6VZVk1vlpYJz6DHnlgR6gdiNcQWFgVglyMscPum7kYY-zEJvzI0Glz0o9GB-L1CpXGJK5eKRdUSnQwyJYFEDWT1h7g3kmOJwtT2jVf6QHLRg1yO0654QiUsYALY6CD4NQ
+#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Fcrystal-palace.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Farsenal.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Crystal Palace vs Arsenal - 28/12/2026 02:00
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Farema-isl.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpersita.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Arema vs Persita - 28/12/2026 15:30
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0a80070c46ae&token=4DVKiRpQKnvVeNuOKzAwKZOZ2x64V1wxoeThJLsZPK6VZVk1vlpYJz6DHnlgR6gdiNcQWFgVglyMscPum7kYY-zEJvzI0Glz0o9GB-L1CpXGJK5eKRdUSnQwyJYFEDWT1h7g3kmOJwtT2jVf6QHLRg1yO0654QiUsYALY6CD4NQ
+#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Farema-isl.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpersita.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Arema vs Persita - 28/12/2026 15:30
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
-#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpusamania-borneo.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpelita-jaya.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Borneo vs Madura United - 28/12/2026 19:00
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=7cfe66c5e943&token=CmCROjC0W_o3Fs086Jdg9b6s3SQjOrkcDKEdHKjVaTYO-ZC4IG2N24iCiKVqJKQrEiY2j63SxtTI9ZdpjZFAzqkyy6ruVL8rGwpwGBpllHJdt2YDB6FFKXXWBq_tP9nJMzC5w-FTwI828897GEprU-linBN5RpMbHIBQ7EiZTPI
+#EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpusamania-borneo.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Findonesia%2Flogos%2Fpelita-jaya.png" group-title="RKDA Live Events",📅 ( UPCOMING ) Borneo vs Madura United - 28/12/2026 19:00
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=e222cf80a134&token=r3gjX_R8Z2N9yGOXda0QndooXpaQw9J05aXtpf0W94W7ETy4mt8NdHLCjhRrV9v_ajkk6ju0Oi8jO8CnINDbpr5Ktmej33DAl9_LzvK1r0r5byXIpzL7YJcnRO0tQWdRQ5YE8pByKrK7OrJKBHTgquetqey5cAXKjo4A4Hg4-l0
 #EXTINF:-1 tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Ffulham.png&away=https%3A%2F%2Fcdn.livesoccertv.com%2Ftt%2Fimages%2Fteams%2Fengland%2Flogos%2Farsenal.png" group-title="RKDA Live Events",⏳ ( BELUM MULAI ) Fulham vs Arsenal - 31/12/2026 02:30
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=SOEg8rtcyR0ijjCl6tzyZZaLtf1ZCdRyn07sUyzzVY0C4nxgNcWGCY3wl5RCByvdCC17sjEk9CXw1jtqDrMAORHmX6iu2hEA0L5y3roVOFgEYoY8CxQsHhvJX3qoXhP-t0sdTq7NqBg4WxYFOxWBw3ErnsA_mIsMN392Kn4uPPU
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=640971e91efa&token=1RBOEano-Emoxja4tuJX_r2_w88AFpCyEEUUQfPPYYzJLNMJyEUJvoxVl_uOdyscH8DmlVzLsfJym-twtymBNP4QVU7V7d1mZbY_uyPJkODlLZ3VtrrrxD2RciQLprIZRgVq_6AseUK-0xLvAjon1I5q1CsRHaGPEWDrv0yMkoQ
 #EXTM3U url-tvg=""
 #EXTINF:-1 tvg-id="animax" tvg-name="ANIMAX" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/animax.webp" group-title="RKDA TV",ANIMAX
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=3ab00ba25671&token=sXMcMVNdcoO4mkaPLuP5sKtrymi_1poUneH6LZy6wZWNKInOZmYM3Bz0Ao1rMSsy0uKL3O1K4yrEEg1lD5oedyU-X9lsmHxBOiU-QZcr8obUcI-zRrZ_3niRZSu0b-LSjSFPNoJNdeGYj5axjuM63tligDHvwTLvposrPlRGwko
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=5fbc75ca578a&token=57DIkpIdqp5DshO6AQ0leCcSKUj-we-vMx3EOG9dGoX58Sbatuxk7Jvn_n90fzHQMvAVoNJ_PXzAqncGg05B2OD0tHKJS7EbOkvjzvEw6j4D4teJvw7reustVefuhTY451lUWKEtpehvKigXTxtaNt87sfjcqSM0vOBDUsG5XWU
 #EXTINF:-1 tvg-id="antv" tvg-name="ANTV" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/antv.webp" group-title="RKDA TV",ANTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=8f7b8e8b5769&token=oO4mor8Mu2MfazSxuhB9_L_LhmOlaX6ZX0DO7sV-ytDV3bPQK4Q-fOJYjGyt6P2zQijHXt2H07Hdz4rahlMtXwSl9H7j69HgXYd1uYUavGxIDujJ_ogjEWMiKRrXOXtHkUPm-uA3S0agtTMiUk63uPp1tdN-4EOloRwY6xh3qLM
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=3088576b463e&token=KyafFwfaV8Y_xlv03TJA4Wo2lxbSWGFwI3dg-fwp6pBbRHo0RIdTXj6PgXkQ5LzSvAvBPshT1pBchAhMFXlngu7au9QEgi890cdTiO0f8g3eXvMihlNzkAphR925XPXF58Zxr68v_dV9tvcMTtPZzdLSt4vOwd4U7WLluLhFrNY
 #EXTINF:-1 tvg-id="bein2au" tvg-name="Bein Sports 2 AU" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/bein2.webp" group-title="RKDA TV",Bein Sports 2 AU
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -75,7 +87,7 @@ https://tvplay.my.id/tvku/token/event8/play.m3u8?id=8f7b8e8b5769&token=oO4mor8Mu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=489b89b2be81&token=4byXWjYzdqegpOx21ZEtw3WlGqGI1bChFPQohYpdNlYj6XWtaPlDHojWELRFKbrnCuXX-CRfBnea3xzRYD6a7q66jw1FIYxzi0UYvPjgrg8Du1Bw1NGjrp6oM_PmnN9aDMV9TgFt9onkI4SY-4dKcYIJYaoB9d6ZT-qJz8SEpOY
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=489b89b2be81&token=7SSnDqii211hC6sD_atCgnqB8OTXwaWqzrE3lpLBwqCwccVLZV1Tr1FLrbE1gCkYW6PdnEc8YO5yN-_SuinpCdh6x6mDXNm1gcHQb-u-KwW6sfj7lANVkPLQlvDFW_AsiJM6fxRWY-VoIqd-gfZTFMWx8Zu5oFfD0NHItsCJCD8
 #EXTINF:-1 tvg-id="bein3au" tvg-name="Bein Sports 3 AU" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/bein3.webp" group-title="RKDA TV",Bein Sports 3 AU
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -83,21 +95,21 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=489b89b2be81&token=4byXWjYzdq
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=4407ea3b6272&token=Bfua2maQhzwkmeus2fMFY1Bshs_UOTd1nwjzikR_xTaOO_URhvGla47GTTMbRNQul7IpFgXJarJzs8pdwqq6-eIarOxt7W6vs6mP_QS4dG12mjHYOCJQ0Q6XPoV7Sjj-Of2OOej8cZudnY_z4Y8dM0byKKn_bd2RKWO7zBdx5vk
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=4407ea3b6272&token=eLwz7y_1YlgfB7shD64Rzvy429NlK7gSAOFc2XagVc2mg8vUkgTzrA9wDNobyutun9eV0Ql-DofQ5oxAJEwtYg_S8rACGmM2evQzag2Y6znauUOI231FkKT8eg6kmr4W4z-DyDbQm-ZaUKqBly9fyadJd5Fmwr_ElS2WZhY7Da0
 #EXTINF:-1 tvg-id="chcnbc" tvg-name="CNBC Indonesia" tvg-logo="https://yt3.googleusercontent.com/So_LPmy2cMOrzc3zmyFOs333uRCcjOlHxqvc-yWAEIdTtjgcT27-_aC5dS-0WWuiGA3V7O4t=s900-c-k-c0x00ffffff-no-rj" group-title="RKDA TV",CNBC Indonesia
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=535225ee17bd&token=q4KKrmNhy9YZmAQKna3PHt3T0HFuP20pESx2_j1bmRzZdrMTTahr0lRB-2FT8GCWr-owzWHXh_xAge-9P-vTzTSIalnHHOtmgoqJORUBKyxr5gdAcEEwiHUR4YmYdHYMQKCPGHOOWZ8IPzpvWsEwqhU6OJL8x9yk1EZw4Eke-0E
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=535225ee17bd&token=1WD1gck4RklTrilFXZ7H5LZUxUmqAS51PdyFzW5MmxQfKWxWLCS00E8bf43WoPqkci7HAIN6ocJwo5pVF9AtmYwjify5eCZUCqecldlmVyhlau_D30ChcNgoh53guq1LWhpICfjWV2SBUL_JVALyFrTc1Oq-SSuj24gLW6n_Ai0
 #EXTINF:-1 tvg-id="cnnid" tvg-name="CNN Indonesia" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/cnnid.webp" group-title="RKDA TV",CNN Indonesia
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiJlNmQ4YzJiZWM4NGNhNWI3NTViMWY4YjUyOWQ1NzA3MTkwY2FiMTE2YzdjNjdjZWUiLCJjaGFubmVsQ29kZSI6ImNubmlkIiwic291cmNlUmV2aXNpb24iOjEyLCJzY29wZSI6IkhMU19NQU5JRkVTVCIsImlzc3VlZEF0IjoxNzk4MzEyNTg5LCJleHBpcmVzQXQiOjE3OTgzMTI2NDksIm5vbmNlIjoiM2Q2ZDcxODBiNWFiNjE4M2ZkMGYyZjMwNDllNzIwYzYiLCJwbGF5YmFja0NvbnRleHQiOiJUViJ9.djp3bJhb1zoLH42Cq5jmmF_wyJvaWW_3t0X_N-WfYHE
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=4f67608cbd96&token=jBCCk7JWrlChfU1iSJCzpHtvCQ2YWQ783bSjCjMyohOqw64AgHwFLJqCQWE6fCcoQkG3FI5FHXWJyZ580-wmMy7PPc7hEDjjdd32JJxxsvpOGibO02-K5s0tvNJ7WvrY0Yl-FGzVKWzhrJh3hUMATvPChdjJTrR6nypPkaQ_VnQ
+#KODIPROP:inputstream.adaptive.license_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiJiNjk1YjQyY2ZlMDM2Y2I2Mjg5ODQ5NzkyZWQ0YjJmODFmYWM2MjQ1NzRlYmFiMjQiLCJjaGFubmVsQ29kZSI6ImNubmlkIiwic291cmNlUmV2aXNpb24iOjEyLCJzY29wZSI6IkhMU19NQU5JRkVTVCIsImlzc3VlZEF0IjoxNzk4MzEzNDcwLCJleHBpcmVzQXQiOjE3OTgzMTM1MzAsIm5vbmNlIjoiNTRlOGZmODJlMGRlMjVkZGJkZGZkYzg5NDcxODc1NzQiLCJwbGF5YmFja0NvbnRleHQiOiJUViJ9.B9HNANHtQQZjk2Ek8FMs0UFNYYF05PpZILMWYDFxfUw
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=fd35d17b4e51&token=KxGXS9G2m5NZUXYZimTeeUaV8w1vxTm-KuPMrF5XMCWclfZEp4HpEsBWa2gQt91kw2Ffq5gA3ptcZT8EJ4YmX23jWrxaImhJjJHmX91dO53eXJBIBU84BYFrwVIMwRnqOfMgEcDjBzgYR9ucOGtKXiQbWUmTMLYOwUU2HlwqD_s
 #EXTINF:-1 tvg-id="f1tv" tvg-name="F1 TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeEB509SwREXM76rIGipFVkWFST8NNHlASKinpSoAJQbcpazNjv8VEIeo&s=10" group-title="RKDA TV",F1 TV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -105,51 +117,51 @@ https://tvplay.my.id/tvku/token/event8/play.m3u8?id=4f67608cbd96&token=jBCCk7JWr
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=609d795905904705028ef54653019af7:2c791eb611e57a7d7f203022bc1b9ba3
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=e9bb1817f59d&token=r9MawanDAstpBtDNR3tIuN1tTsuT6Lr-3Idbi-VlBCx0l0OijIU7qKvM1IrcsuA22ZdrzDmBJlv3YoId8Vx9fT27vttp_TDo2oVA-Moa17xUqmZVCPSakS2ugnUzS42Dm13RoLJ0bkBeGY87gpWAKaWv4FUsme7wJGygUyyfhdM
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=e9bb1817f59d&token=rthWpyvNHdPv7-fvV-lbaU4HAmtdraNzDIlrSH_09wV0N4vMdSuAJJJmoCmvbQe0l6HZ253xDoO3EHyxormB_4LRaJEhMk1PhzzL_YRCxQWRARvMcKNeJ1SkfmHunWw8HzOoMf6ytINdE0OcEMjTQg4yrEPJ2urZ3Hi16RGN0wk
 #EXTINF:-1 tvg-id="gtv" tvg-name="GTV" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/gtv.webp" group-title="RKDA TV",GTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=72669405fd2a&token=wibZBJ3IMW5QnJHHhJBIi5TbcVQv9MAAoeFRBxOBN9nSlrgny2oDRxquxbi5M7mVdYgElACW0pUWvNZxyMx3hhMFMG0jtNYVU2B5wz_NmtpAXbUeQ0va-plPwFqnAOWvMFbVMNgTkeeF0HXF_e_HdThAkOjy8Ble4t5wqlbk8FI
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=a1471d7f30c3&token=qCR5_LUqzAou3ddbrgzcTMXiBsHj7RYpVGYz1Cu9jAHls0oOL8wnan1reKR2wgez87uZ5tNaxoo83DFCX00jf4yuRKwyWbNFvsYRqTGlOLPNY5jdURsWt4WPgCo8X-kPKHHo0U0sT0SeIryBfvluHXnoJW_DiDMvirLAUG34KBk
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=15ab2f27342d&token=57AybSHQdSFEYXAzRJzyAb0cEMxlf0IryaUc_LhF2AsVwL74tlwdgMsdLKLoFPcY7fn-JKgnXVvU7zU-GDZZ34cWDkIL3bz_JPIZnbNg3TAy5DNyzMmFOF4S4CZMl7DyLJCNA9BlT2sDZymD3KjgwlA1Wmnd9p498JtbaHXmBGI
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=3cb01471a7f7&token=k4OstRSb0E4ayfF1MQR1es0dh9r8C7MQyZfq_CgpUB_BUY5gJAeBIobGW8iH8P8QbGUKYgA5vpBVOxXNEsvcxkjPVDoAYFzR07PMvieOxfTTmMMRmwxuVhuHko_FpGOIcOvwmZt-F_G7n-B7XsncZm1UoabES6lP5W-04b-tGfo
 #EXTINF:-1 tvg-id="indosiar-biz" tvg-name="Indosiar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Logo_Indosiar_2015.svg" group-title="RKDA TV",Indosiar
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=eb8ecec9f994&token=Sb0ybuMBEzQoEBSMePpgh8pfaBnb66WeS4nWr0VoZoXs2xyY3woyi55MoYQOV7xeyl6HKxVWmzq9iG_z5YFBbNc5NKoJsR2vsyF3yMEH8dwWnMKlmA0x2jEueSLUuUnA7O-TXsZSIFttpaUlmcp4yZ4QvpJoegHHbcyip7mvBMA
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=fcf1ef6d06ba&token=n7_w0IDagOSGqvKVivwtuKdxTomFwpBuLuBHcB26wxtHtOcbTY8LiiyMnuB63uIPfpUzdlex9N14O3C6z0Aq9ReTgGh4CNShR7xirBMrW-HQ1GKIBZHahJiXy8Ayb6SM78yPJZUvrEpYnf0iHY8qu0tP7N2iwNZAI7ovjgTsao4
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=9c9efb067381&token=fEQap_ub0PvMrLKKMgzB4BOdZ-qLzZrcZE2AH-UEgqCUKXWSRlSUjBtBTfiITHIIbh8YA3DePgr_Bjwk1gznjmGf1EsdV5ry7_Io5pUpS3VY-8lAlwrcsRUeyPNKAtKNhikLcTiNkoA_RFbEg1GtjVg2MPFJZol_yvLecD4el-A
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=87736186e910&token=flOnzhox-mttjtnY2cTFn9wxQAjErI9amc_6fR9obeEF3sjCO3u0bt-HlS1vTVF7ofxfVwcwdIKhRDOFX4pFfRMKTr5PsMO1dAgS-6pciO5mMc45MPHkOFNnvU2iQkyRIbVSA4Kv0g54HEXljnVQFgWlcC8uYQvqBshAdPrFMm0
 #EXTINF:-1 tvg-id="jaktv" tvg-name="JakTV" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/jaktv.webp" group-title="RKDA TV",JakTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=d6e189a9e6a6&token=2LoYm2SDI1IEHNmzgRVarWjr0nA2tQtoAryYjqCh1NPQI3F6GZOYldUoE_MWz_TXr_j3u3f1F3msoXghAZ4lFRpbLlCDa5ZKccDPgmC69sCG7VH0iv2o2JIR27jGiMPxG8wOgX-E8cxYz91VwztgLJKwNEADQSsYoGL5HWFywik
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=041caa1786d7&token=DK6sPA36RME8HtUsSSckaj1BFelQjXzDLJYA7Y3Bkn9TweI58TrKDnUFwFOHnyZTeX9mBMkHmwbCb734RcGHhWdcUR2H8zJ7o8wxKbJWLFdP3RAO02juzFpxFGGVJxduwa4rjRSstZRwXcgEAzYxYH4TcpREBXvzNEnT-ANhDXQ
 #EXTINF:-1 tvg-id="kompastv" tvg-name="Kompas TV" tvg-logo="https://images.seeklogo.com/logo-png/45/1/kompas-tv-logo-png_seeklogo-456291.png" group-title="RKDA TV",Kompas TV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=3582d83b4210&token=4yZWIDoIQIEaPUG8dWuehjWjaMXWolV3KeAavepJPjBKlJKfRF_CqSL_KogobWjqjlXyoaA5dtSg2WHPzFU-DpYLPSwZkEv88NaoAg0aJGmbBPxCCfuwkvdR8VO1VMQ_8FuBaJIRfmpNfuoN4psxtbmv_DUqMhyuh-Zx2-Og0ZU
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=2e333d7e1582&token=883hfPYkVDSfRe_PDmlSC5-2f3Rr_QE3hU14Hp2wmELIYrzvipPOaSTHeJuWYoOQfRP5u9CcNp1wnp6yK2H9aw8f0VjO_4asFRiBOmJdncSAmoCvSc62n08-QZttHNYXh1z6P6BCAxNNevmFHeUHI1BW4Xb6olYT2OZ6cojah-4
 #EXTINF:-1 tvg-id="mdtv" tvg-name="MDTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKu9Dkn9iaWTstgNeQx5np308XC3iygSe12er4IhIDmdMuSjAfdh9eCEMY&s=10" group-title="RKDA TV",MDTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=d0aaa2b0698f&token=85NLlDPU6W6mIdiqfH3uLnTxOPN3o6gNFqJIlZdgZl7Tj-wblMEyrIO423Jvao3Nm12ehpk36Nv_yrhV2qkwdCtX-vEr9QKWptDMd28HO9lrpt9xIZ1HCMSBiqWPqt8_QOtG01w6IVktAmgiXXUtszq5tF9nn784RKhg4siadwo
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=98a8c1ee87b2&token=QjC4TNUakPLrVqW61DhnRctELHc8vZiR5uYiLP2Y9QuNzOwJTBXCWbH3wV-Zk4WfNKL2Rvdzyf4SsYr20PeGnS-mb-V81IU-kR4t3I8EVp8IrcR9hRXZ3TIECkS3vUp56xmMpAkO_15xcaAORs9LgiM2WDTrIq0wFJBDpjk2pIM
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=0ebfc3539664&token=K7aZB-eCdUO2zZZtosFIVsBxYsolMXFNhUTAVSYMQnITbfKaviJHuhcQ1QJ822HZmUyLjpTeWOszzzGhF-aWGWiO9tRNTkBezx-Y0bYp6vA6OehencSYiFVNrN905vPyw_mfjlzdaui7CQs-PZVuerUA6BH_nSqH81Kq1pbgJFk
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0c2c97c39ef3&token=8A_dM--za0HY4q3HOD6F7zhCID5Dd9GptQASpr2zm4l8gbwhs8VTYL48mmlEyeCvTdctavHZgJDfWtn8MMjgrdXQaHfSCpP_y4SFeNsiEZntWt3nf6FWKdxQuvKgCl2dRVUQ3qIkn1QXAU27A3Ri89RxX0gnmBn6DsJ1Xj8kcTs
 #EXTINF:-1 tvg-id="mnctv" tvg-name="MNC TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjLwir2SbB2Id2GQCScP2--6fnB2wdXInadXkFzGNIZQ&s=10" group-title="RKDA TV",MNC TV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=d8bbda91811d&token=VZG0Qu502Ou7nwowJcVT1Es5zkqWPqgX89ixUJPC7mrz8mktlzfPIeJYBVGsjuXMsrcNIUADN05hjn3rshl0ucRaoOsQlqaUhCqQEmHiv6Ta5S7aWP86T7BgLBMXiG5tCA3PbEmZEIaesReVetWc8app851k2YYbJ8QQXiDLS7U
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=db474e7f8c2c&token=Czg6Wwat_nEtfbgAvXKvcesdbJamqEpZ2CA4mt0xh6rQym_9z1hEXO2Ip2MJGOHpigC3LAb82hnpE9QU9ozYc5jsra3u1ltwcCTAEELJF7NU6fupEUNODpk4iZNtV6y7W0Y51pdR8d4NSJDVUKbUbxM1y0MUZLcffEzZSTqt6vQ
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=8c5ed93b3a8d&token=qBGe0ro203Q_hLhjAZOC8x4VVJQHlITb2z6GDFfHYtjD64K-ut-AA3b8ZGNEhlSgYs2wgmF0uczpMTDGJDL9XEN853c4VUNEjXMLfN9cxl9FzxQbm_OLNECm8ya282SID0DJGZIPlJPWpSf0Hl3TgKL5LoRiGwaIUGSlVI_p4uU
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=6399b18a0276&token=YgUbW8SHJXjBlNrMnW4DXIbtdY9gQemTnxXdn2uJZMIBwWNLtR-LROYGEODG_vMEzbfuoV5bYftT-L5NghfbXoUN6IAeEYhWFUlWTQ0wPm_E0n8_N7lHzOqeeNMnPNRXZdNmZon31c5mgDxVAc-wXgHYc1Ow6J7130vnVKQ9vBs
 #EXTINF:-1 tvg-id="mutv" tvg-name="MUTV" tvg-logo="https://cdn.aptoide.com/imgs/5/4/7/54740131b7dab27828b8cf06ccf128ed_icon.png" group-title="RKDA TV",MUTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -157,13 +169,13 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=db474e7f8c2c&token=Czg6Wwat_n
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=911e72adf36946afbdbb4f80782a8394:08aec548a851ba64b7172ae7f05cb91c
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=1e8d12426b1b&token=S7QepNxG4GrqV31kzc0FETMO8KsugW-dyFrMJTaUvwe2giupmiDEh_vLasgbKy4sbd0dD-0671zOxFzhKAQJta0S9Ass1BQpaNdYiLIO_dFePHPnBJ_vHjaCSDz3d_7nem4Cji0HcIeZp1zamhTkTObaUKwpWW8EvsI_qhD9hjw
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=1e8d12426b1b&token=ahLoucfGD8dMVRmAwriN7XYDCudQUy8ZJZvBl61mHqscXs-kcaSUPalpJ8_8F-4XzIyuDGqd1SjcLnQbb1FpI6DdU6k6XaoDA9k4MnlNwfYPN9xXsmpVjo320Yu308KPx8X8in9jYewtNvmT-WI9JB0wdoxFUmO8XYa6SRuOYG0
 #EXTINF:-1 tvg-id="metrotv" tvg-name="Metro TV" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501451_tvchannels_v1.jpg" group-title="RKDA TV",Metro TV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=cfa899ba8536&token=83HBuKQvl3M9dBf_P10iqkTUfTOEyFaoYk8rL4QHQaHWn8g8D2F5uTuT184Y-Nd93ecyOWIm8EJBIz1gWrmSClfs5f84mFqkOVKUM1R7SOav-wsqPnkWKpjoXODc1jGt9w04vlpjj0S4D-TbJUhVkRryBBcvIxG9QcnIC7z8gpU
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=cfa899ba8536&token=6gup8uE9sY9fOavY0Gm_mQ-Zmw8WxmbvF4SbOyUMquHszWTTVdO0WEgSc2X7vZQ_qVciYKNab_5prWQX0gSEa_RehoLrtaNYluehySd--zdjRpanEZAn4wqnZOI9-XA2r0hqtFKyxEqZaG8AHSnckmNWKaZ8EMtAKGQUZ_wlkA8
 #EXTINF:-1 tvg-id="milantv" tvg-name="Milan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Milan_TV_-_Logo_2016.png" group-title="RKDA TV",Milan TV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -171,13 +183,13 @@ https://tvplay.my.id/tvku/token/event8/play.m3u8?id=cfa899ba8536&token=83HBuKQvl
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=602f114e6caa09eb9ec0dc18d0b01cb0:0c433e2a2157f7c1e240ad7eac62d604
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=63a294c3141b&token=t7MeckR5Z0g2SJoDQsa8NGEQemgfAi2BQ-_IKaLFv0kuAsAR0pN0wzySfD4yP-3JyTEJNIWcG-sty7Ek8LUnNPwQrd_Yf0ymuSTGFMdL2DVAkZF-pc-UlCmV7SJVt5Yb6hNeAd2gCsA_Xalw_4YljrJCB3hjGDDWLpQdkgqhv0Q
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=63a294c3141b&token=39AJFYNDrf9QUWGU9gMwlEOMz0BXhK1Qovdsrio5fySynVZNpyQMdKORLD1jJGgKLwva7bQZUu92M3xQdQPDeriNls-xhYigVJck1sYe5Y9u4pYXFT3GrYJW8ksnhJ8I-3bs6ubkMremFMJXv-376iidfi-MDbvciv3vlTIxrNQ
 #EXTINF:-1 tvg-id="moji-sd" tvg-name="Moji TV" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/mojitv.webp" group-title="RKDA TV",Moji TV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=310a42aafd23&token=0Jq_ss6JEfXdvqhmoyu8ZgmikmrDLnNXTM9Kq9Wl_b2g461xCdpCN_u_7EOV0H7f2UQ54PVh_kwQYxsp1R7qLTs7_gUKth3OqIIZhnnuDo7uAStLeTQAbGWEfHLGgfOVAu7Am0Lwte1oI2MIp8PwkiylYRCqYTRa26vT3o4e6Bw
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=68f796df3e01&token=n96mNa30TJVJc9Xufm17NlFJTrBatT8SN1KK2SnvDgoQ-BJEca8hItgbDFT93SMTwCRzPisbqTdbtR4b3qMwqce29fMj-8opoYLaBxkiWkF4hX4YD3inHAS3BdG81em1rJp2d_rlPNNJpL-XSG7qxQjGmX29cCqE-_Dz9W1UHFY
 #EXTINF:-1 tvg-id="motogp" tvg-name="MotoGP Channel" tvg-logo="https://getlogovector.com/wp-content/uploads/2020/12/motogp-logo-vector.png" group-title="RKDA TV",MotoGP Channel
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -185,7 +197,7 @@ https://tvplay.my.id/tvku/token/event8/play.m3u8?id=310a42aafd23&token=0Jq_ss6JE
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=69b8d3852903&token=VaaRyiOSzI7vOfN9j6bw8c1rZc7s2Xj2HqAOBVfI9HktW0x9e0X0q-Jm-voMYRMH4gUWKgkUz0LKyEOQsuASfRPuLLh-stWGskFtxGqUh542gj64X-e8NmjPvXPgn8k8Wczp8vCt6GYjTvAG7y-NpW0ItIogbkMNRruwyDJ5aRk
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=69b8d3852903&token=7eloRM635HIpyUV9b02WEDlUsyy8p32sTP2MPhybCsv1dGWiuSelxKwDEfbpH4IIg0_fXAX-PXmr5AQ02vO361Lbb_qoVJgSCa6gH5xdQzDRcKtgcN3KwQzkOIO3AGCuAZ1rewIle0U5e7ejoSgyrPqtBpou7bdRRrr6uj-V7J0
 #EXTINF:-1 tvg-id="premier1uk" tvg-name="PREMIER SPORTS 1" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/premiersports2.webp" group-title="RKDA TV",PREMIER SPORTS 1
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -193,7 +205,7 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=69b8d3852903&token=VaaRyiOSzI
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=374911518a25&token=rnBGM-pTiTgg-d2l1P8gUhEykOZoxJh-AAXp3gtj5WtoWohAnEvoebQZqRuRAyrwPUoyWb9cGCA2YJjIjDuPyQpCoFx-YgJ2F8xlqNnat4s2luX76CEpxeL7LokWjO0QIwPkSwLnDWc57_P1TV41rZvZjw9X4Ob2CK0L0GYtVN0
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=374911518a25&token=CYP9pmJqOmdx_bShR8uFOGhz3dgZaqSUibufQKlbD2b0QUoxsCyvJ9MWNBlTk-K-b9lnVSyUidSARhUJLVSU9XibCT8NLDtrv7rhlpFMVLjyPG7BTXKkNE3ki_Czk2EtFEoR7rNeR1ZrRZxiTspivGzWujjEyLS9e9NBsUkMnTk
 #EXTINF:-1 tvg-id="premier2uk" tvg-name="PREMIER SPORTS 2" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/premiersports1.webp" group-title="RKDA TV",PREMIER SPORTS 2
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -201,59 +213,59 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=374911518a25&token=rnBGM-pTiT
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=3b077af780f4&token=Mn9sx4xPJx6qfAqLWhHzCUgcVgmtMgFD8bYhes-ipx--xitiTZnHUou0qlJl56-oiSIQSdKCE2a5MajtYQi9-VtneRjvCwcW4y5x9Vfy9FWOi94ODyKnG1wCZmNC21hkwcenTB68k2i0Z4uhvtnU1HKGyDKhaGu7fC-6Z2X8si0
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=3b077af780f4&token=FJYymd6sTFP190L9auMzUyvmhloVEwI9VhXGJhf7XJXXIswa2ow2_qJ3ETNdrB8QgXDq6KcexCxXyYYRP9RRC32YhexmnI4STcWWP12EJSG3bkmm0JDJ2Q43TFyaiLZVQtf1aeHQVbivkuVP_eILyOimHBDopuvStZjCfmAEj4Y
 #EXTINF:-1 tvg-id="rctiplus" tvg-name="RCTI HD" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/rcti.webp" group-title="RKDA TV",RCTI HD
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=304ad558be5f&token=szO6pndKyQIKZzZFmp1MNe5cMo9OPhQc50HY37IJ1Rofcs8b4ZKcQkm2WwyCj373ZE7ObXv-0ED-yqbsXez8mnNOn466tLSZof7sVSVYLb0FZCjgO1R1f8bkl9FyUJ58mfiBgTUK83c1jk6iLWwjmMurgAcXdSdtwIOcXK6Cibk
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=0fb6540059e7&token=JNSinH6EC_EjaErYLseBhkOvPzV_zQsNd8IkRVjbG6OjKDwYZjEFcESEHxaxA5TYoqQLqdmY8tOeFPYedSOHWehZEH5Eyv_yrsvwB64eRFMxQfxDTte5HerJoTZK9qpZ4w3USErRmCysmxQuYOxPp6moUhKhjEDQLmK0DjE0ayQ
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=bb52565d249c&token=jVmxUYWiCovTHG-wL7dOSyu8unego8LmmtDbCjpLp2UkKFW9z1kQ28TlsvlinID2-Y8odTu3tQdtpOaTmYSV9Dk_lse5BGO2fi7tpA6i0otq5elq6yd9NRmZUyB04D_e5OiimAFozXLIYi6EOUcoDLVsM1Sn2rQUde_SVaaQ2ko
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=20e7c79a8872&token=Oghb-lNg1nB36WNCzeafyAV9CEUaSLH5mWadZl5374X-j3sIMr-mcSftOsfZX-a2OTYYVwqdZCaGOV2Ub1g6gA15ugRdw_Xlgi-kNT3srH3XwOAtH1CFbCdttZeHoYRL0CDdL6xTemuIGcrqDnCLN7EvagKSLleIUihp16trzEA
 #EXTINF:-1 tvg-id="rtv" tvg-name="RTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQrr3ZNq6nZqYhkzUy1YZdfk5tmJtn_7PwlIrb-v04BOVw_1-imh_9dc4x&s=10" group-title="RKDA TV",RTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=0dce53675aec&token=9zFJ1dBhowSR1ZfX6C9t5JLfql9Y_lhWD_hvzHB0SjHL5lcPB9WdKDI5pMBqy__Y1V7EjOU-iGCKa1XeTXiEoDV2xD3Kn4mFCH3i35SKwGXcdtYRVLI5X1ROR2p7ODoIVmC03un8ytPlzM-br3g-4PAjJHfMB2Ffmsknv96YYD4
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=120947f64e09&token=QEdSyCcKLnoLMzXxmEH1M_8Yk32TaA0X_nZvrJmpD-KWSofym-15QenPi4z9geFJqVLvy2JmYFvJnnfZX4jUorZp3TnP9IS8bsOkHweSvzqwJ6J45vUMKVPn1CYOqisvCYupWUcUEuJZZGUrzjz7TmGf9tzeGuDjczvQqnOBsmU
 #EXTINF:-1 tvg-id="sctv-ts" tvg-name="SCTV HD" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/sctv.webp" group-title="RKDA TV",SCTV HD
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=d9988f19bb1e&token=q150k5gruG16QO6_x3RqHKnUOSivlAF4TpPThbQexxHdI-1RbsFTyw8cW186Ac4OzpN287vtpHtF8Y2QvQ3nMBhjHmXR5iaZ1Zjc2LhzfTZraXzyYW75B_HrP3hjjo5ii0gvqQI_XoZe5qTr5I7HsLpckKygbMvp_UbU-1Y4mGM
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=f983c8eb715c&token=uW612CNwTyuZDPWPcUs2hyDcWgkIQZU2hpYjLyDDjdMuO-CBho0lz3pqvrPF8n_WC6FlcMKfk5KfH0Yli5FP3a9jUEjCajKJjy5QSUnnt2ufWqXNt0VGV_eBM_ZrI4oL_s-cWfOBV-0WSTpQQfdkg1h-DCByi-qDz3jlrjcJiUE
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=2eb101cde1e6&token=Pay8u2F9C2f59zMViWaQPtRME8RbmgmWveeTItFglCCguooDMEWyGpBMmRlcFRZnrW1x0TzDg6ws9cbYk8s1u27zo4RIukpNbbSzzI1xunCbvM35TOJIny-uBxbmRh7DPjiVPd4focLA1BIi7Yx5RvPYybAr91X8xSgQ11fWjJ4
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=46c6543ea54e&token=D-ehKv0MPW0mhB-lgkkt2Un8lAyuWe6ZJH8yuPIpeoGE5hgM5mH774WcU1pDirnZIZNHXwVBKfGHyjB_LDrXw_PQtBO5RtPMn5xLEjWo9shYtS1-ABAOmztd0Brpzh3y10yrsxs-q09varwb18PQUsvQNVNJQi-yG2Q8_Smuq9I
 #EXTINF:-1 tvg-id="spotv" tvg-name="SPOTV" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/spotv.webp" group-title="RKDA TV",SPOTV
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=cbb523c4f66e&token=W11rp5GnKm4Vlj2LZSUl8bvuBej15gZLaUnep5_SUZHhCmZzbopPI7alArD_SZdgYschz8vpWHHP_zZypZheHzgj-zx4-2XclW3Y2nAqKIT4XyeA4NpFzTHGYol6iw0HE7ZWbPQVvkHni4Jgsng-VSzOzJOC7ogguifgKgX0xQw
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=7a336990bc17&token=xwgVt9_MGwup0GU0x2X4VGUYs9j4EatJA-_c6zd5pSAS29xK3E1COkm8GMIr1mQqeezwX0kkF823AP2bxTOtSvrLudUjhylIqBAjGo-kMTfLTeGjDFKtQZjqecSXTtxo0DWBM_tcoiPyQQ68LsC7N3hE3RMeX9T6MYcDutkTYBg
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=0396e01494df&token=D6Os3nH1jUZVxFIbO_OLaLMGDiwd-ivEauqHRKrg5JfMsM6Fl70O3SINT5jnTPqmdKIrSq8Eq3DDMMkrQIvxzQ1wnuSlWJwI2NioDEynZbn4jMQD_iOWKfoZtsu_j9TVzCgkAh4zAS8NO2e56qNZq3cZNucxZ72XLrIr0yJaGfc
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=29ffc392053a&token=yrt51YVjKyGk3Jq8Aj8XL6-Hq7TcnFgXbc81GmuAU887zC-BrYqS5N3mT5nFxKcasmnNM03t6n6MSXkBjKTVptk1NnmgVWOSk-rMb9byUu9P-Vlai4lNQ3G-K85WaXqKX6h6DrhBZDKok8qrLBbHxDMwC8-iBuNFt7DC73W3Lws
 #EXTINF:-1 tvg-id="spotv2" tvg-name="SPOTV 2" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/spotv2.webp" group-title="RKDA TV",SPOTV 2
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=e6a3690464f1&token=TiOn_ggE_WCsfaiISDxjRDgir18o7Ew6ygZ4L1MSHTjEM7giD8xUfVsMQc71OVLw8U8AzSuW6xTgaNEekJzcNxoyXNQxfPf6-aiPNZ3HnHXUVsrG8V4DZ8pM4UVc8dNkomXn41WDJkqy8ijeYGhIEjvvOblSKxSXu9rSHBF9-ec
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=3257359fc8d3&token=GWWsvyNJZnnEAZ3bs2Hoxp5ZcZoWLL2jw5XM13hzV5EleQ-tmHkPz6sojsSjTXsziaIAs30MZPVYCbg0hP1zFKslagG9Vy7cT_TToPh72GpCgnjohnoo-NKJmpeS_vrlcalpN5hGAk5XDHm4CJRyZdniBI3vRqeKFxnGyOHjYOc
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=f812c3ba5e6b&token=ZLHz1-riQ43ekuqXbDC6nzSeYxjdKQZm0WQ9NYY4qvcvJtb0ONLOpPdOFX7ewMUx0OBit4ikP2HctHEYgurJ0UdwfUf-zIjim4POOYVIu4e3xQoSmZnT7nX-INgOZvgYTB7k3mT1GTkT4aC4I0YeHWQXsRV9d2cSSXUnpL0JHQc
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=c3790061982c&token=oEvjs8wolxWhisPp1xrkGCWUiMrzcVwyDVg4_XFc5oFV4hy3_QIBFNWQSHjfGBLldnNyYs--onQ59uInykC9oTAcsUhqz6cbp4KZYrUIGF5K9ieAdyt9iansgytEtTjgyhlc4aDXceg9mHmMGG3mmv7Q01ZQiWcEU-IFSnxMqDo
 #EXTINF:-1 tvg-id="sindonews-v" tvg-name="SindoNews (V+)" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_84.png" group-title="RKDA TV",SindoNews (V+)
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=2a490635c415&token=KjmALcUL2k8XmnqMxEBBhN-_F8vbCReQ_OgB2eTMU_h1kLvlIiqNIkTZF8k4ZcL1SqdZ2rpcisrOZb8BGsT9EdbrD6tj9mp_DINxw7JK7WOM1fdng-6TSlQr8zH5H1v0Yi_f7cIGHKoo42fOC-nNbPnF7DH4qcK3Tv0J_7SqoEE
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=fd5b61685391&token=yuz2A3UzIeS19h60vPZemTRY_dGVKZIQsbkyD3OFpiC7nbaeQfbQtI8FZultb4rJB2uR_656hgCQixbuPrJgZ8WkycW073jvl_D2ZCUcjWLbS1RBfZr75Me2w7zCy0IGsiT9ywIxAi-hyMnPSif5JOrr8ifZSF79QRCdppn76LA
 #EXTINF:-1 tvg-id="soccerch" tvg-name="Soccer Channel" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/soccerchannel.webp" group-title="RKDA TV",Soccer Channel
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=a675e3f6c00d&token=2YDWRHOHRhyK6n-8f_t64VNvUBQwC1C9rAgWZsoDu7WAzH75X4FudnY_BN4P3iMUjQBVFsolEcMA7Srg27MtSdGqiX6JQIbjuGe-tyX7c0SDuMn49MNPV3cNut5tW5CI24XjCnqam6TdNhLkFhwp6yoFCTb2QR3fYbrZy-0KUTA
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=baa2e523ec7e&token=pYUSdik6Cp-wgzppdTWwgs_Qq03KReNDut7u6tFzC7Bi08xGWdmoFaGssW_PxMhNPqoBUEGVUpucq9wcd5nFarJjr0ozlL_q20r-0p-AvZHjr1yR9Re19aP3bdKKNf70VXX3tzWob_Lt5VZYQJc8Y4_Wkxgw8jy2KHQxBcMgBz0
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=9435b3a7b45c&token=ZX8CDj3n-GjeP9KUP7yQLtiNq1qQtMQ_oQgW5j_VHr_Q9oT96KuvS4t9tOz_CR23mY--n6PVPVlXSmdcF05T_xNgw2tdrPDRyOfbuv7xh6uJQ7ponOUGn98h7tf5Hn_0zP3SzBjmOBza45F0jNZ13VIAXD_v9MCJoArgf_ItPbM
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=fa37ffe8a5b5&token=qwnGdn_qVoSgVpgHGhExz17UFOgfSy2_S9MV_QENBnetP2jqcJ-NBOFQu8iQ2TTiZH5edm6QoWAD8fRP_nZPjlxUDtHwCEulaSy5pkbzajZAmh52TmZhjMRcervjfwAX1vKoXm8uNvJadjiJBdLfEdiWe_mHNWABUJhRiJuO4Bk
 #EXTINF:-1 tvg-id="sport1sk" tvg-name="Sports 1 CZ/SK" tvg-logo="https://www.internext.cz/wp-content/uploads/2023/09/sport1.png" group-title="RKDA TV",Sports 1 CZ/SK
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -261,7 +273,7 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=baa2e523ec7e&token=pYUSdik6Cp
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=0c99a5d7359e&token=HPS0YkuRyGFCYdM1lKEOhLAaeOYNRPf8gZYTch1YPrZvGVqFpi0DnDbB5KjS4CXYqvAQxPD94JJ3jeUdyUK6QEiIFFXYT-EY8oLMerrKjFfcPFU3tztV2gEX2Oke0sSAt1591NUMKIQ7isyepxx3yKF6TBXNTPCWcqa7GuVNCpU
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=0c99a5d7359e&token=_96hkSsKEuP4pu0F4bFL0_TWCLhpdrNCuGKKX9fvuyabgT-MtLfErfH8KKGDyq2-D9bTPPZc1L1UZ9meeTrjQuOjgfD3NjswloQzFqx7o2DDSlHQVf7SxiBktM4yf-V73TY8RDl9LZsOvI9d45Ve503j1AZUkmvzwpbgH65-mDY
 #EXTINF:-1 tvg-id="sport2sk" tvg-name="Sports 2 CZ/SK" tvg-logo="https://www.internext.cz/wp-content/uploads/2023/09/sport2.png" group-title="RKDA TV",Sports 2 CZ/SK
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -269,31 +281,31 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=0c99a5d7359e&token=HPS0YkuRyG
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=8278dfc2bbe0&token=1VgAa5BKC4DPhO-1tiv4c8QA63VYx5EFNb1TDQtvzYDwFOMaXsi9aEyLHAJlt8YKIfdDFtqBWjqc0I_sAXxC4kkOTZuZq8XFydcbSpjHxICaHLpiQldVBb75GQT7yWo-WGEH3jfTvH1zFPhU3-1e-Q5oB38wei4GHl0o-z6K3Q0
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=8278dfc2bbe0&token=pN4SP9RJeVxTY81FesPM-DZZHUT7ysh60ZNSrW63kOpDblSdCebpadhk0rAj4RhfUixNhhZatbTA5V4zn0rwpkxr3-UM2nFd89j0iSSft8taILWkAMNM0W8IC5RsWOfXDi8Rw6Og3uZUlqdPaMlW-KKOKWISFhgFxeiXCvVpg3c
 #EXTINF:-1 tvg-id="sportstars" tvg-name="Sportstars" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/sportstars.webp" group-title="RKDA TV",Sportstars
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=586871b3a4d8&token=YhRJ2_DN8XH9OM4X5SC02EptD-X5xaxCN-XKWCaAp9YfE2-sRhGEcZqWPHscUXQZInDPp6Z618Yt0Zy1v9qmzSArWkZPu403Ffu9tRmcoiBlUEZYbztYg1HohaRwOAXqzLNTm_PimrsTfe4qPwo-AfyHHSQB0Q_iWRfqwFRKVro
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=dbe0b62b96ab&token=XsybDOpUBJeWI5nv8t0r-frNMNfvHU572qI1gLtjVH_bliRjl3WteWi77wpQcfyEpH8dkWVoEj0MScwOK_saY6r627Cs3BiFwX1dRtn3VOgAIlGeGG-HH_R1x2G9dA0dHc-cNhZqXq4XjR6yuQ0JBTxe73ovUmCQp2TcNBNU69Y
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=58dc3d6c6e76&token=8P2D4nXhUx0UhPuCWqH4QkJHchoYYSsAjV9DKArvZc3wiw5w_C8jArmUz4UF55Z6PBa8B30F1HKRqxUFuhuc0U1Vbz9zlo4H9lC3qOeIn7lhvmr6ku9hxkTz2hHC64j1uvWmnkel_Drcws6U9JH75BN72D9yY4Vb-OnHWh2PUoo
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=7f6d4d6caf1b&token=Abbrkn2eaktp8ZsYKxdPdr_cH5s2vbLqjGCzrLK6LwiQ3oZJZ3zPBK9fyuZufk9Ek_Q-qK-ENtb9MzuxlMeNbg2XrBGqGQm_5Izt7eIKPZfvUbsLwRl6M65cQO1ALxSMdKzhuMyC_ly720FckzaNN91sgkm2I1cPU0wYAefl2a0
 #EXTINF:-1 tvg-id="sportstars2" tvg-name="Sportstars 2" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/sportstars2.webp" group-title="RKDA TV",Sportstars 2
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=2ca5c24086dc&token=cl571M8GYKA7oP_s6NOGhvdXK0fbJ28j6QOgw5kg2Cct-tVtEFSuZ5nlC6GjYdq4UwjTVWFn4eywxojzzqlg0AiO9JA3Us8XDp74rXnGjg77-nujwJiEFm55c22OgUpofkUR9CzbBPUDCHrnd9uLJ562yOLOjpcfK1ixHri9mZE
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=2f7510223a6e&token=dI7b98Pn2Vsg5vcvuBwq9_x_txIAFfclvWWRtbj7ksSiXa5_X-DrdIkm8jkyt2MZuTcgC6KlSAvttbNyQYmu3APEVZJB3ox4g0OMU3oA1q-SO2lI8xdUhHArQD4ni5RnIMHcUQuc-XXOsKxda9Td6-XtWAzRNWa0ZltmU2APKQQ
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=82c6bd19b287&token=PznZ16AK_saILrBrdBGKnk2mes2RliG61JcIBehdK2lMkyKaelhAHiDzfkUONsxNyhWq8YZm5yHNQ29_fGFIssBYfhNKMIB3Ay0EdkKzk7u_QmXXk5uGlgJXG_lfQVHPD1Be7tt6_ApJLXOrxPcUuPH_o7FAM6Cm2RP2rdwl8Mo
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=e9398402aef3&token=M_-j6xH1gMaRxejVrQ1NTTdhqdt8vMR-o8Tf7-KGQB3dymIWActrBee6XkHoz9jT8brntrqU6fRBFS75Z6OVBcErO2u0oeYrWYk7dHvp3LP6YIE9_qxDn6dp_zLFOL5Sz3NTxkaUhg1GEADRMflAT6OlVvInRav5ut6UVou01j4
 #EXTINF:-1 tvg-id="sportstars3" tvg-name="Sportstars 3" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/sportstars3.webp" group-title="RKDA TV",Sportstars 3
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=bebe7660b50f&token=RiTz8wd5IBt-dhb9hlLb6kwm_jylPD7F4ch9dlYfp3NsRyeBCDVwfRePt6atJ_8p0_oRgw5ZK__-8Xd4la4A5Z-dfzGe5r8XbSDesrL1Fr9hK-A7QNtXrAGCbo2gdCvedIXTbZXE40JVwwTtNiED7YN-ALKaCCx05N654Gfvh1s
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=0d3feccbd85e&token=SrYY1_Qx_qmsTBwbZHsVdaky-gO6K8Opok7b1-3pUiW5YsQZX8o4aeFlPlayBfeFzGbOoEOzkLr3jLQXpW5ccKod58dUk0BtPnAcplwFIAM7LDiYtfWzK4XcC_utJZJAVPKw_BodqJ0xQ3JwWW4sOlvYNMThmSlqMQG0HRnvAsQ
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event8/play.php?drm=1&id=6934d7b6eaff&token=eOKyRyP5DwVqry_-cTYyYLtLkveu6MVWpHd6qrjl4QhlUzAZOh5ibZ3dg6U4bZnbw7hY_wnCNtIrx_Wnvv6VnlcVtscrhej0aYTfIYU6ws9NGoAR2cSXl-VtEm1bQh81zI3H3mXqQ7_3OYKPlmwDTqsbQN5WYcH-3Gciyx6BGA4
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=a29ed26222e8&token=K9-y2YMe-6aNBKdawNsX0UuUqZEOzyx1Y14-35H3qFDocA7oHkR14cRo0lev_8w5OuSOBZ7SljHkqvCstx9oNb8kfSxlVTQll3BHpK6BZDxu9CXy-pTkBuqVnggxj6FuQWEvYB7UFGs5d00wIPyyLsc6uwUi3n9AbrQMzW25xt0
 #EXTINF:-1 tvg-id="tnt1" tvg-name="TNT Sports 1" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/tntsports1.webp" group-title="RKDA TV",TNT Sports 1
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -301,7 +313,7 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=0d3feccbd85e&token=SrYY1_Qx_q
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=31503adb0311&token=8SFTMI0M6UdkJmfgY9QCkA5DqzICijGOk-zq9UwPzSqY9xq3lq90cimhmXi7MbGW5nzZOldKRhWlBVyclohRVoNLzqaIAZV6EZeCaSKP3kNa2iRRkszDQnSAg67HU6tPGn-ls1CCWUCbAphHrc60Ouyxz7zD1o8hiCYVgRA6PKU
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=31503adb0311&token=yUx8BovfBU8z67ETcInCSF_DPVEh3Q2xvObxs4VZEjFeW6oaQ1XSqV1cQ-WPsiqQLFHoJUr_3QA1sGR1sTVdx5dv__MpvngpiapLZCYS1IauWOUXV9gOnJlSABwT09zBM-5BHvrQF3vL59cgZgjEZyv7WjQzm-BVgHocU_llhyM
 #EXTINF:-1 tvg-id="tnt2" tvg-name="TNT Sports 2" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/tntsports2.webp" group-title="RKDA TV",TNT Sports 2
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -309,7 +321,7 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=31503adb0311&token=8SFTMI0M6U
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=2ab42914cbbe&token=bESW0odhbG6LniFdPFlNbMCiEqcdgv8LrNAA0iqdi83lBLKWeCW2u3mKAuPgErQ26PAX5A_dpywpvYS_jzrimISJ8j3N6og2Hvm9qdQLEih03HsB2Sp_kPqO-x2M3tqSB27b83EVzcaRaqjs_A5oIOVVCxF1oxxZnwpdylosEJg
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=2ab42914cbbe&token=wYn5n8aanuxPokthjQPVu2ToAE1-W8oqw8rYtQhcopmGgNJ0gOLBEv79Iqnqi-kCTg2-ZKTMTbm2Fz0iOqGa2mGXt7KlfPx7nPMK6QNjt8Lztg9aQ6ehKq7iVM1Khy0-UuS7PXOmeMhLebsELANgdLPlNW0_beecbUoPb2DwUx0
 #EXTINF:-1 tvg-id="tnt3" tvg-name="TNT Sports 3" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/tntsports3.webp" group-title="RKDA TV",TNT Sports 3
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -317,7 +329,7 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=2ab42914cbbe&token=bESW0odhbG
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=b7dc064d0880&token=RmzIvFLfWGz1YBAbHy7AktcyaZO8iwsIMt5X7UfKVaslLMInN_U2XiICeMNWqPDBUN_m2tvPxb7ApitR90BLq6mRSB7ZeyJg1nGtj-03l0CVibaIF0tSQ0CpemWw_PcFG3onhy1QPaZgqmSyUIn4x3aTRuUQu0OB-MSqee_Nk8k
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=b7dc064d0880&token=meQ3jQHH-Wb10VoV4qmjHR_a6bHGe2DtbxPoMz6ekWCXB6FyP4sfD95e9lZb4czjxI8zXyZIUsx00irskE7SN8tXO7LwuFe_ChTH-ciyqlSTZ4a0vyKJCP2DXif4JfcUQGQYK-eXt3Z3zUa0wPQhYhvmjQSm4E5W6e5cVBafKLM
 #EXTINF:-1 tvg-id="tnt4" tvg-name="TNT Sports 4" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/tntsports4.webp" group-title="RKDA TV",TNT Sports 4
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -325,31 +337,31 @@ https://tvplay.my.id/tvku/token/event8/play.mpd?id=b7dc064d0880&token=RmzIvFLfWG
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=c76bb837a508&token=0jJJApSTWSHwjGNAI-iCAwmM5-u64Fqb3508u4I7BIN0PEQdp-j0-Ce1JOk_ojkRITvCslh0s-WpgVxB18s24uwan1tKAHu0fLeGsSwqKlEU9Cy1lc2-W6n7S_G36CZJY96gNKW4Ee5tXn-mnmdoaD3KbdW-s4PTw8UMGZ7VN-Y
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=c76bb837a508&token=0GzjbXHpjCfxlXc5MdOUpeO4MlTY1mn4iRWKPcerAtqlfqMSuBm_jSDjP7RT9zWEJLDjrf07OcUO4eLCnpZ_sAnbA1Y-aY5kYxMJg09LKQj62V6kHgH2snlVKLjgZH9pnUg9lDpmzRbphQS1b7tfNrO3F-ZHJeSJlU8aMLE_lz4
 #EXTINF:-1 tvg-id="chtr7" tvg-name="TRANS7 HD" tvg-logo="https://images.seeklogo.com/logo-png/32/1/trans-7-logo-png_seeklogo-326342.png" group-title="RKDA TV",TRANS7 HD
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=00e680ab615f&token=Dl3_z_77MtNyKByTACxGNJUY67kDu_g9sQEr3ORcfbDbyhj_MmSLOD0nrlXOR8E4TdQcTpijVopFDL-yzwEAaZVrdrvQ_HsJ01Z3J5gHE_96qHWKluJw4ySs_Gl5qKdeD650WbgaKrcUcPfv7dTFBwX22DpFb_pd3u_ghSUpm1s
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=00e680ab615f&token=iB68WmLxziopH9dPXH1VtQAGQrPT_awVz_okUtuOc7O7iWnSl4VA53pl6L07932IWzgZGgOtFbPYGd0DMprd3zt5wgNUnrGlpKHZf3wyCqKyHjMU6Dc1UDuMGbT-vZMxaxSP9DyEYVEVtEuMtIT47RS2wRjVU2e7s13C-dvR-jg
 #EXTINF:-1 tvg-id="chttv" tvg-name="TRANSTV HD" tvg-logo="https://images.seeklogo.com/logo-png/61/1/trans-tv-logo-png_seeklogo-612415.png" group-title="RKDA TV",TRANSTV HD
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=45ba86caa9e2&token=WwWzd3WP6PzefRt9vlAzHqd3lEu6YhHkHXBL4c-koZdx-X3-yjbUqpHYySFtRpdgAuWmf-iWmG1HMw9JwaGqQ8xXEZFpAKcXnao1ziwEM6UqwPjL8CfGRCeoChloZaQcQ6baqrHBcdOsiD_-r8AwGLYDsxsfnH4fupZzzdrqgFs
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=45ba86caa9e2&token=YfRnFB21W3XgwA5ri32iVeRMEb2sEZlKNbGI_IfOgV5wtL6uHlr_hl5QVy1dMtWygH35j2kqhkkZChV1qTQl-S6MDshx1_JuBpb9Os2Xc0phJ3kIAaSVLppzOAFWgBVsvR_nLrEG0CQSUsg5YQCIISJH4sd0kb5C5Q8Q6DC8ETA
 #EXTINF:-1 tvg-id="tvnmovies" tvg-name="TVN Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/TvN_Movies_lo%C9%A1o.jpg" group-title="RKDA TV",TVN Movies
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=7fe12520f5db&token=F_1LAkBJK5-SYYlVb5HlQ57zNs-59Qz-t7X0vQ2OZCbtnpwM7tPN4cvhiIKCn60FI2C4C7mRVxNgjtaJHkcIrh-CheuUDLTq71BvDaOCE9qWMo1StzZ8IXwHQgD3mdRYh5ucLQYXfAu1nFsKBi4YTAalIDzLmUuqlYtXtl0lKxM
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=9cd9a50f4569&token=xORnLpEVvecsDnT--9skfsBPqG0fLks_mc30sbzI3ZSETuRcQYzrLCeTpMrsLph8CcJM_es2fvoyuluXC7jXrJ3tNRVpeZy2VeS5gZ-IPXtrYJKFUBz-x6lT08gX0wGt9ZW1T9pufzi_Dws3eq-Iy0FZN4KZdUcYXLtmwYc9UaI
 #EXTINF:-1 tvg-id="tvri" tvg-name="TVRI" tvg-logo="https://cdn.jsdelivr.net/gh/reporakuda/my-epg-proxy@refs/heads/main/logo_tv/tvri.webp" group-title="RKDA TV",TVRI
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=5761627e0efe&token=D77Og5ulEEl0GmHiQVq7_qMVfc-kYragotghdGBeOf8zgML0CYWA1nIeX_xZ24vDYEgyVCdMLOZdjCp1JiPVPFmA7WFpEan2KQi801POIXTCV4ztL5LpFWew5-q9zAlOlVP2OZ5j2IemICiEUz40YZ0P9cOOzsZyX7U2O1NwDG4
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=5761627e0efe&token=JWK9v6Z9iGBG3C6T9ysv3ILxwTS7CBIGycPW1Zjw6WKRT8OjFlCDNvYKt5Ppi26EvwltCsc_qyANClbgbD7Za9C9zNfxZbZj6croITAj8BeiM2SrioVPsfY6es2o2sGlHagutlu2zsZ7B3PbGHzbxejkxJZWXExTdVtfgNAY7-M
 #EXTINF:-1 tvg-id="ufc" tvg-name="UFC Channel" tvg-logo="https://i.ebayimg.com/images/g/2jYAAOSwBG9nT~TJ/s-l1200.jpg" group-title="RKDA TV",UFC Channel
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -357,16 +369,16 @@ https://tvplay.my.id/tvku/token/event8/play.m3u8?id=5761627e0efe&token=D77Og5ulE
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
-https://tvplay.my.id/tvku/token/event8/play.mpd?id=7a13c325d24f&token=ns4AH0rhxiaIVJR9cAu9SH9SCKtRzVvnvMLFcv_s7-6yqR78tNLIMj0z8uBxtaMjnfTa-hFGsVPUByGjCqzcU1e0bEynVgD_K86tp7htQfRAcEhNuiQlWDdZMx7_Hd8n246RY-tO0evatj9pZzDslu51l28YUQ0NfmS6PwCbvPo
+https://tvplay.my.id/tvku/token/event8/play.mpd?id=7a13c325d24f&token=KlGssFtnsLfaYgQ4MV6VshJR-250t_5Vxzf-TMifWF5ki0M1PElcBcaRzngbEXqTuwkx2Z8eSXHVbn3NViinc2tlkgZyP29ApLivDnP7WT-7YQnif8EqMla2mJzevYRNp_YDjvkpblKSJA3kHfn-aJEd_pmhA-DgEu_6hj49h9s
 #EXTINF:-1 tvg-id="inews" tvg-name="iNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Inews.png" group-title="RKDA TV",iNews
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=e90b9923685a&token=oopPHoJvW6k0aD0--oEjMQ7ICNjnNj_YhQJI5_QPcX_BnvCyw9FLbDKAnmehrPf5XzCwpNfqz8fCe4lm9FFGdMJjsJM3vAkevaIMMfAlSdY_bf9ZlarUjjPHNVbXY9tLAJ4wd2wRZd9OJJud7a2-c07THXp_vpifPw271AbzCVY
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=0e08eddf5014&token=FSycp4bfF1y3Z_f8rrAOMNdOyAxyeoRIAYnYgvHYHL1-z68y2R_K6zElIbjFAM-bdrDeeRAzy7D351m2l76LfUwweo-rxSR5qX0dx0O-_sYjH-HDDGyU7ioYIOsFD8fH7sNLTjp16iCAoDLTO98CbTLr7CMECBpyPxJnJ1tO0LM
 #EXTINF:-1 tvg-id="tvone" tvg-name="tvOne" tvg-logo="https://images.seeklogo.com/logo-png/46/1/tvone-logo-png_seeklogo-461423.png" group-title="RKDA TV",tvOne
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvplay.my.id/tvku/token/event8/play.m3u8?id=303b03c1c420&token=TIajv2qmV2ur0YYMg6B3XzFeu6ainHeeVGi1gBsZsNJ_8oEs39Qr_DYgx8uyzgR2jQZTWgjLFwa0z8PQGrbpgOwjomdVDdki-ju4QlV6Q4k_hP3JzUaq-OYrio9ve1wT6L4gFWTe7ZsJ9mkE8ETGpXkKJwCt1BRz4J73kF-aRzg
+https://tvplay.my.id/tvku/token/event8/play.m3u8?id=6fefe6dd9d11&token=X4f7kjhK9ruWfKq5A_EyDGClP5hEfaOVpCr_Ay78jvapIBRNbysh8NeYaVROmR9WXbs3uwV8SYAK-Fy9UL__SjCSQ2W-sHLRaoXLpkj6LgEoj8cewAtBhaZC1UZbMo3V35Kwq3z2WpXxB2Ye6zq7wreVWNdC3-VN6J2jn9h6sJs
