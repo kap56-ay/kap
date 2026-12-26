@@ -1,33 +1,43 @@
-name: Fetch IPTV plx
+name: Update cokott Pl
 
 on:
-  schedule:
-    - cron: '*/30 * * * *'
-  workflow_dispatch:
+  workflow_dispatch: # Cuma bisa di-run manual & ditembak cron-job.org
+  # schedule: # INI DIMATIIN DULU, BIAR GAK BENTROK
+  #   - cron: '*/15 * * * *'
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-rama2
+  cancel-in-progress: false
+
 jobs:
-  fetch:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Fetch plx
-        env:
-          plx_JSON: ${{ secrets.plx_JSON }}
-        run: python3 ft_pl.py
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-      - name: Commit and push if changed
+      - name: Install requests
+        run: pip install requests
+
+      - name: Jalankan upd.py
+        run: python ft_pl.py
+
+      - name: Commit & Push hasil
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
           git add plx/*.txt
-          if git diff --staged --quiet; then
-            echo "Tidak ada perubahan playlist."
-          else
-            git commit -m "chore: update IPTV plx"
-            git push
-          fi
+          git diff --cached --quiet && echo "Tidak ada perubahan, skip push" || git commit -m "Update pl otomatis"
+          git push || echo "Gagal push, mungkin tidak ada perubahan"
