@@ -4,7 +4,7 @@
 # TOTAL CHANNELS COUNT: 27
 # LIVE EVENTS: 6
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 26-12-2026 20:00:55 WIB
+# LAST UPDATED: 26-12-2026 20:15:36 WIB
 # WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
 #EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - WILLOW FHD
@@ -253,6 +253,10 @@ https://file.genoads.com/ch1.m3u8
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-id="16190" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4423%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F4432%2Fimage" group-title="FOOTBALL - American Football",[🟡 UPCOMING] Minnesota Vikings vs Washington Commanders - 27/12/2026 08:00 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="1005" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F5%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F6%2Fimage" group-title="FOOTBALL - Championship",[🔴 LIVE] Bolton vs Burnley - 26/12/2026 19:30 WIB | CBS GOLAZO AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 #EXTINF:-1 tvg-id="16171" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F5%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F6%2Fimage" group-title="FOOTBALL - Championship",[🔴 LIVE] Bolton Wanderers vs Burnley - 26/12/2026 19:30 WIB | CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-id="16172" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F15%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F36%2Fimage" group-title="FOOTBALL - Championship",[🔴 LIVE] Sheffield United vs Middlesbrough - 26/12/2026 19:30 WIB | CRICFy LIVE
