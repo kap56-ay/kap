@@ -1,16 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE NOW",DONASI ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-#EXTINF:1 tvg-id="vidio-6786" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE NOW",[ 🟢 LIVE ] NFL CHRISTMAS: LOS ANGELES RAMS VS SEATTLE SEAHAWKS - NFL (08:05 WIB • 26/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-referrer=https://m.vidio.com
-#EXTVLCOPT:http-header=Referer: https://m.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/6786.drm
-https://maling.pl/dipidi2/6786.mpd
 #EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="UPCOMING",DONASI ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #EXTINF:1 tvg-id="vidio-22935" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] HONG KONG EASTERN VS TAOYUAN PAUIAN PILOTS - EASL (15:00 WIB • 26/12/2026)
@@ -393,6 +383,16 @@ https://maling.pl/dipidi2/22022.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/22566.drm
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+#EXTINF:1 tvg-id="vidio-22038" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] CRYSTAL PALACE VS BOURNEMOUTH - PREMIER LEAGUE (02:20 WIB • 31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-referrer=https://m.vidio.com
+#EXTVLCOPT:http-header=Referer: https://m.vidio.com
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/22038.drm
+https://maling.pl/dipidi2/22038.mpd
 #EXTINF:1 tvg-id="vidio-22037" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] COVENTRY CITY VS BRENTFORD - PREMIER LEAGUE (02:20 WIB • 31/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -423,16 +423,6 @@ https://maling.pl/dipidi2/22893.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/22035.drm
 https://maling.pl/dipidi2/22035.mpd
-#EXTINF:1 tvg-id="vidio-22038" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] CRYSTAL PALACE VS BOURNEMOUTH - PREMIER LEAGUE (02:20 WIB • 31/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-referrer=https://m.vidio.com
-#EXTVLCOPT:http-header=Referer: https://m.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/22038.drm
-https://maling.pl/dipidi2/22038.mpd
 #EXTINF:1 tvg-id="vidio-22022" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] ASTON VILLA VS LIVERPOOL - PREMIER LEAGUE (03:05 WIB • 31/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
