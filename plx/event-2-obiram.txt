@@ -1,10 +1,10 @@
 #EXTM3U
-# LIVE CHANNELS COUNT: 7
+# LIVE CHANNELS COUNT: 13
 # UPCOMING CHANNELS COUNT: 0
-# TOTAL CHANNELS COUNT: 7
-# LIVE EVENTS: 2
+# TOTAL CHANNELS COUNT: 13
+# LIVE EVENTS: 3
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 26-12-2026 14:45:35 WIB
+# LAST UPDATED: 26-12-2026 15:00:48 WIB
 # WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
 #EXTINF:-1 tvg-id="22810" tvg-name="D3 T20 Trophy" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w%26s%3D10&away=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w%26s%3D10" group-title="LIVEXO - D3 T20 TROPHY",[🔴 LIVE] D3 T20 Trophy - T SPORTS FHD
@@ -25,6 +25,28 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-id="22876" tvg-name="Sydney Sixers vs Brisbane Heat" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187764%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187736%2Fimage" group-title="LIVEXO - BIG BASH LEAGUE",[🔴 LIVE] Sydney Sixers vs Brisbane Heat - TAPMAD FHD
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd
+#EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd
+#EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - FANCODE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - SKY CRICKET FHD
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/FRFRFRa.m3u8|Origin=http://www.fawanews.sc
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png" group-title="Boxing",[🟡 UPCOMING] ONE Fighting Championship - 01/01/2027 12:00 WIB | Friday Fight FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
@@ -144,45 +166,39 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="45" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F40%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F34%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Aston Villa vs Leeds United - 26/12/2026 12:30 WIB | SK LIVE
+#EXTINF:-1 tvg-id="32" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F46%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F9%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Blackburn Rovers vs Birmingham City - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="34" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F5%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F6%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Bolton Wanderers vs Burnley - 26/12/2026 12:30 WIB | SK LIVE
+#EXTINF:-1 tvg-id="50" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F36467%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F238%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Boreham Wood vs Wealdstone - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="31" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F15%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F36%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Sheffield United vs Middlesbrough - 26/12/2026 12:30 WIB | SK LIVE
+#EXTINF:-1 tvg-id="33" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F61%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F25%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Cardiff City vs Millwall - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="32" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F46%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F9%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Blackburn Rovers vs Birmingham City - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="52" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2352%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2346%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Celtic vs Motherwell - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="50" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F36467%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F238%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Boreham Wood vs Wealdstone - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="35" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F47%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F45%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Charlton Athletic vs Southampton - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="33" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F61%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F25%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Cardiff City vs Millwall - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="43" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Everton vs Sunderland - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="52" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2352%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2346%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Celtic vs Motherwell - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="46" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F43%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F30%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Fulham vs Brighton & Hove Albion - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="35" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F47%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F45%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Charlton Athletic vs Southampton - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="47" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F32%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F50%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Ipswich Town vs Brentford - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="43" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Everton vs Sunderland - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="51" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F31%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23957%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Leicester City vs AFC Wimbledon - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="46" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F43%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F30%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Fulham vs Brighton & Hove Albion - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="39" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F92%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F8%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Lincoln City vs West Bromwich Albion - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="47" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F32%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F50%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Ipswich Town vs Brentford - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="40" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F24%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Portsmouth vs Watford - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="51" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F31%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23957%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Leicester City vs AFC Wimbledon - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="37" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F21%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F27%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Preston North End vs Derby County - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="39" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F92%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F8%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Lincoln City vs West Bromwich Albion - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="36" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F1%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F58%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Queens Park Rangers vs Bristol City - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="40" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F24%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Portsmouth vs Watford - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="38" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F29%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F64%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Stoke City vs Wrexham - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="37" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F21%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F27%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Preston North End vs Derby County - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="44" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Tottenham Hotspur vs Bournemouth - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="36" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F1%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F58%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Queens Park Rangers vs Bristol City - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="41" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F37%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F263%2Fimage" group-title="FOOTBALL",[🔴 LIVE] West Ham United vs Norwich City - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="38" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F29%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F64%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Stoke City vs Wrexham - 26/12/2026 15:00 WIB | SK LIVE
-https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="44" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Tottenham Hotspur vs Bournemouth - 26/12/2026 15:00 WIB | SK LIVE
-https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="41" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F37%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F263%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] West Ham United vs Norwich City - 26/12/2026 15:00 WIB | SK LIVE
-https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="42" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F74%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Wolverhampton vs Swansea City - 26/12/2026 15:00 WIB | SK LIVE
+#EXTINF:-1 tvg-id="42" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F74%2Fimage" group-title="FOOTBALL",[🔴 LIVE] Wolverhampton vs Swansea City - 26/12/2026 15:00 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-id="49" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL",[🟡 UPCOMING] Hull City vs Liverpool FC - 26/12/2026 17:30 WIB | SK LIVE
 https://file.genoads.com/ch1.m3u8
