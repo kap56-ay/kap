@@ -41,9 +41,7 @@ https://maling.pl/dipidi2/22208.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/22204.drm
 https://maling.pl/dipidi2/22204.mpd
-#EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="UPCOMING",DONASI ++
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-#EXTINF:1 tvg-id="vidio-9182" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] ASTON VILLA VS LEEDS UNITED - PREMIER LEAGUE (19:00 WIB • 26/12/2026)
+#EXTINF:1 tvg-id="vidio-9182" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE NOW",[ 🟢 LIVE ] ASTON VILLA VS LEEDS UNITED - PREMIER LEAGUE (19:00 WIB • 26/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-referrer=https://m.vidio.com
@@ -52,8 +50,8 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/9182.drm
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:1 tvg-id="vidio-19388" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] RAJADAMNERN 2026 SUPER WELTERWEIGHT - SUPER LIGHTWEIGHT - VACANT SUPER BANTAMWEIGHT TITLE (19:10 WIB • 26/12/2026)
+https://maling.pl/dipidi2/9182.mpd
+#EXTINF:1 tvg-id="vidio-19388" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE NOW",[ 🟢 LIVE ] RAJADAMNERN 2026 SUPER WELTERWEIGHT - SUPER LIGHTWEIGHT - VACANT SUPER BANTAMWEIGHT TITLE (19:10 WIB • 26/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-referrer=https://m.vidio.com
@@ -62,8 +60,8 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/19388.drm
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:1 tvg-id="vidio-6685" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] SHEFFIELD UNITED VS MIDDLESBROUGH - EFL CHAMPIONSHIP (19:25 WIB • 26/12/2026)
+https://maling.pl/dipidi2/19388.mpd
+#EXTINF:1 tvg-id="vidio-6685" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE NOW",[ 🟢 LIVE ] SHEFFIELD UNITED VS MIDDLESBROUGH - EFL CHAMPIONSHIP (19:25 WIB • 26/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-referrer=https://m.vidio.com
@@ -72,7 +70,9 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/6685.drm
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+https://maling.pl/dipidi2/6685.mpd
+#EXTINF:-1 tvg-id="" tvg-name="DONASI ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="UPCOMING",DONASI ++
+https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #EXTINF:1 tvg-id="vidio-22599" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] ALTEKMA VS FENERBAHCE MEDICANA - TURKISH MEN'S VOLLEYBALL LEAGUE (19:55 WIB • 26/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -332,7 +332,7 @@ https://maling.pl/dipidi2/19623.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/22566.drm
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+https://maling.pl/dipidi2/22566.mpd
 #EXTINF:1 tvg-id="vidio-6685" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] WREXHAM VS BLACKBURN ROVERS - EFL CHAMPIONSHIP (00:55 WIB • 30/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -452,7 +452,7 @@ https://maling.pl/dipidi2/22036.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://maling.pl/dipidi2/6685.drm
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+https://maling.pl/dipidi2/6685.mpd
 #EXTINF:1 tvg-id="vidio-6685" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="UPCOMING",[ ⏳ BELUM MULAI ] WREXHAM VS BOLTON - EFL CHAMPIONSHIP (21:55 WIB • 01/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; BRAVIA 4K UR3 Build/QTG3.200305.006.S29) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-origin=https://m.vidio.com
