@@ -1,24 +1,75 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="zrknxs5y3mwcwql" tvg-name="🔴 [LIVE] [10:30 26/12] ⚽ Golden State Warriors [30 - 24] Denver Nuggets (Hiệp hội Bóng rổ Quốc gia) | Official" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2Fdf3f6f8bb17fd1c618f60f0b14637140.png&away=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F403a12aa187f47045c18d137cd8103dc.png" group-title="COLA TV",🔴 [LIVE] [10:30 26/12] ⚽ Golden State Warriors [30 - 24] Denver Nuggets (Hiệp hội Bóng rổ Quốc gia) | Official
-#EXTVLCOPT:http-referrer=https://colatv99.live/
-#EXTVLCOPT:http-origin=https://colatv99.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=734c79c95539&token=u4553eWRUoXkpK75fwOntTh6q8tzdjHlu2KlRN-5hkKw-Q78BUvL5-ZM-JK4aqEDAjyEpV7olWtriNMOsl8p_dONClY7JMRjgyrdWMzhmqfJmIaMpeLya8EzFu_IPiKBuNQaCHl146mbFZC7ElXJDAj9vcIPUCsTzfcXH2Tjt0Q
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/273/845273-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[LIVE] Korean V-League 2026/27 - Hyundai Skywalkers vs KEPCO
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=f4ee17263506&token=CyzUVRLBxJ6X92bNmQdPO-yl0ZnMRktCtObcZx8awmEGpPNehg1nvPmxTIduQJz6I27tFCxApkZd2fmW9TLbtjtf45CsNvuN7DWbQsBcJSHNhW60PZ1VzeIDAWCRLsQkxqXy6RrYG5SU-ZUVGBe184Aq8KIwj_mO-XfQ57EEyA0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=2ef0a05a179c&token=8uMDLHKIbVP8d2fA9pDg3AmGEajCMjR9j3XzfFzyJX1Uv3xUQzjKV21CTqxzyt6u8z4lbmFu5Iz_x1GEHltwKtkezNTWmlqthwR7TXS_fPVNn9nPaTK1O5J8pngsFc1HbSoA7e0L9QCtK8qczHCPFuGCVbzxE6coJbeid-91pKA
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/250/845250-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[26/12 14:00 WIB] Korean V-League 2026/27 - Korea ex Corp vs IBK Altos
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=92613c253aee&token=miu2arP0KRJeHkT4gLOfp608xQ6jl7HDpM5w4v9fBkuCg6g6s0M8dcnPII4kvS_LJC-e9yfyIwKr5ENeaI0Z32tH2VN_1ps77wphUqIASYZlD7k_XHau6VLyeT0liCughBZ7xh93lwnYtdRtaWvq-4h_Rj-c9cW_5EYobPWzZik
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=4ab539fedda6&token=mmakrYl2JQtkNIrjgb-Vz90u3g9VW9QFipEfRHCnhqL2k-id156lf5bxCKQarccckkxNOjOsvbYMaNIKpxafEZibcGfTXgyLQZQlDZiklezGblJukcqk_Klk6VAqprp2VyKK8n307UNisT8u5102TH48U855cOuabCIh_5lFvks
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/062/845062-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[27/12 12:00 WIB] Korean V-League 2026/27 - Samsung Bluefangs vs Wooricard
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=4949a9af304f&token=-Hc785xJ8WXV2V4cjhHWKQP-giUFA8DXk5DysNIxJtXq4jx-HTLdTLJAUyw0A3DaB4O_0BhfpbYwvki4nr8jmmvE00r1IUbDV0Bp-o8K7O9PfaabuKSPichghnD4YaJjIoX-iGL_wmfsf0jm-yuybl6cZvTWKCS1cBEChug7RGc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=2ef0a05a179c&token=8uMDLHKIbVP8d2fA9pDg3AmGEajCMjR9j3XzfFzyJX1Uv3xUQzjKV21CTqxzyt6u8z4lbmFu5Iz_x1GEHltwKtkezNTWmlqthwR7TXS_fPVNn9nPaTK1O5J8pngsFc1HbSoA7e0L9QCtK8qczHCPFuGCVbzxE6coJbeid-91pKA
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/040/845040-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[27/12 14:00 WIB] Korean V-League 2026/27 - Soop vs Hyundai Hillstate
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=42d0e4a861f6&token=eA4jbYg5LbfivwaMeiTUV5Algw2_0zJGG-gXKztP-5v6UUzpU_8idhAYQpObyeZDqvxFsZsUlzWzumuWmtdfMVmTo0pWE-4N5hPJs5uN9vz9dfUeccrVXIbQmeNH7XGdLLPr-gYjWozOaj7SYwoF0Ta9SoRcWxAyMBjutHfpn0s
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=4ab539fedda6&token=mmakrYl2JQtkNIrjgb-Vz90u3g9VW9QFipEfRHCnhqL2k-id156lf5bxCKQarccckkxNOjOsvbYMaNIKpxafEZibcGfTXgyLQZQlDZiklezGblJukcqk_Klk6VAqprp2VyKK8n307UNisT8u5102TH48U855cOuabCIh_5lFvks
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/067/845067-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[29/12 17:00 WIB] Korean V-League 2026/27 - KB Stars vs Korean Air
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=75dcf76dfb66&token=X6giqq5g0VBI_tz7jQX8-YFa8UCw7frfjMdszepraYZcRUeoZ11FlIkJm8_UL1n-pHZ52tWipg1oL6CytLqH-jM5csFXrto56TnzT-pWISwMfi2xnyye6kS3Mj67Xjp8xQEA16OIKBWbZ3Ea65AAPSDML5S_9eaaWh44IO4NBq4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=2ef0a05a179c&token=8uMDLHKIbVP8d2fA9pDg3AmGEajCMjR9j3XzfFzyJX1Uv3xUQzjKV21CTqxzyt6u8z4lbmFu5Iz_x1GEHltwKtkezNTWmlqthwR7TXS_fPVNn9nPaTK1O5J8pngsFc1HbSoA7e0L9QCtK8qczHCPFuGCVbzxE6coJbeid-91pKA
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/671/866671-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[29/12 17:00 WIB] Korean V-League 2026/27 - GS Caltex vs HK Pink Spiders
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=6a6a7d198158&token=NGip6oUpde-ByBwijZvLY2byr5IV7WhMXhhqIuVPyP1QEmDLKni0m3ymR7kFMmUG9NkPkJZDLGdpQPiQONidlNvu6XYZ7ud9meamG_hZTOr2nE8ZmRMvqzgDjNiq5ruVBAV-iDmCV9NgFfnPxrHe050oRQyALpYBuzpRqzdz1UI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=4ab539fedda6&token=mmakrYl2JQtkNIrjgb-Vz90u3g9VW9QFipEfRHCnhqL2k-id156lf5bxCKQarccckkxNOjOsvbYMaNIKpxafEZibcGfTXgyLQZQlDZiklezGblJukcqk_Klk6VAqprp2VyKK8n307UNisT8u5102TH48U855cOuabCIh_5lFvks
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/671/866671-SNAPSHOT-xl.jpg" group-title="LIVE EVENT VISION+",[29/12 17:00 WIB] Korean V-League 2026/27 - GS Caltex vs HK Pink Spiders
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tvplay.my.id/tvku/token/event1/play.php?drm=1&id=6a321589507b&token=t6ZiB_jvWWjgpV2tasm-RJxPljc-qILvcSyK0Y4wrQsrfilFw5pOXVIq6vPqPxwf8bgd5hm8eBcQO-nXFuzY4YH88jBYJggvknwBPUNXWPZyt9_ea5SgBomoULe9N3vXX5lZALwJNAipqlJkEaIpzVBcbOlE2DNIxuScmeizmU4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=4ab539fedda6&token=mmakrYl2JQtkNIrjgb-Vz90u3g9VW9QFipEfRHCnhqL2k-id156lf5bxCKQarccckkxNOjOsvbYMaNIKpxafEZibcGfTXgyLQZQlDZiklezGblJukcqk_Klk6VAqprp2VyKK8n307UNisT8u5102TH48U855cOuabCIh_5lFvks
 #EXTINF:-1 tvg-id="527rjswdnoru4ke" tvg-name="🔴 [LIVE] [12:00 26/12] ⚽ Wonju Dongbu Promy [23 - 14] Anyang KGC (Giải bóng rổ nam Hàn Quốc) | Official" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2Fe94f441698752284a7b2f6c37ea3aee6.png&away=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F30683c359531664a5b97f129c047fcdc.png" group-title="COLA TV",🔴 [LIVE] [12:00 26/12] ⚽ Wonju Dongbu Promy [23 - 14] Anyang KGC (Giải bóng rổ nam Hàn Quốc) | Official
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a346f3a84c22&token=FcTR1YN0fkYwNSLlBPEmTSej4Up5GbWpsONzI8AZO0tmdERqtHxugxSsuEf_idcjB29dT5Lt2m87lCHOa45gDSj3nTU3iPFUgk4x08SDEnWA4IsvWRW-A8hhFr-tUWuU6kU-kOlTS7K0hrf2BqzY-3xUrcibyAhfE8owgnSOoJQ
-#EXTINF:-1 tvg-id="j374oi41n80cgqo" tvg-name="[UPCOMING] [14:00 26/12] ⚽ Lee Man vs Kowloon City (Cúp Ông lão Hong Kong) | BLV AQUA" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8488d5d93a28b78eaeae55758ad25fb5.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff7f89db4df9b2fed5ebbda7b1b015873.png" group-title="COLA TV",[UPCOMING] [14:00 26/12] ⚽ Lee Man vs Kowloon City (Cúp Ông lão Hong Kong) | BLV AQUA
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=925ff1192dfa&token=ChqY-4ec5rKfolpaOWjDAYAGltWdUk_vC4KVlECCedax9BpPmfOIKk5Jg64V1fJk1fujIn-9IqnpwrjTZsL4SijUjNA3m5h1dk27CLI55yEMuY42vFPaXYz55F3oLeU3eh6ZNY-F94izsIXPuUvO9y1H-XzAkbgCMFPeLR0B84s
+#EXTINF:-1 tvg-id="j374oi41n80cgqo" tvg-name="[UPCOMING] [14:00 26/12] ⚽ Lee Man vs Kowloon City (Cúp Ông lão Hong Kong) | BLV REDBULL" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F8488d5d93a28b78eaeae55758ad25fb5.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff7f89db4df9b2fed5ebbda7b1b015873.png" group-title="COLA TV",[UPCOMING] [14:00 26/12] ⚽ Lee Man vs Kowloon City (Cúp Ông lão Hong Kong) | BLV REDBULL
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=07f04b86eb21&token=jowSPyoQRys9OaWaelsmIaLB2lX-FkpOtgtxweLqFXbbwWCTGXmyV6lvpWD0Jf7rCxmn-vhjpDwybp3HkV56JS6sXyDxoAFEweOEhTKgCdyhY0udPUt_uUjCp4Fguy-LqoYuUvnC0F-s_OoUyeNrwHAU558KS5K2E0hiCW02Y5E
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=66d8e0c8d3c2&token=4TOsV5w24e5-zIjE6I-Z6kvR9wdEdGORtkMBNnpa1xD7MgNyF_7FUA7MiWs9VRse_pSEZNEPVm5ESLEtugd9QaxjkxEWeMi2gqiLcNxqqE5-5BYsiIgdO9gn0rCYBhACdNhjDFC4b7KppmyewpCNcURLUwcfMfJum9RWFD1r8Eg
 #EXTINF:-1 tvg-id="edq0esdrl5vaekx" tvg-name="[UPCOMING] [14:30 26/12] ⚽ Busan KTF Sonicboom vs KCC Egis (Giải bóng rổ nam Hàn Quốc) | BLV POCARI" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F624b1a84ff50919f44835640108bdd42.png&away=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F0add24fc964de3ea25e83417aa301f81.png" group-title="COLA TV",[UPCOMING] [14:30 26/12] ⚽ Busan KTF Sonicboom vs KCC Egis (Giải bóng rổ nam Hàn Quốc) | BLV POCARI
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=899d7700f4b8&token=8eeVNAwsO_JTj4Z6NKz6yJ-_dW4F6K5d5upaB26heqY3BFNccssBpGK-ypGFpYAaxiTiEBgu0q0RjKItibBvXfx24tndD8Fh7HZrVQO2VD-ezSrTvFm4GNuXddbyupuAKVx_CjgrspkXVhLRiPoVmlTcrTCjIuBeoJSCfBASeXc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=899d7700f4b8&token=K3RWH7r1mN9Et--xdcfFjZyaiTgyDiajh6YUE9FecfZwjeCD02FWtl2w0FXvASaff0y4DElgoLZLztCe43Ps7qZbSFpFtJguH51oa4eD6zznSOVunDJ8tcX43evamiYPsGWNNiBvJkPB8poxv4bIv2u1V8F4V4q35JxUHEuPndA
 #EXTINF:-1 tvg-id="wv784sx9o4pfoqr" tvg-name="[UPCOMING] [15:30 26/12] ⚽ Tasmania JackNgười Nhảy vs South East Melbourne (Liên đoàn Bóng rổ Quốc gia Úc) | Official" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F5bb229debebf925ddf93351301f54b40.png&away=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2Ffb957ad093d309e8c337aeb83ebe7857.png" group-title="COLA TV",[UPCOMING] [15:30 26/12] ⚽ Tasmania JackNgười Nhảy vs South East Melbourne (Liên đoàn Bóng rổ Quốc gia Úc) | Official
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
@@ -28,17 +79,17 @@ https
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=d11bab2eaee6&token=RewArzHwtWJIATrBsJnZ9HCAP_xi9j_-6ZRGNdS2GIclqxGCjZXGLupVfl0L3_6Ucu3d_VPTjFdVoDnQAx3TGR06VI4h6YS7cOUJD3bPv6FCnxeveF4l-eXaHtJ9Y3GApXyWQvrtxSXOxIfshQChuYrRBy67nF7Gv3Zvs0yU-ho
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=d11bab2eaee6&token=_-4ptWZmJYJid4gH8fBLNEKcJsMd5tc7TrEqP7qtiTRR0epOo2AKkA9abk_VbCA8f6qN72IpvVt6oGhY55pgzIU2OQ0iEO5rGuzvGeO2veVPHXOO66tcncPe3IR1XiNRxWA3nxoSDQY0R9M-ibl0HFfhDomNWA0f3nBcFHtgP7M
 #EXTINF:-1 tvg-id="vmqy9iv43rjtgk9" tvg-name="[UPCOMING] [15:30 26/12] ⚽ Malut United vs Dewa United FC (Turnamen sepak bola Liga 1 Indonesia) | BLV TEPPY" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F2a0ed6cd242323e53d426715a55aedc0.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F76db1148a0e8a7c8e98ab05814cab691.png" group-title="COLA TV",[UPCOMING] [15:30 26/12] ⚽ Malut United vs Dewa United FC (Turnamen sepak bola Liga 1 Indonesia) | BLV TEPPY
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=d15476bc4068&token=OedHZMFZQ4W51LZnFktgVO71K5-g7kDGw3j1pEL7m1Ikbukp2bI_hoRwaURfXG_0P7IdoJSI8a7csyxzsAVbH0R2izCTw8PolEM9EkkEqD-wKAAgLy950GOQoKLSWB3ogYqTkJP3l3t62Cej12cmXW2TQUBHRpQccGUjYlrIdxA
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=d15476bc4068&token=Hg6Z0ay33ZeCostwIQwFxh7VSDyJ9pOCgDnzMA_QLjdRbertYaSyfi3DmRPRIT8gOv5S0f7mZolP5NtoOcVyIXQEHKnmFgi1OS7NgV5kYt9OAlrrnnD0j46mUYMFDtchWEz1dcC2SAGA_9ddpnn3THAMTrqJ8NIcsCJHY4mLtdw
 #EXTINF:-1 tvg-id="ndqmliwex3zhrkv" tvg-name="[UPCOMING] [15:40 26/12] ⚽ Western Sydney vs Newcastle Jets (Giải vô địch quốc gia Úc) | BLV SAMURAI" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F65ad5821ea90c2eb91c4c159c6e62745.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fcb7c21cdf0ae82e8a97065118f89f816.png" group-title="COLA TV",[UPCOMING] [15:40 26/12] ⚽ Western Sydney vs Newcastle Jets (Giải vô địch quốc gia Úc) | BLV SAMURAI
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=88a9bbe581bf&token=HFm-nBMmzEfMankzsW4KlvtK5U3_Avq627u8E4igtskSJcJ0PwUCE4gCPOStvRr_SatoRRm5oHGH_M2pnJ6uO253mAY7Zk4uTJySQX87zxicgdh1vHyQyrrdLSWizUt-XWq7dgVNXIJk8tyso3dMjgiVIRIBmYGMU3vR5O95ZTc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=88a9bbe581bf&token=pIcQCGGncEd3GO1N1rcPoT9mrPI1ZcwnQ3Bhi5yzh3C3fm1F7fAAVQRiwKVs4fypa5cI8R7SuxLzl94OhUfanxtd4vl998P7DGDsihNkyMnExxHeci4Q4CclLsgzH_KMZpCz8efqA1W_ymF9xOZW8n8gtd8_LZVY_Ek22KfnWM0
 #EXTINF:-1 tvg-id="wv78xiv4j0ycokr" tvg-name="[UPCOMING] [18:00 26/12] ⚽ Buriram vs Bangkok Utd (Liga Thailand 1) | Official" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F649a85f258f62ec83a62983488e4b347.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F5cd8cd571685287d0cb678034d78b9bd.png" group-title="COLA TV",[UPCOMING] [18:00 26/12] ⚽ Buriram vs Bangkok Utd (Liga Thailand 1) | Official
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
@@ -48,17 +99,17 @@ https
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=e0343d83ecb9&token=1YT5yWOIWCTEar1lDNSF1QG2M6jYMrXVhIcMRQklcJnN8JL-U0nzsnnnilUg5zcyaiz0OAyssQGlC-MSuUafxnYVywjRyDkuFnIoNIDaLcfZrb_5rbt1QA4UVmwiSs7XizjVHVVrDCLCr2TJeNbmuA6J01uyz0HCzy0EBHOBlbY
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=e0343d83ecb9&token=fZj8mkkVBf1QqJJ-orxEmFLhrD6q9Wq__5IU5xpvfaux5zY4-vzn17ocEylng4YtrSyz21gbKXes8EDfLCHY-hIGEl3RJpMKhyIkTLtCXW40AKhN1Tiydtm5aWUiU2UbWjSqle-czdSJlmR8BZZnsEojX5CX86qb35AhxmyHnEA
 #EXTINF:-1 tvg-id="ndkzysnw86jax73" tvg-name="[UPCOMING] [18:35 26/12] ⚽ Beijing Shougang vs Guangdong Southern Tigers (Giải bóng rổ nam Trung Quốc) | BLV ROCKSTAR" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F46cf02209721e88c21a85f35faeaa5f1.png&away=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F5689743705f1852f10597c559323f04a.png" group-title="COLA TV",[UPCOMING] [18:35 26/12] ⚽ Beijing Shougang vs Guangdong Southern Tigers (Giải bóng rổ nam Trung Quốc) | BLV ROCKSTAR
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=7ad37549d5fa&token=MzHKw3oQa13w0UZ46mGd3mG1fXz3CCKyciP5pq1UsmKaJfL-HSGhB1KxLEOQXxr1ceKeit148FDkh6C5c437ulwSEy9MSQGf7JhWu0qMQkW0O8EST4Tl3jw3AUesuSKAf__ZINqRkf_9hJMIU-SgyssQvDP1IY3Nz2dHOlgZcds
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=7ad37549d5fa&token=tioeKzSkAaVJ_2yODJvy8_mkjI2V5gJ_bEbAMAMIYphkRR4-evBD6-5Mkii47Zd1ePww64bHe5xIJN8yogZZTwL2jEff1qHspXedqBx8rhr9PYl6Oeaha03qnU2wv2WKKaFNLnrwfJwz5UgisV_DrASV8QVuA0isP_uhAkyTUZY
 #EXTINF:-1 tvg-id="9gkl6s68ypptmkx" tvg-name="[UPCOMING] [18:35 26/12] ⚽ Shanxi Fenjiu vs Qingdao Guoxin Aquatic Products (Giải bóng rổ nam Trung Quốc) | BLV POCARI" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2Ff7ad4ca154d205eb1799c5a1d1ff3370.png&away=https%3A%2F%2Fimg.cltvap.cc%2Fbasketball%2Fteam%2F8265cde14b18d7e3716bb1e0b0aed623.png" group-title="COLA TV",[UPCOMING] [18:35 26/12] ⚽ Shanxi Fenjiu vs Qingdao Guoxin Aquatic Products (Giải bóng rổ nam Trung Quốc) | BLV POCARI
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=899d7700f4b8&token=8eeVNAwsO_JTj4Z6NKz6yJ-_dW4F6K5d5upaB26heqY3BFNccssBpGK-ypGFpYAaxiTiEBgu0q0RjKItibBvXfx24tndD8Fh7HZrVQO2VD-ezSrTvFm4GNuXddbyupuAKVx_CjgrspkXVhLRiPoVmlTcrTCjIuBeoJSCfBASeXc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=899d7700f4b8&token=K3RWH7r1mN9Et--xdcfFjZyaiTgyDiajh6YUE9FecfZwjeCD02FWtl2w0FXvASaff0y4DElgoLZLztCe43Ps7qZbSFpFtJguH51oa4eD6zznSOVunDJ8tcX43evamiYPsGWNNiBvJkPB8poxv4bIv2u1V8F4V4q35JxUHEuPndA
 #EXTINF:-1 tvg-id="ndkz6i3p9e3sxq3" tvg-name="[UPCOMING] [19:00 26/12] ⚽ Port FC vs Uthai Thani (Liga Thailand 1) | Official" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ffb00f7ae0bf4530e86baf7bec110f69f.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0bebca8b04365cbdf36703122a59189c.png" group-title="COLA TV",[UPCOMING] [19:00 26/12] ⚽ Port FC vs Uthai Thani (Liga Thailand 1) | Official
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
@@ -68,22 +119,22 @@ https
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=66d8e0c8d3c2&token=NFo9Nqk9t6QzgZZlx8WfY-ANlFGjdhJ3xHSY5kCcS-WbWwK8MhbxNNMqis-eTHxzwX0zxZNs8I22jAoG3FHc3vymaJ59yKTG1x6FIX3MXXyII9edcOxDXTqeZc44JzOMeTovZxyQg2gXFVOXDJlgov8PRISvvYBD8_-9iqmbboc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=66d8e0c8d3c2&token=4TOsV5w24e5-zIjE6I-Z6kvR9wdEdGORtkMBNnpa1xD7MgNyF_7FUA7MiWs9VRse_pSEZNEPVm5ESLEtugd9QaxjkxEWeMi2gqiLcNxqqE5-5BYsiIgdO9gn0rCYBhACdNhjDFC4b7KppmyewpCNcURLUwcfMfJum9RWFD1r8Eg
 #EXTINF:-1 tvg-id="jr7owip092jcgq0" tvg-name="[UPCOMING] [19:00 26/12] ⚽ Persijap Jepara vs PSM Makassar (Turnamen sepak bola Liga 1 Indonesia) | BLV SPRITE" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Ff4bd932b7d276a93696f4491f334c932.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F0d74d0d263697b29a9ad3bfc78a6cc46.png" group-title="COLA TV",[UPCOMING] [19:00 26/12] ⚽ Persijap Jepara vs PSM Makassar (Turnamen sepak bola Liga 1 Indonesia) | BLV SPRITE
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=85e62d7092ae&token=ITwoo2yZKswcxmJiPgTW5MzMMiLgKUC0fMWwIWHq6cpFsUO2RDQfrwti7vXieA5jqaSh2D4oUunJXbfWsSpIJ6ct0fBwKhmQ9zBJtHGsEg7NOVGCSL-Uxr79IiAAeKOZxBZVLaejzzK5gEgXI3_j9AW8S-L-5RlXJLmN8wn1HZE
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=85e62d7092ae&token=MAGlHROuAbBE-yVaau3e-nm_iQOswop1QJRdvLzKtSCqrNWCCvv6dLWmhGzKHj9ZJnT4mUV94vmQKqcE8ciitMW0wLNYlcxJs2187MmrRmVHQwH1KkWdTos7Puy6D1SxMv5x8H5nkGYunNcQtdHE8NVNbtaD8Jnd3ZTK1Yp2cEY
 #EXTINF:-1 tvg-id="9gklzi182voam7x" tvg-name="[UPCOMING] [19:00 26/12] ⚽ PSS Sleman vs Persija Jakarta (Turnamen sepak bola Liga 1 Indonesia) | BLV BÍ ĐAO" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F20bf90d9a55ef5dc4a503754db3f8b49.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F10db29eabad13994d9729d8983f8d21a.png" group-title="COLA TV",[UPCOMING] [19:00 26/12] ⚽ PSS Sleman vs Persija Jakarta (Turnamen sepak bola Liga 1 Indonesia) | BLV BÍ ĐAO
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=157813543fc2&token=LMMy5t-5yHiW1ehdSiJlxdAzNO1fwqZYJgGy0V8vnFIZc0UTI7kFdJNwgdZd5lTHdEBQtl0mxiuPlreIleq4C1IvzjXYeDgkGhlszVFsibHlCn3YVvpURq1OKXMC82catS_AftwZWGdELmMKWTfjOSjCDbsr5demHj8Igsy4mGs
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=157813543fc2&token=7xsdTfT-hhTgTzNp0o3xWlUX57cNfY0ZRDnjrm3roT9-RiPtc4oW1Yuqpjf2Mp3HAv_7fDxDOAqNAsaRh-BME9BzNOuYACVQukyKJ7CqGW2d4bukuUk7nBa6FHwlC6UkHO6MKN6TBNcp2usLiCY9n5W6eEeIlV3v3urqrZldJ6g
 #EXTINF:-1 tvg-id="l6kegi8l3n0fv75" tvg-name="[UPCOMING] [19:15 26/12] ⚽ CA TP Hồ Chí Minh vs Đồng Nai (Kejuaraan Nasional Vietnam) | BLV HỔ VẰN" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F99dd3ac7267c0e3870d9ad785e6f9661.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa9741c7972e214b1c312092c8b51acd8.png" group-title="COLA TV",[UPCOMING] [19:15 26/12] ⚽ CA TP Hồ Chí Minh vs Đồng Nai (Kejuaraan Nasional Vietnam) | BLV HỔ VẰN
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=ab5b01524574&token=9EmsQ3MmMn_HOGtZzuhuE5igexrJATi1TXSIj1x8rMewlareYMY8mBjGNe_ZTHb94Og5UjK02dJey9Fjui5R-Vamh7-zXqUMoc2MWTTMXsb8o4pClnJQ_vtlVAb3GJRtiWGQidgygWBiTRnSIvmqPHqanIG46Unib7sy_Gfrtag
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=ab5b01524574&token=SzLMnhl-oG0XyFf6zEnkGlT9sF6jLceYAk0n-g4enHXeJnh1jCUPWCfi5UfzpOr1wCsIXdYJweZz5Swq0q12c545vyhywJvYMx3DP34K7Uz4h0N_XZHJ4ZAeL1410fSLmYNwDJJy61SNgxqkFB1lc4Uy5sDEhr1ZOzZgsggu3CY
 #EXTINF:-1 tvg-id="o07dni5pzgnhmkn" tvg-name="[UPCOMING] [19:30 26/12] ⚽ Aston Villa vs Leeds United (Liga Utama Inggris) | Official" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fa3c32d6a906083118cac2cb796edaab3.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F1d7680c902207ad6cc3a40bc5125bdf5.png" group-title="COLA TV",[UPCOMING] [19:30 26/12] ⚽ Aston Villa vs Leeds United (Liga Utama Inggris) | Official
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
@@ -153,281 +204,285 @@ https
 #EXTVLCOPT:http-referrer=https://colatv99.live/
 #EXTVLCOPT:http-origin=https://colatv99.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=279d32fe4fbf&token=-k3cgNzjSnscbI5s_7TKtz56ysZUhO_q-DhExvZJwAc1uGtxXcPNdq-xTrx3lTYpOUiUArjBLd_XCqcK2-34vyyD7mrLCQuCP3i4KXFjk25ToS3zBj2M-5OhvJW44K5hAqQ2uScGaOmVUksdwYpVlfS2Xh2BAktZ19CZRH4U7iQ
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=279d32fe4fbf&token=yUCA9Ef54pAQby7PdnO-bn60oTtr9E1vfRV4HSNIqs3T4sc21pgiNV6cA3DmGDIlaiJbhr2Y94AwRgtV128ujeysjrTjBKKr7BZFoLTyhMZAwxy9s2n48ZoJDD9MRo21dPb5oYww0ZqNTDMf0MH6eSRwX0_ge_Xwtfl-tw-u5KY
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png" group-title="Boxing",[🟡 UPCOMING] ONE Fighting Championship - 01/01/2027 12:00 WIB | Friday Fight FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=95364e627f37&token=-_dE01au8-YFf1IP3aFMlHqhjoSRlp8DTP-8_eg2UInYxTs2F8TIigz9FFQwwc0nAyUFfxnIYWlHjiJKaZoyksjdp3JPyWllstVdK6Vb31FhNcUtM7aqLkJ4q3H3sDdxM5OgFGCkLLZMp_BN0QjcTb2VrpJpquVGBoeOHmGbxp0
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=95364e627f37&token=Y0QvKxSojM-wwFKVj_eu_b56Q1mbfAGUOfAtfcyvtNz3oJ5Gsvw4L_4m0_hNzA7XL3F-5HN_U1t6G86qK4CNhep2w8_G81VN3RBYUyhpyrCehETWBZvXfx-9skT00YtYkOlf6u2CVDnfwAsNKKOPs8TRCfNhf6IFg_N4qCUOtRg
 #EXTINF:-1 tvg-id="8963" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F461458%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F470057%2Fimage" group-title="Boxing",[🟡 UPCOMING] Yair Rodriguez vs Steve Garcia - 17/01/2027 05:00 WIB | TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=8koqN2iTwgG7IAc_nEKZ4Xw1HtGsmR1goz8KvhdoJCMJrNumQZl43cSkqkUG3_pd3UIeC2vAGkEuSD8FkbMa7cSMgwX43jZlHmuvda_BsOjRb5r1GB0UuAgWWNrDWttROdBqNIWq2OyUrvXo_MWKFdK2L0ZZ-UrNGwGaDkvnt8U
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=kGZli8qlkMPCPZqavBzmFZtnEuv2zOeSzkRZxlTmHgvbbyivhnnUW5ZAKfVjuSlS0mCZDD2F8eA0Eqqh0NxxeREoeG3kqJ_tsHWUV6FnYgDcZ_rq0GtTygzR0sLb47DIc-uLXHyDWaBLwAOmE07QtT1kMNUnxbjRfVeCkENTwNw
 #EXTINF:-1 tvg-id="8963" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F461458%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F470057%2Fimage" group-title="Boxing",[🟡 UPCOMING] Yair Rodriguez vs Steve Garcia - 17/01/2027 05:00 WIB | UFC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=9fb46c9f0c27&token=YjvcSiN_S1WNEAs2LG1LhsvF4x_0B6_2zo4qO2Tcw07eoBVXWbF-wdYCYJz6xjc9IRhqepM1oyY245G3LjvU1SNIktu04iR6ozq_t_NduGFEw_7IE06mKcPb--xNfF8Wa40A8elqCCgQxlOTcnHDoC3pRF9d2S5fUP2KOz1iNBk
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=9fb46c9f0c27&token=yj4QYyXmnCkryzjVWMd2Z-r0EVTRSAFGgurO-5sM1uwa1S94RAw1XIB1LX9yO80U4_Rju7HCdwjffgIUlHAGWVyuyDX74o6lc6XCzs_pffBCjz_c-4qv4g1VZ_EOURUmm9vfa1w3VN2lj5gasTvavCDXrAGeY94HydurB79HNqs
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=bfd03f350f66&token=WDdDNJCx4H7Fay1VDAsFxJd8d9eUxQob7BOC9_yK8irdMFaLn5_fA1UIa5xY9jFduoqFeAUi-q-my3KS7O-CEzC-lxSw3lfA35H_6aTZ66anp8HfK9oRvda3MQNpLbH5mrCMZll5iCIa3XZLYwN1QHgk6wU8xtvtV8eYObQR1ZA
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=bfd03f350f66&token=SwG-hvEE_4k2mubj8CNCpSzdhh3kwMtSUSSUif1yHH3-JjwUykufqnZFA4qchN53VTRxXmWe7oksszzDzSU_WwKGAQKSLfSXj0JdZ82ePpM04QaZP1qGwn9NzUmJF7djMu0iiq40pTpUKOBYb7VqZT62cc1vmkcXwFJibF_6Jd4
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=8koqN2iTwgG7IAc_nEKZ4Xw1HtGsmR1goz8KvhdoJCMJrNumQZl43cSkqkUG3_pd3UIeC2vAGkEuSD8FkbMa7cSMgwX43jZlHmuvda_BsOjRb5r1GB0UuAgWWNrDWttROdBqNIWq2OyUrvXo_MWKFdK2L0ZZ-UrNGwGaDkvnt8U
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=kGZli8qlkMPCPZqavBzmFZtnEuv2zOeSzkRZxlTmHgvbbyivhnnUW5ZAKfVjuSlS0mCZDD2F8eA0Eqqh0NxxeREoeG3kqJ_tsHWUV6FnYgDcZ_rq0GtTygzR0sLb47DIc-uLXHyDWaBLwAOmE07QtT1kMNUnxbjRfVeCkENTwNw
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=e1b89685c9fc&token=tukzerSWfnwmfKsRHajYcnzvy0FiIm5_zefwLLjSBzojS_B8nlFj8b7RJIzR8XdCBgFEb6R7pur8y6pbRti9I4E1bKtW6SeMISqjWFM4mVW4CM4DdgEztyvoD7JJ94zn19-HcF2YAgQGaRkHL2kF6ztJjllZEdsayuyGNFWVs_c
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=e1b89685c9fc&token=Zz8A89dLqbgGbMuRaANFeMTa_3iIExGe4VHVyjujQAc2LN6kMFVg5uoc3r4Jl2z2z2T_vfgMKzxpoW7uTP6avkB76Z1F7h9TLwMLQ6wQ4HnCJQsv1Q4J64iinAi3WaBjDndmYmLzTxQia-N7fpq_cto78aUdMgc0y2H4Fb5FA7c
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | WILLOW - ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=dadda435fe4c&token=Pn2e25gLA1Sh8sHvqBejjmytkPGZKhY-Xix5jry8VTAnlyMEPjr9ZlR0wPmfka2kMgVt-vMsaDsTY3-iI1lCZYi9kmP9BA1dydZGNLBm0oP0cqv5kxctAoccdZqsiImuR1nwv8HcYbzyApEb9aV5K-h_quWLHGaAMDqQL-vAXq4
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=dadda435fe4c&token=LNZZStxdfkc4cIMwYLLAJkve2zl-qC6s1ifh-W98ydq7jOwPBULIRVCiFlV1InAXAx8NEnagpdh3GxIpiJF8rB2TmwCLE1eybKJ4-bUMpsHfIflAyG4p229g1yVoijLiXvovugm8Pzhq68qeIogTa0riXfOzLalsJP2GnXJxuqY
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | TEN SPORTS HD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=9e3f602904f0&token=Q2WgaUTQhDSjAAadDc71nVoCmPVYX9KBNt2rqLzmnFXcIF8RCtiEuOsxDTyMZ7JY5aiXyDHCylCFvsag1B6pBKG4mwwbZYIMaM18IAneeKd7a626OL09rMrGZq8jOSyc7HMLg4dFliN0gl5mOu7SfXWDuVJxh6SAegVtn_7RcqY
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=9e3f602904f0&token=buOuAoKl4Zx_BsC7473FmJS4ZoUsTD2CNYGYR5XFyKB4RtQ9VzFgq-IywmcCo9vfjjcY1w5T5WkSpo1X9hYluN9qkdcY32Mkw4Wzt7LIHoX9qh69VtLQDeFM2jGcrIHpC_scMAuG1a7VRlEbBUutLIuh9j8X-CvBLuoh00hf5Es
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | PTV SPORTS HD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a998761d8d48&token=9lyRuR7VCTtj0we8ZmCDRgAF6ltHjnfRJPmU7ecXjk9FkPFYj1X1B_y-5N-bhzDgot6EuFE1_o_H5uiY99xOzw4x1N-h3qWeupwFBjzforf5uDoYGHF6RMXDCM01Ex4FY4ZLVU3LGIcUwrfe1DGjYUD0zmfcEnaGcb87RZJ-UQs
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a998761d8d48&token=3FopOuYCSGFZbwMOo84jjeTY8EE-5heNJ5UzjWXkvg2ri1_9jQG-qgkTKm84eEqmBKm6-L5eDwTwQqhAcPkNE4mhM4csfIDWAq7M_n6fdx_tNb9cag6X8iwmQkLHVWiqlTBDypZur00p765HvpB3Lgk9UzcrD62qwKx_pr5jFpU
 #EXTINF:-1 tvg-id="15610" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] Australia vs New Zealand - 26/12/2026 06:30 WIB | LOW SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=261a0e19daeb&token=UQqesXxpZMjYvgX42G_XmQDbFU67v69i6rWZB3aA1g-e1cNT_qJSyKSi7ERz5fvNqdtZCtNsvFWnsQbbPM41hzCgMeWO2VQxTuGL9YdJNgYNaLvZ-lKHi8nE3sQaLfbpbPD-ywpPRzJnhu3SApFZJA6BH7Jj3EOFZzN76BSrxgs
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=261a0e19daeb&token=A5mR-bn3ixjJ5yAEdZ2kqs3TFF4zGsLBr4olLQUv0y_kEb8DZBDQLo1p_bhzQTBCjW_UR6HuaG-Ef9nTEVZDnyYsyy0R78rpJSZvtDuwtMOaFCauOyDzhJNoEUm39ig5KGm9ApOGNi77Bm1gyy_aGPTdG8KMXReg1RdeKKCsLU8
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | Willow Cricbuzz - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=bfd03f350f66&token=WDdDNJCx4H7Fay1VDAsFxJd8d9eUxQob7BOC9_yK8irdMFaLn5_fA1UIa5xY9jFduoqFeAUi-q-my3KS7O-CEzC-lxSw3lfA35H_6aTZ66anp8HfK9oRvda3MQNpLbH5mrCMZll5iCIa3XZLYwN1QHgk6wU8xtvtV8eYObQR1ZA
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=bfd03f350f66&token=SwG-hvEE_4k2mubj8CNCpSzdhh3kwMtSUSSUif1yHH3-JjwUykufqnZFA4qchN53VTRxXmWe7oksszzDzSU_WwKGAQKSLfSXj0JdZ82ePpM04QaZP1qGwn9NzUmJF7djMu0iiq40pTpUKOBYb7VqZT62cc1vmkcXwFJibF_6Jd4
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | FANCODE ENG AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=44278b9019a2&token=tSgCl4fu_hRpbmU5GilzT2BmXKsqyHx_SmrULczibEm7vkK8Lvh-zPphPlNZ4HzN_TMoCVmllqBW5afI3k-1R3FApzSaFkGNWl9LKCokURdAwuLGNLY24jA7AYCSgkdJ5pwI3MNsS-vzrOxWbRLTWI3rjfHS5Mma17Mw5YvG5K0
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=44278b9019a2&token=uK5k-ZrYDHZS9sK1EiAOlWqH-EgJhImoWvb_QGi7ry6CLpR47So76bddLPqMXbKgn-XJv1FIA7ZQVI6eDM428oPcin9Gkj-gonN8F_x_oCe-t118EuCxfFkgjnY2HIfYm0c4Mw7NVq2BUNn8ggbVhuthAEy2IzS9oznR-qNIgY0
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | Willow ALT - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=dadda435fe4c&token=Pn2e25gLA1Sh8sHvqBejjmytkPGZKhY-Xix5jry8VTAnlyMEPjr9ZlR0wPmfka2kMgVt-vMsaDsTY3-iI1lCZYi9kmP9BA1dydZGNLBm0oP0cqv5kxctAoccdZqsiImuR1nwv8HcYbzyApEb9aV5K-h_quWLHGaAMDqQL-vAXq4
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=dadda435fe4c&token=LNZZStxdfkc4cIMwYLLAJkve2zl-qC6s1ifh-W98ydq7jOwPBULIRVCiFlV1InAXAx8NEnagpdh3GxIpiJF8rB2TmwCLE1eybKJ4-bUMpsHfIflAyG4p229g1yVoijLiXvovugm8Pzhq68qeIogTa0riXfOzLalsJP2GnXJxuqY
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | TNT SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/150.0.0.0+Safari/537.36+Edg/150.0.0.0
 #EXTVLCOPT:http-origin=https://amazon.com
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=8koqN2iTwgG7IAc_nEKZ4Xw1HtGsmR1goz8KvhdoJCMJrNumQZl43cSkqkUG3_pd3UIeC2vAGkEuSD8FkbMa7cSMgwX43jZlHmuvda_BsOjRb5r1GB0UuAgWWNrDWttROdBqNIWq2OyUrvXo_MWKFdK2L0ZZ-UrNGwGaDkvnt8U
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=kGZli8qlkMPCPZqavBzmFZtnEuv2zOeSzkRZxlTmHgvbbyivhnnUW5ZAKfVjuSlS0mCZDD2F8eA0Eqqh0NxxeREoeG3kqJ_tsHWUV6FnYgDcZ_rq0GtTygzR0sLb47DIc-uLXHyDWaBLwAOmE07QtT1kMNUnxbjRfVeCkENTwNw
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | PTV SPORTS - AQ
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a998761d8d48&token=9lyRuR7VCTtj0we8ZmCDRgAF6ltHjnfRJPmU7ecXjk9FkPFYj1X1B_y-5N-bhzDgot6EuFE1_o_H5uiY99xOzw4x1N-h3qWeupwFBjzforf5uDoYGHF6RMXDCM01Ex4FY4ZLVU3LGIcUwrfe1DGjYUD0zmfcEnaGcb87RZJ-UQs
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a998761d8d48&token=3FopOuYCSGFZbwMOo84jjeTY8EE-5heNJ5UzjWXkvg2ri1_9jQG-qgkTKm84eEqmBKm6-L5eDwTwQqhAcPkNE4mhM4csfIDWAq7M_n6fdx_tNb9cag6X8iwmQkLHVWiqlTBDypZur00p765HvpB3Lgk9UzcrD62qwKx_pr5jFpU
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | Willow Cricket HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=261a0e19daeb&token=UQqesXxpZMjYvgX42G_XmQDbFU67v69i6rWZB3aA1g-e1cNT_qJSyKSi7ERz5fvNqdtZCtNsvFWnsQbbPM41hzCgMeWO2VQxTuGL9YdJNgYNaLvZ-lKHi8nE3sQaLfbpbPD-ywpPRzJnhu3SApFZJA6BH7Jj3EOFZzN76BSrxgs
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=261a0e19daeb&token=A5mR-bn3ixjJ5yAEdZ2kqs3TFF4zGsLBr4olLQUv0y_kEb8DZBDQLo1p_bhzQTBCjW_UR6HuaG-Ef9nTEVZDnyYsyy0R78rpJSZvtDuwtMOaFCauOyDzhJNoEUm39ig5KGm9ApOGNi77Bm1gyy_aGPTdG8KMXReg1RdeKKCsLU8
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 26/12/2026 06:30 WIB | TEN SPORTS - FHD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=9e3f602904f0&token=Q2WgaUTQhDSjAAadDc71nVoCmPVYX9KBNt2rqLzmnFXcIF8RCtiEuOsxDTyMZ7JY5aiXyDHCylCFvsag1B6pBKG4mwwbZYIMaM18IAneeKd7a626OL09rMrGZq8jOSyc7HMLg4dFliN0gl5mOu7SfXWDuVJxh6SAegVtn_7RcqY
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=9e3f602904f0&token=buOuAoKl4Zx_BsC7473FmJS4ZoUsTD2CNYGYR5XFyKB4RtQ9VzFgq-IywmcCo9vfjjcY1w5T5WkSpo1X9hYluN9qkdcY32Mkw4Wzt7LIHoX9qh69VtLQDeFM2jGcrIHpC_scMAuG1a7VRlEbBUutLIuh9j8X-CvBLuoh00hf5Es
 #EXTINF:-1 tvg-id="20" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187735%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187762%2Fimage" group-title="Cricket",[🔴 LIVE] Perth Scorchers vs Melbourne Stars - 26/12/2026 10:15 WIB | SK LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=7bfafc707030&token=GGxNk49Hkd3nTw6wowkUeNMf5vsm9JutPrhYbiKee6aqXV0sOVj_YmwgQpMODFRcZel33Oa7IBVhiUMf1TWs0T_hOoTnVaUQ87rq3NasjFSYFjjCjj_vl4aMnxHVi2oYuSQRlaw0nPlh6dPykWEVkEKGzYwMm1YPwFxZRMy3EV8
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=7bfafc707030&token=V6cL3x-ky9RMuvwFT1mbiQBGuO0KAeom0gTIhHC2zEjEjG5p5xpUu91t3hIx0ZF0Y9schcii9WzJ3kQEldjykV5Sv06_EsiAwmCZ7SuFlsE7yvYwLaaI8rqVbCKZBWBLCpdOMVSfdcpWm7dDzsX4h7SXuhnwfNl7pFGyethKpPs
 #EXTINF:-1 tvg-id="16142" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket",[🟡 UPCOMING] D3 T20 Trophy - 26/12/2026 13:30 WIB | T SPORTS HD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=537d7af01c29&token=YoTMOivzwCV-D5zMVNT_9FXNGv6gnuXRdrRd7pMfR0Q9yNp7acY1Vy5ve99f0a-EvGfVTHYasIwjMhzdhtDnSthOsLT1SG5VLyHqFjsXlnPiAqhkyD46XWp9G7zOvBZZLJQGNCqMU0Um9w81MXcvLcuHdmBSq2BCi-awYNbSuF0
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=537d7af01c29&token=_1ic7D0vC11Z3QBmpGcro3BR8nQs5ivyBgyjO4AG4RdRdT51TioHUfTul6iqd5D__h-PshmROp0Yh7RRO3xGE6WVIPJxXsDlnqq3rTV64nuQxQE8W97CbyrUn-fgumZ77ftvMT2iFBL4ra8aYJe2KaytyAPjyf8byN1sraZ5F0g
 #EXTINF:-1 tvg-id="16186" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187764%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187736%2Fimage" group-title="Cricket",[🟡 UPCOMING] Sydney Sixers vs Brisbane Heat - 26/12/2026 14:05 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cricket",[🟡 UPCOMING] WBBL - 26/12/2026 14:05 WIB | EUROSPORT - FHD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=3357e36bf66e&token=qqlV_-ebR64iLVSNPLXHEsX2GbvtCk6JGIuhRStm7HwdmyFOCEqhzRSLlBP1InRpjfzsIJVq7opTH3vZgiObH-zJTHLV7OXmjKFRlhdZvrKRJj48uQH5gYMH3oWxGVOP8taJJV8ujxQXQjdE5To0V0kfs8rL9U7DBhTpxgLpwRc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=3357e36bf66e&token=LTHCMGMuqe_JSTkKDA5Q_JIVbBL-pCDAIrC72jFK9yWeLuvaPpeP5KQihfS2yHkNENy3-Cxqz68ldZDgnvJJAlorioSvbtIp4KCbLmcljUJRbECskkG-A576BY_J377yFXSH08MehbUn88xPt-d37wz8JcrrtsmE_hINJNsFMUQ
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cricket",[🟡 UPCOMING] WBBL - 26/12/2026 14:05 WIB | FANCODE ENG - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=652730426998&token=xD8bL-ukXInsviQoX9rkdgmAGbzkrS4UPgfe9ya_CHB_OAhZX_c53XjIwCjX2Zc-NbJwmqAwWOl4cNxrfke4Mrm8jVT_M7YMqe3n41Mc-mzIBUjxGrGIPwHjDluuEGMgzcF4JucBhb409PDA93YvxMQr3w_BLyJNCW-v4-eyNOg
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=652730426998&token=rCr-JlvxjLoa0wsL-sDWEDkfqT1EdmQbFPbLRtWI8eCb3m296Hp9kFBKw72dxJaNFiU8rctFV2nhLiHYXOK76CWKxNTpE_EAxL_GPsqPE45ukSBTkHaNY2I6l4N6XPm1xeGWXDQoymTB5dIe0QTSs5Mo8l6SfN6apDN0TWAqm2A
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cricket",[🟡 UPCOMING] WBBL - 26/12/2026 14:05 WIB | PTV SPORTS - FHD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a998761d8d48&token=9lyRuR7VCTtj0we8ZmCDRgAF6ltHjnfRJPmU7ecXjk9FkPFYj1X1B_y-5N-bhzDgot6EuFE1_o_H5uiY99xOzw4x1N-h3qWeupwFBjzforf5uDoYGHF6RMXDCM01Ex4FY4ZLVU3LGIcUwrfe1DGjYUD0zmfcEnaGcb87RZJ-UQs
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=a998761d8d48&token=3FopOuYCSGFZbwMOo84jjeTY8EE-5heNJ5UzjWXkvg2ri1_9jQG-qgkTKm84eEqmBKm6-L5eDwTwQqhAcPkNE4mhM4csfIDWAq7M_n6fdx_tNb9cag6X8iwmQkLHVWiqlTBDypZur00p765HvpB3Lgk9UzcrD62qwKx_pr5jFpU
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cricket",[🟡 UPCOMING] WBBL - 26/12/2026 14:05 WIB | TEN SPORTS - FHD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=9e3f602904f0&token=Q2WgaUTQhDSjAAadDc71nVoCmPVYX9KBNt2rqLzmnFXcIF8RCtiEuOsxDTyMZ7JY5aiXyDHCylCFvsag1B6pBKG4mwwbZYIMaM18IAneeKd7a626OL09rMrGZq8jOSyc7HMLg4dFliN0gl5mOu7SfXWDuVJxh6SAegVtn_7RcqY
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=9e3f602904f0&token=buOuAoKl4Zx_BsC7473FmJS4ZoUsTD2CNYGYR5XFyKB4RtQ9VzFgq-IywmcCo9vfjjcY1w5T5WkSpo1X9hYluN9qkdcY32Mkw4Wzt7LIHoX9qh69VtLQDeFM2jGcrIHpC_scMAuG1a7VRlEbBUutLIuh9j8X-CvBLuoh00hf5Es
 #EXTINF:-1 tvg-id="15978" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="Cricket",[🟡 UPCOMING] South Africa vs England - 26/12/2026 15:00 WIB | FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=652730426998&token=xD8bL-ukXInsviQoX9rkdgmAGbzkrS4UPgfe9ya_CHB_OAhZX_c53XjIwCjX2Zc-NbJwmqAwWOl4cNxrfke4Mrm8jVT_M7YMqe3n41Mc-mzIBUjxGrGIPwHjDluuEGMgzcF4JucBhb409PDA93YvxMQr3w_BLyJNCW-v4-eyNOg
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=652730426998&token=rCr-JlvxjLoa0wsL-sDWEDkfqT1EdmQbFPbLRtWI8eCb3m296Hp9kFBKw72dxJaNFiU8rctFV2nhLiHYXOK76CWKxNTpE_EAxL_GPsqPE45ukSBTkHaNY2I6l4N6XPm1xeGWXDQoymTB5dIe0QTSs5Mo8l6SfN6apDN0TWAqm2A
 #EXTINF:-1 tvg-id="15978" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="Cricket",[🟡 UPCOMING] South Africa vs England - 26/12/2026 15:00 WIB | SKY CRICKET - AQ
 #EXTVLCOPT:http-user-agent=Mozilla
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=cab9f2eee17e&token=TGgPz75I66BrNgYQM_eZ5tZ6kNx-I_t9Emu8XXRWrgjKrMFcHay05cRFoMBdk3nTtRR-fkHeBpTudEmFDZCFv4BI5l9qVK4znBijcNYv6-fwYF23YXuVzGtrV1Tt3H4syuAUQa5qLVuxMl10SX84kLF_khEUK1gfHR2TCgtHI-g
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=cab9f2eee17e&token=__RrQENnnaM9IOYmXRaC6_HZD7tYz6WTn7IiwNEp_0xAPLgfrlBBgEPaCcDA5Lki2sSgHq7ku6OTFLyMHLfxL-jFm-fqIXkJMBFRW7DGpN3pgjxkFyx1XgkmUdbG95O4QXBsSeynfBk6AaW9PIUJpumHt_sg_NMNKA6517VtoVk
 #EXTINF:-1 tvg-id="15978" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="Cricket",[🟡 UPCOMING] South Africa vs England - 26/12/2026 15:00 WIB | EUROSPORT HD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=3357e36bf66e&token=qqlV_-ebR64iLVSNPLXHEsX2GbvtCk6JGIuhRStm7HwdmyFOCEqhzRSLlBP1InRpjfzsIJVq7opTH3vZgiObH-zJTHLV7OXmjKFRlhdZvrKRJj48uQH5gYMH3oWxGVOP8taJJV8ujxQXQjdE5To0V0kfs8rL9U7DBhTpxgLpwRc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=3357e36bf66e&token=LTHCMGMuqe_JSTkKDA5Q_JIVbBL-pCDAIrC72jFK9yWeLuvaPpeP5KQihfS2yHkNENy3-Cxqz68ldZDgnvJJAlorioSvbtIp4KCbLmcljUJRbECskkG-A576BY_J377yFXSH08MehbUn88xPt-d37wz8JcrrtsmE_hINJNsFMUQ
 #EXTINF:-1 tvg-id="16188" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187735%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187762%2Fimage" group-title="Cricket",[🟡 UPCOMING] Perth Scorchers vs Melbourne Stars - 26/12/2026 17:15 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="12" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213118%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213119%2Fimage" group-title="Cricket",[🟡 UPCOMING] SA-W vs IND-W - 26/12/2026 23:00 WIB | WILLOW SPORTS - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=5a6a8820c379&token=oXs9hoKzDonrZsHXNzLoq_plG6ykw3IT72Zh10B6YzJs7vRXgBr6TRPON9hnvSe7OkH-_rlHFxR1Jh3_kyYfcuzQaKerpnNvndwPBn-_TVFIfM-WqKcPqOLRLv2dnz2heBvlApLWIiDVJj67kSEdLo11wNywLZ97FOr5jdZnKI4
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=5a6a8820c379&token=pYMasUd1kOxb305jfhew7n3Ph9D3hw_oywkf6bnMcgct8HNeRDyJYZ7LlPKfEedJ91QHxpY2FUdj024uowyrs37FzL-MK0S2SQI5jwwE_my8TnVwr2372EE-7eRD139TBIn9vf9XZkAnNa4zz3MJp9UnhkCASP5irLaKaFhy3os
 #EXTINF:-1 tvg-id="12" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213118%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213119%2Fimage" group-title="Cricket",[🟡 UPCOMING] SA-W vs IND-W - 26/12/2026 23:00 WIB | SKY CRICKET AQ
 #EXTVLCOPT:http-user-agent=Mozilla
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=cab9f2eee17e&token=TGgPz75I66BrNgYQM_eZ5tZ6kNx-I_t9Emu8XXRWrgjKrMFcHay05cRFoMBdk3nTtRR-fkHeBpTudEmFDZCFv4BI5l9qVK4znBijcNYv6-fwYF23YXuVzGtrV1Tt3H4syuAUQa5qLVuxMl10SX84kLF_khEUK1gfHR2TCgtHI-g
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=cab9f2eee17e&token=__RrQENnnaM9IOYmXRaC6_HZD7tYz6WTn7IiwNEp_0xAPLgfrlBBgEPaCcDA5Lki2sSgHq7ku6OTFLyMHLfxL-jFm-fqIXkJMBFRW7DGpN3pgjxkFyx1XgkmUdbG95O4QXBsSeynfBk6AaW9PIUJpumHt_sg_NMNKA6517VtoVk
 #EXTINF:-1 tvg-id="12" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213118%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213119%2Fimage" group-title="Cricket",[🟡 UPCOMING] SA-W vs IND-W - 26/12/2026 23:00 WIB | A SPORTS AQ
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=c0880c8ee0ca&token=MWExiUijkknEdlBC_Yp6GlGukiOvugpWdJ5DUJBumtjnOv3t1pHNk5DzG2HTaVzm6rLnHLpdtJsLS9CVs-YBtQOHPxuv-vuDx7iMCNOQUob6OHs8BfqdcIIwCdkVa9vh8_KhoJ9Bw7kEtF-kpKwPJSVGUCbsETK6wVrXnCkPIos
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=c0880c8ee0ca&token=0hjgpW6LUIXlBuJoH1cIJSQsdZBVnoOjEe9TeP4LH0D3xM5smabTOJ9Fr40GVTMfxZk9xr0a4x6TCW7k481EtzR_IF2y-DCTa9bBvoWIUp3mqvpwUrFBy4OoFrf9IN7dzQxVdlQwe6q_G5kWHDiOJlcEziEywxyDl_hkxtUJWBk
 #EXTINF:-1 tvg-id="16187" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187758%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187761%2Fimage" group-title="Cricket",[🟡 UPCOMING] Sydney Thunder vs Melbourne Renegades - 27/12/2026 15:15 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="11" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187765%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187756%2Fimage" group-title="Cricket",[🟡 UPCOMING] IND vs SL - 27/12/2026 20:30 WIB | TNT SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/150.0.0.0+Safari/537.36+Edg/150.0.0.0
 #EXTVLCOPT:http-origin=https://amazon.com
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=8koqN2iTwgG7IAc_nEKZ4Xw1HtGsmR1goz8KvhdoJCMJrNumQZl43cSkqkUG3_pd3UIeC2vAGkEuSD8FkbMa7cSMgwX43jZlHmuvda_BsOjRb5r1GB0UuAgWWNrDWttROdBqNIWq2OyUrvXo_MWKFdK2L0ZZ-UrNGwGaDkvnt8U
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=kGZli8qlkMPCPZqavBzmFZtnEuv2zOeSzkRZxlTmHgvbbyivhnnUW5ZAKfVjuSlS0mCZDD2F8eA0Eqqh0NxxeREoeG3kqJ_tsHWUV6FnYgDcZ_rq0GtTygzR0sLb47DIc-uLXHyDWaBLwAOmE07QtT1kMNUnxbjRfVeCkENTwNw
 #EXTINF:-1 tvg-id="11" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187765%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187756%2Fimage" group-title="Cricket",[🟡 UPCOMING] IND vs SL - 27/12/2026 20:30 WIB | WILLOW SPORTS - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=80afc384da47&token=1hfUmJuJ7Nt0xpe5xYyHkVP0jo4mjAlaGsCglfbcpvginNb_Smhd0In5I1aE287-jKyGt4a8cP5L6ffadrb4M44pIyjJn2AwZcXyBptwPAWkc3RgLfqeLjPYGgluAj7EN0P-2WBu_-WR_mSCfX2j_-zQiLFukz3LDhfX5vhUF80
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=80afc384da47&token=Ao_5GoC25mcwoMxohXM408Dw49FfbNwJ2NFSeT9MGK_cUwZYPyP_ZajItx3XeUOoFbN7o_oVQ7E1thdldvhf354kpHkqjAwEzPFzOIyxf_eOgj6xYAIkTDtkTlX6rigtFqDb-WH0PAO2kmdgK_6ybJU_jA9wMuvH6_GRU1xwzdc
 #EXTINF:-1 tvg-id="15801" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187765%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187756%2Fimage" group-title="Cricket",[🟡 UPCOMING] India vs Sri Lanka - 27/12/2026 20:30 WIB | TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=8koqN2iTwgG7IAc_nEKZ4Xw1HtGsmR1goz8KvhdoJCMJrNumQZl43cSkqkUG3_pd3UIeC2vAGkEuSD8FkbMa7cSMgwX43jZlHmuvda_BsOjRb5r1GB0UuAgWWNrDWttROdBqNIWq2OyUrvXo_MWKFdK2L0ZZ-UrNGwGaDkvnt8U
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=kGZli8qlkMPCPZqavBzmFZtnEuv2zOeSzkRZxlTmHgvbbyivhnnUW5ZAKfVjuSlS0mCZDD2F8eA0Eqqh0NxxeREoeG3kqJ_tsHWUV6FnYgDcZ_rq0GtTygzR0sLb47DIc-uLXHyDWaBLwAOmE07QtT1kMNUnxbjRfVeCkENTwNw
 #EXTINF:-1 tvg-id="16183" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F23400%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F47674%2Fimage" group-title="FOOTBALL - AFC Champions League Elite",[🟡 UPCOMING] Al-Nassr vs Al Wasl - 27/12/2026 23:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="1005" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F5%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F6%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Bolton vs Burnley - 26/12/2026 19:30 WIB | CBS GOLAZO AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=79b81aa4779a&token=r-xjB3PPcnDnKaZIsJH9s0NUZLHwVojgU3BDFlGKyNoaYsZFvi_oEBKwrKtpSdHvRP6QLCpfwvuRlB6hm89tg1utxx6Fo9np35t4FSwCbj7_9wRGunIiT25MxoG7iZiQAdccqq8uEVA_c1du4veKsCeDQ6-tYDdFK0ssht6ZCzo
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=79b81aa4779a&token=HWof0fwwhCEoDgMLzqsx2Wc278bURqGOXpRHK8lyUvATAbgJo7HcsbrcVDBXuzKSEHD9NZfgkyehrSRJrepF0t-wPik5ce6WNLVx67yHrkvW4kBe6QK3B8xFQMKClqvz8r8H8O610agz-CmDFxPam7xQ6EB9KxKruSmI08qHK50
 #EXTINF:-1 tvg-id="16171" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F5%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F6%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Bolton Wanderers vs Burnley - 26/12/2026 19:30 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16172" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F15%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F36%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Sheffield United vs Middlesbrough - 26/12/2026 19:30 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16173" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F46%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F9%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Blackburn Rovers vs Birmingham City - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16174" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F61%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F25%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Cardiff City vs Millwall - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16175" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F47%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F45%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Charlton Athletic vs Southampton - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16176" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F92%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F8%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Lincoln City vs West Bromwich Albion - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16177" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F24%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Portsmouth vs Watford - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16178" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F21%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F27%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Preston North End vs Derby County - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16179" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F1%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F58%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Queens Park Rangers vs Bristol City - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16180" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F29%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F64%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Stoke City vs Wrexham - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="1033" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F29%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F64%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Stoke vs Wrexham - 26/12/2026 22:00 WIB | BEIN SPORTS - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=ed18b0765c3e&token=0MCdyOQXCjqinOevkbESx4d6yREbdadGi63k7XMQazDQYYeGsdxcHcNTP-Gwv5K1_4J0wNgxixMpdTIpvuQGr5nciVIxk7MA34cNwOmYRkX9mnfL01q4fZlmK7CUl1HLNFzEmnM0DAtmTeQMgbj8kNjZUoEGkG179V6bdqOetKk
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=ed18b0765c3e&token=VLxndGtnweRJTjlAvhPilzxs3TJYXzdLD05uRncweFtUVQyRjMc1kq0hsZje_i6cZqaHPlOLmSdmaNaOy-iwusR_EvYuk48mXo4-o3IMWj0ma4G4FQ4nCT3ShRJlhv5osazjQBpqliWaHwESwbWM3mIMvTPIL5qEJw9whdyPCLI
 #EXTINF:-1 tvg-id="16181" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F37%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F263%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] West Ham United vs Norwich City - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16182" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F74%2Fimage" group-title="FOOTBALL - Championship",[🟡 UPCOMING] Wolverhampton vs Swansea City - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image" group-title="FOOTBALL - Indian Super League",[🟡 UPCOMING] Indian Super League - 03/01/2027 11:30 WIB | SonyLiv (ENG)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-origin=https://www.sonyliv.com
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=7680c1b7ef4d&token=ByR7iEGo2UA-79Xlel3O3Vxh8hmyKiiIZiR_mHQ3VFvkP8s32Xx7q7Jjp6TUoBadWNN1AXN2HSk0W5WcX-5rGYdkj__nAoQQiidUfDcMrFcdY7xx4of2jpWnIJObXuqV03qU4xsOOumLtISZnMyIL29zfhU1_0lrUT7K-kRvL2w
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=7680c1b7ef4d&token=jWR6zsO3TZ4VuKAuq41AG-ZNVdlNlXPP_nHKiXSbxE3Riyo6BxVdIk_oremTzajAOecgRL9G47gAMKIYTnWoMwMHBm3Dc4YPlmvt3V450xJGdnTR_vuXO519BKft_h4QqD6yPUYaFwncXNVjwzX6drTDJq7VwP6BwlbxktbRhkA
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image" group-title="FOOTBALL - Indian Super League",[🟡 UPCOMING] Indian Super League - 03/01/2027 11:30 WIB | SonyLiv (HIN)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-origin=https://www.sonyliv.com
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=0daa00f7f481&token=S4y3cN4jYDnt9HZdvzBt-5lX139eSlukTmRaO45NJZpWWxKjPaoGaWkHT8_cHzzkLdkSP4pk4fneT5gzm0shUAsHbhL6f13P0Z0sjU_PBzmrWmA8Zefq-Au6fxGx62SNxUOKb7d_p6449Rz7iVZwrozjN9bHWcc8B7nqgnfRsqY
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=0daa00f7f481&token=t1Xclu-12Vw-E00J-6v_0rC8MmbrLgGCwg7lvukZXvBxqTIVQHSJ8Vz_NI7RdA2VK0TPLGDAmp2UXBZAhqjmObByWpom7P7aN1ZenOns5-RIVhpMrxp5XR_VmhTykxOl44Ki3oOwyxuS2EJsd5tS9DwICE89zsSfkDW_6HVNAlQ
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image" group-title="FOOTBALL - Indian Super League",[🟡 UPCOMING] Indian Super League - 03/01/2027 11:30 WIB | SonyLiv (BEN)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-origin=https://www.sonyliv.com
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=aa2633fbece2&token=tDH9C-A1gQVAcgnxwi19xn_nWL635mNA4SnW1kzJLR1Zc7FpzRrMfDi_KtcXiiuFmdsBngGlSF-C4SC5l3FuVoWYS6H_7OqTuW8u1d5Y0uqG8AkdzVgPcZFhL4JlwC6yantGVYXwS4EM4LvTK0MShiFHoayWP07AWRR3jn5ijik
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=aa2633fbece2&token=UH6c8-PQu2RtV87IRyO4ukRAmDS5tYEHQB8dEKEmstDHT0mopfbuL0T_l1v711-dZSpwDP55UtJ_0icXtHjKIolpxvk8n7CnuTDclIQAnc6-6NNAAArxUnQw0WKpCYvnYmy4mxF1BSbhg11oTBmCWrtQISdqOkCmRNbpZ6n3xH8
 #EXTINF:-1 tvg-id="748" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F40%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F34%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Aston Villa vs Leeds - 26/12/2026 19:30 WIB | FUBO SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=6beff7503124&token=WyFvfIvxZEtavHc7Q9LkIeVFIxi8oo0_VdB8qbNlv88TLYCCvp0SsPQS-CuJc-o7Bp-wkPws8EICxtFKMR58K3J6exa7peEc6UKv-J6_z6hWfb6NitQkL5LNv4tjJCisa7oKOIKzFKKRxW-Sr6t_aqnywrHTTzRjLDkkI2tWscc
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=6beff7503124&token=wf65aNpL0Iosfq010Mh0-GOuHaY7WJIv1S7TuFeeglcJ1-WkCEhLbtTiyB15oM2oq_zTEwiL5uzkX_zsRo6DA6bGUOrETH7ZUKiIXFpDOLCyGnFiD9z9xlOCFmScUOwpwP_QJwHZr85qwNFlItAO1W8N_uHi94T2us9_s5r-9TA
 #EXTINF:-1 tvg-id="748" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F40%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F34%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Aston Villa vs Leeds - 26/12/2026 19:30 WIB | SKY SPORT EPL - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=e918da9a22b1&token=UZqVk2tClzal4GDIZRE_csJ59sVAohExCUh7w-cB1Alcxf3JZB3uwlgkDyjCdlTagjbjPwIVDAe5RjuDtIy7GS1wj6zZVBkzLEKo6BsmGwTR4LbaBxWyG7Uhl18w2rQfYAj6LGYQg8jkiY_gcm1JfQPMW7KJk6swNcooQWOdwOk
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=e918da9a22b1&token=8U03HJ4Er9tFZoIoMaPkYENnQFsx37eNxFIqXIUJoDA5W7ga1t-fbFdmapZ4vFSfVr-S9bqP5VMbjFMMmo3CX2tm5GOClT5JVAgS2KsQAxbF60nRvtSDX66oBPgCU9jZqIRVjb6mk1IqO7dp1v3RNbupyrD-NpdoKvSuxzDhPvs
 #EXTINF:-1 tvg-id="748" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F40%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F34%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Aston Villa vs Leeds - 26/12/2026 19:30 WIB | FUBO SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=a451c7062154&token=_8hFrw2dkI8eiS5GAxRLfGM14cygg8M-0Zit_4ZIdru62tf9Zjf19GaKbJHoZNXNucJuZyduaxq835u-icD3tO6K2KqE0HJA0ox4_FwssR9HG7TajO_gBjFwri2C0IqAJiJ7F4zmR0gfC78E5JWs_bw38u5INBlt-yOJjTlbjB0
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=a451c7062154&token=7LwPz2o_AXEpDJuSBpXQ9hLj1z0PW_BygRfA1ovbqvnLUtA8RokYoJEviZCpXjHUIt5vO-DQMBxdifOPcr3dgVgibyBOuzmKtWZ9aOMohgyUqlkFCKQezOJrOuKjZGSIOzf6WNQjNsm9IrmG0W4aQpYpgrr-ZcWECUPZ8TmkMD0
 #EXTINF:-1 tvg-id="16161" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F40%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F34%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Aston Villa vs Leeds United - 26/12/2026 19:30 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="747" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Everton vs Sunderland - 26/12/2026 22:00 WIB | SKY SPORTS EPL - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/149.0.0.0+Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=5ed00497a53a&token=pQOd17t9jhRHC7kcfhfqjbunB_Wt7hnqUOlxtrWO3fJOLkATlOyOvP-K2cPSdHwc_629MVftaqyaEVZmgrDYb2sG99DbtrrLr0jo0H-W5X-T2Xf782lkIsN5LjInqSnn-OGvbelNcGZXr7SZ_zlUkfwb2ft4WbNWRU0rXK-iEb8
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=5ed00497a53a&token=5M1js5_jgT0FdSsc4MXWzBkTE2nSiZfGTFPlHC_v7d9J1ffKL3ktVwZ4JH-irGfPLnOPhTOVGY1HGjwJIZ9EJfWTsSxlyKZy_RUaI-AiBjIwE7l2inYlaDMcH6HIfEmKCI9MSm7NGTFQjXEIU7XDo-Jnp7zSlRmBUPpA62xNSsI
 #EXTINF:-1 tvg-id="747" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Everton vs Sunderland - 26/12/2026 22:00 WIB | TNT SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/150.0.0.0+Safari/537.36+Edg/150.0.0.0
 #EXTVLCOPT:http-origin=https://amazon.com
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=8koqN2iTwgG7IAc_nEKZ4Xw1HtGsmR1goz8KvhdoJCMJrNumQZl43cSkqkUG3_pd3UIeC2vAGkEuSD8FkbMa7cSMgwX43jZlHmuvda_BsOjRb5r1GB0UuAgWWNrDWttROdBqNIWq2OyUrvXo_MWKFdK2L0ZZ-UrNGwGaDkvnt8U
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=f4185067dbf2&token=kGZli8qlkMPCPZqavBzmFZtnEuv2zOeSzkRZxlTmHgvbbyivhnnUW5ZAKfVjuSlS0mCZDD2F8eA0Eqqh0NxxeREoeG3kqJ_tsHWUV6FnYgDcZ_rq0GtTygzR0sLb47DIc-uLXHyDWaBLwAOmE07QtT1kMNUnxbjRfVeCkENTwNw
 #EXTINF:-1 tvg-id="16162" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F48%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F41%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Everton vs Sunderland - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="751" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F43%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F30%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Fulham vs Brighton - 26/12/2026 22:00 WIB | SKY SPORT EPL - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=9ac414e0af0d&token=JoKMb85YfQAbb8EHQqZWkaSSzvOnoRyFbqVjzLFQ8MP0SZqGH_zCGsTlTLKA-QEM4rIf9FMi7miWGcF5GKf5VrYW8risgVugtXcvbMvUhPkGE2OaEeWKAs-euLKuXa9bv4FT6oYQq3YyEUbhbLSwTHylcoTyymcmZexj61hkw94
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=9ac414e0af0d&token=8RwAAXV8LS2RE0ZQ__ms-sVTE_1oY494Cpep1twT_eL2wR1Y3v8-UinzfyU_rY_H5fz9XSoxynBV5RtxGZiRcEsaHHtLJ5xqJRPCBg6eXdJP8xmsaMM09IwOVf9V8MQ_AY39sLk9vcHtYNY7taHAUdE3APKg2mpXiiiWKYXLif8
 #EXTINF:-1 tvg-id="16163" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F43%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F30%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Fulham vs Brighton & Hove Albion - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16164" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F32%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F50%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Ipswich Town vs Brentford - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16165" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Tottenham Hotspur vs Bournemouth - 26/12/2026 22:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="750" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F33%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F60%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Tottenham vs Bournemouth - 26/12/2026 22:00 WIB | SKY SPORTS EPL - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/149.0.0.0+Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=5ed00497a53a&token=pQOd17t9jhRHC7kcfhfqjbunB_Wt7hnqUOlxtrWO3fJOLkATlOyOvP-K2cPSdHwc_629MVftaqyaEVZmgrDYb2sG99DbtrrLr0jo0H-W5X-T2Xf782lkIsN5LjInqSnn-OGvbelNcGZXr7SZ_zlUkfwb2ft4WbNWRU0rXK-iEb8
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=5ed00497a53a&token=5M1js5_jgT0FdSsc4MXWzBkTE2nSiZfGTFPlHC_v7d9J1ffKL3ktVwZ4JH-irGfPLnOPhTOVGY1HGjwJIZ9EJfWTsSxlyKZy_RUaI-AiBjIwE7l2inYlaDMcH6HIfEmKCI9MSm7NGTFQjXEIU7XDo-Jnp7zSlRmBUPpA62xNSsI
 #EXTINF:-1 tvg-id="16166" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Hull City vs Liverpool FC - 27/12/2026 00:30 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="752" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F96%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F44%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Hull vs Liverpool - 27/12/2026 00:30 WIB | SKY SPORTS EPL - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/149.0.0.0+Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=5ed00497a53a&token=pQOd17t9jhRHC7kcfhfqjbunB_Wt7hnqUOlxtrWO3fJOLkATlOyOvP-K2cPSdHwc_629MVftaqyaEVZmgrDYb2sG99DbtrrLr0jo0H-W5X-T2Xf782lkIsN5LjInqSnn-OGvbelNcGZXr7SZ_zlUkfwb2ft4WbNWRU0rXK-iEb8
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=5ed00497a53a&token=5M1js5_jgT0FdSsc4MXWzBkTE2nSiZfGTFPlHC_v7d9J1ffKL3ktVwZ4JH-irGfPLnOPhTOVGY1HGjwJIZ9EJfWTsSxlyKZy_RUaI-AiBjIwE7l2inYlaDMcH6HIfEmKCI9MSm7NGTFQjXEIU7XDo-Jnp7zSlRmBUPpA62xNSsI
 #EXTINF:-1 tvg-id="16167" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F39%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F17%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Newcastle United vs Manchester City - 27/12/2026 03:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="753" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F39%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F17%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Newcastle vs Man City - 27/12/2026 03:00 WIB | FUBO SPORTS - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=2d954cc0973c&token=ZWwQWpq414FmISvp9zxK3lUlCNyk5KXPnLgx1dH993ts-dZvLJWfy2QYN9ViJwgh7TFU1Mdx5f7wwuK43hy7Y2PvT0zWQcp8hM9GFd-dJb9xF2koBmSi52Jm_f1AkZnCBPllaWXgUo897WRDXE5wUQOPAwaO8ywaqabQpp-1R2k
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=2d954cc0973c&token=5RfsnbwGr-rYjn_e_scmD3NhOq2aasoBN3n6qPflRmdMY5VeZevIGewZkJqxNor2bPocnLWuYGi869mJlFfFqmD38Y2QU_fE5NQNw8UuN85DeHCMAc0FlnPrem5dnruMM9PKt7tctfohMtz8vzrXKUi3PxxM4GA0uFlFkSQWGEU
+#EXTINF:-1 tvg-id="753" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F39%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F17%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Newcastle vs Man City - 27/12/2026 03:00 WIB | SKY SPORT DE - FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=56ad684d3e9a&token=NqiBBrNVZ1-wHsyFdj8zizu_MQkQ2PFn1lC24w-k-AgjAZnakyMbJssXN3hcENnJ_MYB4Kw4Bpy-ieHrMMo2Gy4wTh9HNG7BqaLTbcgCycKbjki0ZuvbF5Wnz1LONHUZkRw0IntjCV9DxIB77TjSkRdbZG2zwzbk6T9CD8ruIN8
 #EXTINF:-1 tvg-id="16168" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F11%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F38%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Coventry City vs Chelsea - 27/12/2026 21:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="777" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F11%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F38%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Coventry vs Chelsea - 27/12/2026 21:00 WIB | SKY SPORT DE - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=88c117615e0e&token=I8r5w11RaKRrZ5k22gHNtQ5DShsPm9QQtZ6b2h96m_lw7rGSWNmUqSGm0VDLg2IwzQkAa669lI1aiWOcm5LywuSUL-R5Fh-TOxJSWMgScdDiieyUsPUR1SXSM9N3K0a6uaVc9K_8mDK1lqhgrDJhsAL3gUDUUWasH8MVL9IqaO4
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=88c117615e0e&token=6o5PL6DYLpqLJRq3KLAMpmTfACH-Sy54eT8asYf0ycm9_3F66xPEgFq3gIgVdf5DQHteGtAdlsuraS4zYxmd98rlgSGFoJRuRnCwSVhZqkYGwGV9JNycLeQx8T1LVATZlYFLaiKGoD5k9ApjXFCicV1RnAwWmprxO5uByToI6uw
 #EXTINF:-1 tvg-id="998" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F35%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F14%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Man Utd vs Forest - 27/12/2026 23:30 WIB | SKY SPORTS EPL AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=25a02070cbf8&token=uRwjAmGVstgpJ58puWYflu0r21V2spfYCGYmhLnG5JYM4NX-LFuFIYucEQytEDDTPBaUoyjPt8fWQ1FYmy9XLgL7W3ai_Pgt9YCZB1JEDBplzXnn6z3Xk9MQ5TTMXoBWDaBwWVYlH7ay02AP74VJVIRereJMr7qV0c58BokLuIc
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=25a02070cbf8&token=7pekbRsYIx0oscn_wPmQL69UKlsKuon6L28FoDMv-YyioB_O0hRq-YXT0AkbNC01g8nZSp4XsODwpCosX1_7yw6bnaPtIPqGnvC5nMdOPQHTKbS7JPR74v5H0HtdLuHB1tn-Pcn1UNbiHn-4og3oAEKlx774QflZ0TBg-j5lABs
 #EXTINF:-1 tvg-id="16169" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F35%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F14%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Manchester United vs Nottingham Forest - 27/12/2026 23:30 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-id="16170" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F7%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F42%2Fimage" group-title="FOOTBALL - Premier League",[🟡 UPCOMING] Crystal Palace vs Arsenal - 28/12/2026 02:00 WIB | CRICFy LIVE
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=b26NuU_STN-3sjkf-UHoYiXOGiuMaG9fIcHDoZM7bS-djKnkTOntAd-xTXi6nAIEbRbAWHv49c2c5Oz6h_rTZHJ2OPUdQ2Uksc0hiBMJYVf-iJrPG2Wt4O1zlFawdKmWzdH5939W74k03EQtCWvnJMNqXZg_mKsD5JyvKAxxLro
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=4bbbe6b60bb2&token=smw_VsQneLxLqOZtC4r74sluFhGuF3dvZAo9QsIsPiiKlW_b7E8tX2uGG22cF4GQlLYvLfA1RmzTHQQsNjIgW58OJ2FZLimFjhDSZV90eH-0kKXfXzYzdFc51iIyijBM3BLXYeUMhjbUmZdDNJYsSL36CwjkgCGbiyeBG1P0-Q8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg" group-title="Motorsport",[🟡 UPCOMING] MotoGP - 10/02/2027 09:00 WIB | TNT SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=00c0b5096f47&token=yij1yMcSSg7Z3MfMs7CXUASRcF5qTyVVnaR0xYWGtc6vsOzxLl9c0aJ89BrIczeYk_C8TmzruWqn2og6QR0StXjc3vmf_7NU1Fp2AIHT6x9u9BSVo20CZGLOJnRaSc7l99v9Onq44J_QMd2Xsc5pYU733hGEjPifzG4ghWOtSQk
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=00c0b5096f47&token=1qySdGqSYjPomvEGs9mLor4PJWecTuMRFkOxb9QhZYcrAcl82AxMzPZ_wY3vDvjsMFDNMHTfrDQG257LOwz3GCX_kLKtUY8Y-_KDLpG83SSf-ny1rp8X2UFI23FHwa6dt9_fs2Az5uzJ2Ssn9VIr0BBwLJEemsavYQIkDV7FeXA
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg" group-title="Motorsport",[🟡 UPCOMING] MotoGP - 10/02/2027 09:00 WIB | SK SPORT MIX FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=26afd7f9ec4e&token=Zup26ju4kxuwJQAnHarvyhAsj06w1lg-2480rJFovfgGxSCptWwyWnWBm1op7Hpl6R0MmJjeX3Av014Rx9iOXvlV-nET9Y6Gz2Him9zSFeom-dpoRhhFnJE6gStR5__GIiTKTnBJqzPGVFK4UevBcNbz7016u8xcCOlVPyv4rrw
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=26afd7f9ec4e&token=4MLRdC9kcyHfyYKw5oBGIlqrQhLzzF2J786BJBD3Rn1I0IcAchWcv1p_a7NCqvrW5zh5D1jy9cRqUHhm660y-4Q_cnmMJ3ut8ISvCi1CNJeYbrh2ENoKYKdT9cz_sPCPZepUk3lzWlcKr8OtOZENJDvUqIm_G_eaCnUr8Q44Ct0
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg" group-title="Motorsport",[🟡 UPCOMING] MotoGP - 10/02/2027 09:00 WIB | MotoGP FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=4168b533e7ab&token=iIeRf6BmNZBzlV-bP75HvAU_G5m2oVMehSB8hThkwHQ4h2TyZDURAFojVQ1LxnKK06EtimcSHCOgP3hM7v-1lWYkyhtaDx-So6G2cdzOxjcaAL0ez3X-uLILx-k5753JDtUB2e6nZduxPoaxVmyhInXzxeRFwMOPeZiqg5s6bmg
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=4168b533e7ab&token=9W3oFcdJ8xkaJeATWwYXU1BBN9St-56nofuJC--BTO3xvSgHhTjH6TWpDZDraAQZADHEjb3Wq3BZMPN0niehbZsuglXYIS6xjh9erGNd1i7djuK0zOAZMFCoNgtOEbFYVc8-0KQvKqJy3ppKA6vewhl6R9SRyU3l7OPSFS2dq5Y
 #EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/40-c.png" group-title="Motorsport",[🟡 UPCOMING] Formula 1 - ABU DHABI GRAND PRIX - 12/03/2027 11:00 WIB | TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=45ee99ed1333&token=Q2BuKg7tFSvNjNsZL80KWkKD2YuMjo5yo8JPybM_T0nJKUZ3qfh13F_L7f4784HnlM4Pdzqvw4XdRmP_mYlFLeWVoJzEuZwzGF3q-wyIk3q7E038SKmne64O9gPexaclP1Thrw9sHQjDwokRAIMlreQXbkUYzPgOlP952InRNHk
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=45ee99ed1333&token=-YVJP9_MqSmboMDbT4JNpaGjleY5AKXxsROleo-_xxw0HLUhoAjZ_cmvuMBaBahbpSh8KEZ5SxBObsXVV2MRdJ5qGwgXCn7vJJb4A1JIXjlcg5DlygVsnItNaDoy4rL4huYc2wFwNspOGcVHeoOvvxtCC5HNBkk5HpOrpACv6xQ
 #EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/40-c.png" group-title="Motorsport",[🟡 UPCOMING] Formula 1 - ABU DHABI GRAND PRIX - 12/03/2027 11:00 WIB | FANCODE FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=652730426998&token=xD8bL-ukXInsviQoX9rkdgmAGbzkrS4UPgfe9ya_CHB_OAhZX_c53XjIwCjX2Zc-NbJwmqAwWOl4cNxrfke4Mrm8jVT_M7YMqe3n41Mc-mzIBUjxGrGIPwHjDluuEGMgzcF4JucBhb409PDA93YvxMQr3w_BLyJNCW-v4-eyNOg
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=652730426998&token=rCr-JlvxjLoa0wsL-sDWEDkfqT1EdmQbFPbLRtWI8eCb3m296Hp9kFBKw72dxJaNFiU8rctFV2nhLiHYXOK76CWKxNTpE_EAxL_GPsqPE45ukSBTkHaNY2I6l4N6XPm1xeGWXDQoymTB5dIe0QTSs5Mo8l6SfN6apDN0TWAqm2A
 #EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/40-c.png" group-title="Motorsport",[🟡 UPCOMING] Formula 1 - ABU DHABI GRAND PRIX - 12/03/2027 11:00 WIB | SKY SPORTS F1 DE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=efc1a7d4e188&token=81Nk6PrlmNvcTFR6C12gac-FVIRWAv7eg2R_ve6A6Cxjbl9kW4fTzfIfdE7rhoIEWJJnC-Rte2j9NLnEgaa2unnMOk512LUVKzzFyMj1as2OZzm_wRPfp21EtEQ2xv8AOhWbQpe2kYxOM6muAqPe3mKRABlP17254FVDDiohIPY
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=efc1a7d4e188&token=nok-m3usK8uoKKJm9aAyWzSTKqlG02LOW5Ty_xOganZFhxbHtN1YGFqUaeMbyc1xsQ4agrEG62ijec9q2hZPxv-vq7OP8djHdQbxVlt4SJGR6TnAB6loPIuLefAq9K3Z494Xn6w7Za0b-NmQ63KVo3uPqug9TdtB96l2vHuin9k
 #EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/40-c.png" group-title="Motorsport",[🟡 UPCOMING] Formula 1 - ABU DHABI GRAND PRIX - 12/03/2027 11:00 WIB | SporTV BR FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://tvplay.my.id/tvku/token/event1/play.mpd?id=24f8b2efbdf4&token=nmakaDQXOC7CWfXjMZs_PlgjKfBFzqD5BLhOmVjsCOtdR-MoXckfK2-g9vrOjoJ5Y02atAPjr154uVNeXw99PvTRoM7sjAtTcjwZ8GyvHuu1yX4-Rmsy3b1KbV6oynGNwkErZGqff7Vr4rvI72MH-9dgOlaMxEV9e82JCYT771g
+https://tvplay.my.id/tvku/token/event1/play.mpd?id=24f8b2efbdf4&token=X-jYXA-mAfP80WU2bFQJES1li7B7CI9u1Z1STuhCm326ifIsKRBn34FN7YGToawRU45rGM8rmE2J9Kmn1yQkFVh4n_XDXszroI6-dZFvQkKtjQANtaJTIjokUI0x0L_sPOwcvHnzjiBEx1OsTAap6DThfuabE8dj8b98F1YFA6k
 #EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/40-c.png" group-title="Motorsport",[🟡 UPCOMING] Formula 1 - ABU DHABI GRAND PRIX - 12/03/2027 11:00 WIB | SPORTSCAST FHD
-https://tvplay.my.id/tvku/token/event1/play.m3u8?id=15ce83c63cb7&token=ocbXDRFMrNNu9fJaA7WlsXZX9ZqeT4gb1mwxxvjYEhwlEaAzPaxHPvC2S3wTp7Zb3CpzqNzS4NxeavXHPBTTnYmLTmGM1QlcEZupF3BhoAttn3Tb2B7030DqBJItpVaQ2BOG4CZMzaZZwzzU1YOTmI0gdjHnQ4hoq4gvFCrMt50
+https://tvplay.my.id/tvku/token/event1/play.m3u8?id=15ce83c63cb7&token=ruKKHcPe-bJ_iQ-2q-LAY1rkp3VsqQeCOuZXHmjf2FPlosMbYzaK_vmBn1pBlYVUNARog5b4iRTd8jkxDGXVGxOndjXAO6Nhpl7KssDgAn25Uk8nXKBkGOtvCBVVX-G6lMWx32m_PYoHmf8wlokqj1O4eWlMcf-4fOyB1Wi8Ib0
