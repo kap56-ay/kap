@@ -1,17 +1,10 @@
 #EXTM3U
-#----- Portuguese Primeria Liga -----
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Santa Clara vs CF Estrela Amadora SAD (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011395.m3u8?expire=1798405903&sign=39712195d435e49a42109ac3e7b78d29
-
 #----- AFC Champions League Elite -----
 #EXTGRP:AFC Champions League Elite
 #EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Bung Marco)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798402567&sign=53b39262c380e1842e0cff9a56a60c85
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798406168&sign=31727f48f925e6db5287723564496c3e
 #EXTGRP:AFC Champions League Elite
 #EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -46,7 +39,7 @@ https://play.hystreamer.com/live/5011360.m3u8?expire=1798405812&sign=9afeaa1c298
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Gabrix)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798402712&sign=9409ae499a2435a747b24db69b71d0b1
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798406313&sign=396c5d95bacafae688a0360c8608585d
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -84,10 +77,25 @@ https://play.hystreamer.com/live/5010887.m3u8?expire=1798405447&sign=666d1de1c49
 https://play.hystreamer.com/live/5010868.m3u8?expire=1798405097&sign=4a7a88a7d8417d79018adc96d2ce533a
 
 #----- Belgian Pro League -----
-
-#----- Egyptian Premier League -----
+#EXTGRP:Belgian Pro League
+#EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KAA Gent vs Royal Antwerp (Queeny)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010881.m3u8?expire=1798406171&sign=729a449f8b13fb37200472e57fea40c7
 
 #----- Liga Portugal 2 -----
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs Academica Coimbra (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011400.m3u8?expire=1798406829&sign=0c6b88b52e679184470819e951182ede
+
+#----- Egyptian Premier League -----
+#EXTGRP:Egyptian Premier League
+#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Zamalek SC (Mang Ujang)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798406763&sign=6049f3a0e02053bd0f9395507490e13a
 
 #----- Australia W-League -----
 
