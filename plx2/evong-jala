@@ -1,25 +1,4 @@
 #EXTM3U
-#----- AFC Champions League Elite -----
-#EXTGRP:AFC Champions League Elite
-#EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798405762&sign=e985b881675c732c3d4a942131a83d18
-
-#----- Bahrain Premier League -----
-#EXTGRP:Bahrain Premier League
-#EXTINF:-1 group-title="Bahrain Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Khaldiya vs Sitra (Bang Jarot)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798405812&sign=9afeaa1c2984894539606d75a377e43a
-
-#----- Italian Serie B -----
-#EXTGRP:Italian Serie B
-#EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Bung Marco)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798408710&sign=bd6d23c4a34331bc950d236307e82594
-
 #----- English Premier League -----
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Gabrix)
@@ -55,7 +34,7 @@ https://play.hystreamer.com/live/5011388.m3u8?expire=1798407179&sign=fe9c8de2331
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (CLAY)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010887.m3u8?expire=1798405447&sign=666d1de1c498ff425a0dbd941c3a4e6c
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798409048&sign=4e98433b45eb23b7c76c7980beb7b11d
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -68,6 +47,16 @@ https://play.hystreamer.com/live/5010868.m3u8?expire=1798408698&sign=3d8b5aff448
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010881.m3u8?expire=1798406171&sign=729a449f8b13fb37200472e57fea40c7
+#EXTGRP:Belgian Pro League
+#EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KV Mechelen vs Zulte-Waregem (Bang Jarot)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798409414&sign=ef43346d55cc774e3839445ea405158a
+#EXTGRP:Belgian Pro League
+#EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KV Mechelen vs Zulte-Waregem (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011396.m3u8?expire=1798407151&sign=c495c0d5dc5b5490c6abaa1dccd99131
 
 #----- Liga Portugal 2 -----
 #EXTGRP:Liga Portugal 2
@@ -88,7 +77,21 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798407607&sign=111becc8f50
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5007611.m3u8?expire=1798406763&sign=6049f3a0e02053bd0f9395507490e13a
 
+#----- The Botola Pro -----
+
 #----- Israel Cup -----
+
+#----- Italian Serie B -----
+#EXTGRP:Italian Serie B
+#EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Bung Marco)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798408710&sign=bd6d23c4a34331bc950d236307e82594
+#EXTGRP:Italian Serie B
+#EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798409364&sign=d37e77b559bee16d183e574d9d051c5f
 
 #----- Australia W-League -----
 
