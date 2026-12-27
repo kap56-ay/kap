@@ -1,25 +1,10 @@
 #EXTM3U
 #----- Australia A-League -----
 #EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Adelaide United vs Central Coast Mariners (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798382139&sign=3e9c3ea890d1a2dc913f32792a4aa559
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Adelaide United vs Central Coast Mariners (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798379718&sign=faada93fea010facac3f41cb48062b57
-#EXTGRP:Australia A-League
 #EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Adelaide United vs Central Coast Mariners (Kun Kun)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798379628&sign=e6405d2c6e8427c28fff82922d1f6671
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Adelaide United vs Central Coast Mariners (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798379624&sign=cba312ae0dfd145015d33800746dd66a
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798383228&sign=5bec35ef69c1281f067649d32909a6fa
 
 #----- Indonesian Super League -----
 #EXTGRP:Indonesian Super League
@@ -45,15 +30,22 @@ https://play.hystreamer.com/live/5010897.m3u8?expire=1798380123&sign=8ac04713fe0
 
 #----- Thai League 1 -----
 #EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Chonburi FC vs Sukhothai FC (Robin Hood)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798382139&sign=3e9c3ea890d1a2dc913f32792a4aa559
+#EXTGRP:Thai League 1
 #EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Chonburi FC vs Sukhothai FC (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011384.m3u8?expire=1798382362&sign=51661f681e84f1f39629e77184687a11
 
-#----- English Premier League -----
-
 #----- Italian Serie B -----
 
-#----- Belgian Pro League -----
+#----- English Premier League -----
 
 #----- Liga Portugal 2 -----
+
+#----- AFC Champions League Elite -----
+
+#----- Belgian Pro League -----
