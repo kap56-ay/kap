@@ -19,11 +19,16 @@ http://193.47.62.44/hls/JNNNNA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4621430_gqzm.m3u8?auth_key=1798394171-0-0-bdb5580c1222d3189c0f71052794a713&token=72ba7d20bbb401b9&device=4&platform=rrty
-#EXTINF:-1 tvg-name="Gent vs Royal Antwerp 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Gent vs Royal Antwerp 01:30 WITA
+#EXTINF:-1 tvg-name="Gent vs Royal Antwerp --- CH 1 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Gent vs Royal Antwerp --- CH 1 01:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.44/hls/RPPPAAA.m3u8
+#EXTINF:-1 tvg-name="Gent vs Royal Antwerp --- CH 2 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",Gent vs Royal Antwerp --- CH 2 01:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4558972_gqzm.m3u8?auth_key=1798396147-0-0-53b8585c491b0d6335148f8d4d91de17&token=0482fec02f7f1fdb&device=4&platform=rrty
 #EXTINF:-1 tvg-name="Bath vs Leicester Tigers 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="English Premiership Rugby",Bath vs Leicester Tigers 01:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
