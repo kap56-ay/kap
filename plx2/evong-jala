@@ -1,36 +1,4 @@
 #EXTM3U
-#----- English Premier League -----
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011388.m3u8?expire=1798407179&sign=fe9c8de2331a1436e868ea2873b63ba2
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798409914&sign=ca7928b16e1f383d7c8b5b5e65ca4163
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011401.m3u8?expire=1798410247&sign=90bdfbd1d66b60a1b10d5f23f0a5112c
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Doel)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011398.m3u8?expire=1798408618&sign=7ed65f68b786a4773c7a96052b8a14fd
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798407422&sign=0c80e805ade2e4612bcecc7c0c484e3b
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798410575&sign=c269a4eaf543e9b37496c7c0ed6536f8
-
 #----- Belgian Pro League -----
 #EXTGRP:Belgian Pro League
 #EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KAA Gent vs Royal Antwerp (Queeny)
@@ -46,7 +14,7 @@ https://play.hystreamer.com/live/5011360.m3u8?expire=1798409414&sign=ef43346d55c
 #EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KV Mechelen vs Zulte-Waregem (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011396.m3u8?expire=1798407151&sign=c495c0d5dc5b5490c6abaa1dccd99131
+https://play.hystreamer.com/live/5011396.m3u8?expire=1798410752&sign=49c4c3df205d0208cd276ce2e90394ff
 
 #----- Liga Portugal 2 -----
 #EXTGRP:Liga Portugal 2
@@ -60,7 +28,7 @@ https://play.hystreamer.com/live/5011400.m3u8?expire=1798410431&sign=d744979d5b7
 #EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Zamalek SC (Bang Gondrong)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798407607&sign=111becc8f507bb05ee47fd34ca2d7621
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798411209&sign=e3c8ad22600836d6a9d0f8e18fb816b8
 #EXTGRP:Egyptian Premier League
 #EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Zamalek SC (Mang Ujang)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -82,6 +50,48 @@ https://play.hystreamer.com/live/5010882.m3u8?expire=1798408710&sign=bd6d23c4a34
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5008079.m3u8?expire=1798409364&sign=d37e77b559bee16d183e574d9d051c5f
+
+#----- English Premier League -----
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798409914&sign=ca7928b16e1f383d7c8b5b5e65ca4163
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011402.m3u8?expire=1798410781&sign=1c47c2a66074c10fe24cbbed24cedd85
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011401.m3u8?expire=1798410247&sign=90bdfbd1d66b60a1b10d5f23f0a5112c
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Doel)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011398.m3u8?expire=1798408618&sign=7ed65f68b786a4773c7a96052b8a14fd
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798411024&sign=6f7a8b428df760124401b8a26a4e9c73
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011388.m3u8?expire=1798410780&sign=5df5d8cccb2b3a96e423e0ad6c4bdd67
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (CLAY)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798411077&sign=e58559d7fd73e783673fc8daf8aa8912
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798410575&sign=c269a4eaf543e9b37496c7c0ed6536f8
 
 #----- Australia W-League -----
 
