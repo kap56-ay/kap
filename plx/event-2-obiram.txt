@@ -4,8 +4,8 @@
 # TOTAL CHANNELS COUNT: 13
 # LIVE EVENTS: 2
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 27-12-2026 15:15:37 WIB
-# WEB CACHE: MISS | API CACHE: UPDATED
+# LAST UPDATED: 27-12-2026 15:30:45 WIB
+# WEB CACHE: MISS | API CACHE: STALE
 #=================================
 #EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -44,7 +44,8 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-id="22878" tvg-name="Sydney Thunder vs Melbourne Renegades" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187758%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187761%2Fimage" group-title="LIVEXO - BIG BASH LEAGUE",[🔴 LIVE] Sydney Thunder vs Melbourne Renegades - EUROSPORT HD
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-id="22878" tvg-name="Sydney Thunder vs Melbourne Renegades" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187758%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187761%2Fimage" group-title="LIVEXO - BIG BASH LEAGUE",[🔴 LIVE] Sydney Thunder vs Melbourne Renegades - TAPMAD FHD
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="22878" tvg-name="Sydney Thunder vs Melbourne Renegades" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187758%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187761%2Fimage" group-title="LIVEXO - BIG BASH LEAGUE",[🔴 LIVE] Sydney Thunder vs Melbourne Renegades - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -99,6 +100,14 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 http://193.47.62.41/hls/FRFRFRa.m3u8
 #EXTINF:-1 tvg-id="21" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="Cricket",[🔴 LIVE] AUS vs NZ - 27/12/2026 06:30 WIB | TEN SPORTS - FHD
 https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-id="19" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="Cricket",[🔴 LIVE] South Africa vs England - 27/12/2026 08:00 WIB | WILLOW AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+#EXTINF:-1 tvg-id="19" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="Cricket",[🔴 LIVE] South Africa vs England - 27/12/2026 08:00 WIB | WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
 #EXTINF:-1 tvg-id="15978" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="Cricket",[🔴 LIVE] South Africa vs England - 27/12/2026 15:00 WIB | FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
@@ -133,6 +142,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10" group-title="Cricket",[🟡 UPCOMING] D3 T20 Trophy - 28/12/2026 06:30 WIB | T SPORTS - AQ
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-id="24" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187736%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187763%2Fimage" group-title="Cricket",[🟡 UPCOMING] Brisbane Heat vs Adelaide Strikers - 28/12/2026 08:15 WIB | SK LIVE
+https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-id="12" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213118%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F213119%2Fimage" group-title="Cricket",[🟡 UPCOMING] SA-W vs IND-W - 29/12/2026 23:00 WIB | WILLOW SPORTS - FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
