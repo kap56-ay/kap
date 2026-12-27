@@ -30,7 +30,7 @@ jobs:
       - name: Install requests
         run: pip install requests
 
-      - name: Jalankan upd.py
+      - name: Jalankan ft_pl.py
         run: python ft_pl.py
 
       - name: Commit & Push hasil
