@@ -1,11 +1,4 @@
 #EXTM3U
-#----- Liga Portugal 2 -----
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs Academica Coimbra (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011400.m3u8?expire=1798414035&sign=398366b7db5a077eb6c1c5fbb3c8fd62
-
 #----- Egyptian Premier League -----
 #EXTGRP:Egyptian Premier League
 #EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Zamalek SC (Bang Gondrong)
@@ -17,10 +10,6 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798414809&sign=1a353e20a10
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5007611.m3u8?expire=1798413969&sign=88927973694e6c0f1fa0e56dcd592ca4
-
-#----- The Botola Pro -----
-
-#----- Israel Cup -----
 
 #----- Belgian Pro League -----
 #EXTGRP:Belgian Pro League
@@ -39,7 +28,7 @@ https://play.hystreamer.com/live/5011396.m3u8?expire=1798414353&sign=45b29130b7e
 #EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Bung Marco)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798412311&sign=fdd066ca9088ea0121903986b3cea9d5
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798415912&sign=4d937e09f01073f9f4932cc7e51e971e
 #EXTGRP:Italian Serie B
 #EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -66,7 +55,7 @@ https://play.hystreamer.com/live/5011401.m3u8?expire=1798413848&sign=14befd1be7c
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Doel)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011398.m3u8?expire=1798412219&sign=257929af5b439c64264328702de4d378
+https://play.hystreamer.com/live/5011398.m3u8?expire=1798415820&sign=c17b209d76c21459f42ad3907b882505
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -87,6 +76,12 @@ https://play.hystreamer.com/live/5010887.m3u8?expire=1798414679&sign=772067b5067
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010868.m3u8?expire=1798414175&sign=410f6298a4d923c993cc8413972b91de
+
+#----- The Botola Pro -----
+
+#----- Jamaica Premier League -----
+
+#----- Liga Portugal 2 -----
 
 #----- Australia W-League -----
 
