@@ -1,51 +1,109 @@
 #EXTM3U
-#----- Australia A-League -----
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Adelaide United vs Central Coast Mariners (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798383228&sign=5bec35ef69c1281f067649d32909a6fa
-
-#----- Indonesian Super League -----
-#EXTGRP:Indonesian Super League
-#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri (Wak Simon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011383.m3u8?expire=1798380469&sign=14e6b14c08ba1d91b0dba6bd4d9dac9c
-#EXTGRP:Indonesian Super League
-#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri (Mochi)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010599.m3u8?expire=1798379942&sign=6b30bbbd1c153e4c902cd8b5911c0b9f
-#EXTGRP:Indonesian Super League
-#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri (Mr Yap)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010907.m3u8?expire=1798380396&sign=edf416b1f442889df24e5a592451e3e8
-#EXTGRP:Indonesian Super League
-#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri (Maman)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010897.m3u8?expire=1798380123&sign=8ac04713fe0974898bfa0ad66a18d291
+#----- Liga Portugal 2 -----
 
 #----- Thai League 1 -----
 #EXTGRP:Thai League 1
 #EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Chonburi FC vs Sukhothai FC (Robin Hood)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798382139&sign=3e9c3ea890d1a2dc913f32792a4aa559
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798385739&sign=f34d9ec0a21c7742df62488ae1affdca
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Chonburi FC vs Sukhothai FC (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798387011&sign=1323d2d8722a546d07ddaf161cdebd05
 #EXTGRP:Thai League 1
 #EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Chonburi FC vs Sukhothai FC (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011384.m3u8?expire=1798382362&sign=51661f681e84f1f39629e77184687a11
+https://play.hystreamer.com/live/5011384.m3u8?expire=1798385967&sign=9ac90b5051cb66af39060b8930f96993
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Chonburi FC vs Sukhothai FC (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798387008&sign=483efe41c14bcf13d26bf4b5d922db23
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sisaket United vs Pattani (ECA)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011385.m3u8?expire=1798387658&sign=837c141d035cfab54e0d6eda0a7cc315
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", BG Pathum United vs Lamphun Warriors (Queeny)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010881.m3u8?expire=1798386377&sign=502519f4bc6b21409030e9dd26a47f30
+
+#----- Thai League 2 -----
 
 #----- Italian Serie B -----
+#EXTGRP:Italian Serie B
+#EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Modena vs Palermo (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798387000&sign=5769f2e6b793bf75cb1fa0bb9fe17308
+
+#----- Scottish Premiership -----
+
+#----- Indonesian Super League -----
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798384704&sign=43f5c9b1e4afde0603ada428c0843071
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011389.m3u8?expire=1798385937&sign=0a13c927820a2b5a234bd88d132fee7e
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011386.m3u8?expire=1798387896&sign=53cfa91099835002b385cc1290a9222f
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (Bang Doel)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011387.m3u8?expire=1798385030&sign=d363cef2439cb0791a2fc4dbce23b931
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798387683&sign=81f23c7f9b59cb08b239f2cb6ae18d1b
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011388.m3u8?expire=1798385575&sign=4ce73f9d305a1167017eee548140a19c
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (CLAY)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798385627&sign=2a74c5b19f0cacda41516158b16c6fa3
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Persib Bandung vs PSIM Yogyakarta (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798387887&sign=4756aa9451948320f8418fd085f8c2a8
+
+#----- Malaysian Super League -----
+#EXTGRP:Malaysian Super League
+#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Star City Football Club (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798387190&sign=34ce5ad3b6eb97e838a6f26c01789b20
+
+#----- Belgian Pro League -----
+#EXTGRP:Belgian Pro League
+#EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Anderlecht vs Sint-Truidense (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011390.m3u8?expire=1798387923&sign=85ed11c4d1cef6e6260ee931509b41a8
 
 #----- English Premier League -----
 
-#----- Liga Portugal 2 -----
-
 #----- AFC Champions League Elite -----
 
-#----- Belgian Pro League -----
+#----- Bahrain Premier League -----
+
+#----- Egyptian Premier League -----
