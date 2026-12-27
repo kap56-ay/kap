@@ -3,7 +3,7 @@
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/PPPPCA.m3u8
+http://193.47.62.50/hls/PPPPCAXX.m3u8
 #EXTINF:-1 tvg-name="Crystal Palace vs Arsenal --- CH 2 03:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Crystal Palace vs Arsenal --- CH 2 03:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -83,7 +83,7 @@ http://193.47.62.44/hls/SIIII.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4558975_gqzm.m3u8?auth_key=1798398855-0-0-3185c178f125420e7ef840e3715f4f86&token=caebc2ff81d4bb00&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4558975_gqzm.m3u8?auth_key=1798402419-0-0-5419762af6c238de2e0ef1b6dc0fa675&token=3202cc0144ec74d7&device=4&platform=rrty
 #EXTINF:-1 tvg-name="Pyramids vs Zamalek --- CH 1 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",Pyramids vs Zamalek --- CH 1 02:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -174,5 +174,17 @@ http://193.47.62.44/hls/JNNNNAAA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JNNNN.m3u8
+#EXTINF:-1 tvg-name="SC Farense vs Portimonense 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Upcoming",SC Farense vs Portimonense 04:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Slovakia U20 vs Sweden U20 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Slovakia U20 vs Sweden U20 04:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Houston Rockets vs Oklahoma City Thunder 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Houston Rockets vs Oklahoma City Thunder 04:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Stade Toulousain vs RC Toulonnais 04:05 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Upcoming",Stade Toulousain vs RC Toulonnais 04:05 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Difaa El Jadidi vs Berkane 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Upcoming",Difaa El Jadidi vs Berkane 04:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Chicago Blackhawks vs Philadelphia Flyers 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Chicago Blackhawks vs Philadelphia Flyers 04:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Munster vs Leinster 03:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="Upcoming",Munster vs Leinster 03:45 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
