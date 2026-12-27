@@ -1,11 +1,6 @@
 #EXTM3U
 #----- Italian Serie B -----
 #EXTGRP:Italian Serie B
-#EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Bung Marco)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798415912&sign=4d937e09f01073f9f4932cc7e51e971e
-#EXTGRP:Italian Serie B
 #EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
@@ -16,7 +11,7 @@ https://play.hystreamer.com/live/5008079.m3u8?expire=1798416567&sign=beac180c200
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Gabrix)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798413514&sign=be2de1d2cd8692d7b7e004d6f9fdd972
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798417117&sign=ae19de6eb9e487fd32d3b07c36bdda06
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -26,7 +21,7 @@ https://play.hystreamer.com/live/5011402.m3u8?expire=1798414382&sign=0ba5b79385c
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011401.m3u8?expire=1798413848&sign=14befd1be7cd12ab0ceb51aff6f648aa
+https://play.hystreamer.com/live/5011401.m3u8?expire=1798417448&sign=66a6fe9305c764820844c08063bf6226
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Doel)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -51,13 +46,18 @@ https://play.hystreamer.com/live/5010887.m3u8?expire=1798414679&sign=772067b5067
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Crystal Palace vs Arsenal (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798414175&sign=410f6298a4d923c993cc8413972b91de
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798417776&sign=7e6edfa493c4b38ed88c99686b1748d8
 
 #----- The Botola Pro -----
 
 #----- Jamaica Premier League -----
 
 #----- Liga Portugal 2 -----
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SC Farense vs Portimonense SC (Queeny)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010881.m3u8?expire=1798417093&sign=7b952d337dd1ce5944514681553b6a68
 #EXTGRP:Liga Portugal 2
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SC Farense vs Portimonense SC (Bang Wade)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
