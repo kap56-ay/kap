@@ -1,10 +1,10 @@
 #EXTM3U
-# LIVE CHANNELS COUNT: 16
+# LIVE CHANNELS COUNT: 18
 # UPCOMING CHANNELS COUNT: 0
-# TOTAL CHANNELS COUNT: 16
-# LIVE EVENTS: 4
+# TOTAL CHANNELS COUNT: 18
+# LIVE EVENTS: 5
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 27-12-2026 10:00:43 WIB
+# LAST UPDATED: 27-12-2026 10:15:37 WIB
 # WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
 #EXTINF:-1 tvg-id="22146" tvg-name="Australia vs New Zealand" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187746%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187755%2Fimage" group-title="LIVEXO - TRANS-TASMAN TROPHY",[🔴 LIVE] Australia vs New Zealand - WILLOW FHD
@@ -71,6 +71,14 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c05
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/VRVRVRA.m3u8|Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-id="22891" tvg-name="Los Angeles Clippers vs Memphis Grizzlies" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3425%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3415%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Los Angeles Clippers vs Memphis Grizzlies - LiveXo HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae1306-ec98-4b39-bf19-6749201e1174/master.m3u8|Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-id="22891" tvg-name="Los Angeles Clippers vs Memphis Grizzlies" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3425%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F3415%2Fimage" group-title="LIVEXO - NBA",[🔴 LIVE] Los Angeles Clippers vs Memphis Grizzlies - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.59/hls/VRVRVRAAA.m3u8|Origin=http://www.fawanews.sc
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png" group-title="Boxing",[🟡 UPCOMING] ONE Fighting Championship - 01/01/2027 12:00 WIB | Friday Fight FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
