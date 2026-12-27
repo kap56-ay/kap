@@ -1,10 +1,10 @@
 #EXTM3U
-# LIVE CHANNELS COUNT: 13
+# LIVE CHANNELS COUNT: 15
 # UPCOMING CHANNELS COUNT: 0
-# TOTAL CHANNELS COUNT: 13
-# LIVE EVENTS: 2
+# TOTAL CHANNELS COUNT: 15
+# LIVE EVENTS: 3
 # UPCOMING EVENTS: 0
-# LAST UPDATED: 27-12-2026 18:30:44 WIB
+# LAST UPDATED: 27-12-2026 18:45:37 WIB
 # WEB CACHE: MISS | API CACHE: UPDATED
 #=================================
 #EXTINF:-1 tvg-id="22585" tvg-name="South Africa vs England" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187747%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F187757%2Fimage" group-title="LIVEXO - BASIL D'OLIVEIRA TROPHY",[🔴 LIVE] South Africa vs England - WILLOW FHD
@@ -50,6 +50,15 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/FRFRFRa.m3u8|Origin=http://www.fawanews.sc
+#EXTINF:-1 tvg-id="22920" tvg-name="Heart of Midlothian vs Hibernian" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2353%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2354%2Fimage" group-title="LIVEXO - SCOTTISH PREMIERSHIP",[🔴 LIVE] Heart of Midlothian vs Hibernian - beIN ENGLISH FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 tvg-id="22920" tvg-name="Heart of Midlothian vs Hibernian" tvg-logo="https://iptv.amritv.my.id/logo/vs/generate_vs 1.php?home=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2353%2Fimage&away=https%3A%2F%2Fimg.sofascore.com%2Fapi%2Fv1%2Fteam%2F2354%2Fimage" group-title="LIVEXO - SCOTTISH PREMIERSHIP",[🔴 LIVE] Heart of Midlothian vs Hibernian - SportDigital Fussball
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png" group-title="Boxing",[🟡 UPCOMING] ONE Fighting Championship - 01/01/2027 12:00 WIB | Friday Fight FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
