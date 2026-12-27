@@ -6,16 +6,16 @@ import time
 
 DEFAULT_ENTRIES = [
     ("home", "https://bandeltv.xyz/2026/m3u/agenplaylist/index.php?key=KPUZBV"),
-    ("event-vision-plus", "https://bandeltv.xyz/sc1980/2025/Kvision/agenplaylist/index.php?key=7HV8K6"),
-    ("event-coilacz", "https://bandeltv.xyz/sc1980/2025/xoilacz/fromstb/agenplaylist/index.php?key=XHF9UL"),
-    ("event-jalalive", "https://bandeltv.xyz/sc1980/2025/jalalive/agenplaylist/index.php?key=X3N2LJ"),
-    ("event-rbtv", "https://bandeltv.xyz/2026/rbtvBandel2026/agenplaylist/index.php?key=7YLX67"),
-    ("event-cou-sports", "https://bandeltv.xyz/2026/coutv/index.php?key=7GUFDM"),
-    ("event-fawa-sports", "https://bandeltv.xyz/2026/fawa/newfawa/agenplaylist/index.php?key=VRSGAB"),
-    ("event-bwf", "https://bandeltv.xyz/2026/polytron/Plive.php"),
-    ("event-gacor-sports", "https://bandeltv.xyz/2026/Gacor/agenplaylist/index.php?key=X79FNG"),
-    ("event-kilat", "https://bandeltv.xyz/sc1980/2025/Kilat/agenplaylist/index.php?key=PRAJVV"),
-    ("event-90-sports", "https://bandeltv.xyz/sc1980/2025/live90/agenplaylist/index.php?key=GA5WCS"),
+    ("evong-visionz", "https://bandeltv.xyz/sc1980/2025/Kvision/agenplaylist/index.php?key=7HV8K6"),
+    ("evong-coila", "https://bandeltv.xyz/sc1980/2025/xoilacz/fromstb/agenplaylist/index.php?key=XHF9UL"),
+    ("evong-jala", "https://bandeltv.xyz/sc1980/2025/jalalive/agenplaylist/index.php?key=X3N2LJ"),
+    ("evong-erbtvi", "https://bandeltv.xyz/2026/rbtvBandel2026/agenplaylist/index.php?key=7YLX67"),
+    ("evong-couu", "https://bandeltv.xyz/2026/coutv/index.php?key=7GUFDM"),
+    ("evong-fawax", "https://bandeltv.xyz/2026/fawa/newfawa/agenplaylist/index.php?key=VRSGAB"),
+    ("evong-bewwf", "https://bandeltv.xyz/2026/polytron/Plive.php"),
+    ("evong-gacor-sekali", "https://bandeltv.xyz/2026/Gacor/agenplaylist/index.php?key=X79FNG"),
+    ("evong-kilat-walikat", "https://bandeltv.xyz/sc1980/2025/Kilat/agenplaylist/index.php?key=PRAJVV"),
+    ("evong-90-sports", "https://bandeltv.xyz/sc1980/2025/live90/agenplaylist/index.php?key=GA5WCS"),
     ("transvision-channel", "https://bandeltv.xyz/2026/m3u/cubmu/agenplaylist/index.php?key=UJBAR5"),
     ("dens-tv", "https://bandeltv.xyz/2026/denstv/agenplaylist/index.php?key=YSLT45"),
     ("antik-web-tv", "https://bandeltv.xyz/2026/antiktv/agenplaylist/index.php?key=M3LME8"),
@@ -35,7 +35,7 @@ DEFAULT_ENTRIES = [
     ("campuran", "https://bandeltv.xyz/2026/m3u/agenplaylist2/index.php?key=X5HHF9"),
     ("cctv-id", "https://bandeltv.xyz/ply7G/agenplaylist/index.php?key=MEJUQ9"),
     ("music-vidio", "https://bandeltv.xyz/ply14/mus/agenplaylist/index.php?key=C34ZWN"),
-    ("radio", "https://bandeltv.xyz/ply6F/agenplaylist/index.php?key=5PPRZE"),
+    ("radiox", "https://bandeltv.xyz/ply6F/agenplaylist/index.php?key=5PPRZE"),
 ]
 
 
@@ -88,7 +88,7 @@ def main():
     failed = 0
 
     for name, url in entries:
-        out_path = os.path.join("plx2", f"{name}.txt")
+        out_path = os.path.join("plx2", f"{name}")
         print(f"Fetching {name}...")
         if not fetch_one(name, url, out_path):
             failed = 1
