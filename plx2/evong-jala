@@ -1,27 +1,10 @@
 #EXTM3U
 #----- AFC Champions League Elite -----
 #EXTGRP:AFC Champions League Elite
-#EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Bung Marco)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798406168&sign=31727f48f925e6db5287723564496c3e
-#EXTGRP:AFC Champions League Elite
 #EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5008079.m3u8?expire=1798405762&sign=e985b881675c732c3d4a942131a83d18
-#EXTGRP:AFC Champions League Elite
-#EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Bang Tejo)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011396.m3u8?expire=1798407151&sign=c495c0d5dc5b5490c6abaa1dccd99131
-#EXTGRP:AFC Champions League Elite
-#EXTINF:-1 group-title="AFC Champions League Elite" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al-Wasl SC (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798405009&sign=cf15e8294ea24d4bcabef2f1a4fc7e9c
-
-#----- The Botola Pro -----
 
 #----- Bahrain Premier League -----
 #EXTGRP:Bahrain Premier League
@@ -30,9 +13,12 @@ https://play.hystreamer.com/live/5010876.m3u8?expire=1798405009&sign=cf15e8294ea
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011360.m3u8?expire=1798405812&sign=9afeaa1c2984894539606d75a377e43a
 
-#----- Mali Premiere Division -----
-
 #----- Italian Serie B -----
+#EXTGRP:Italian Serie B
+#EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Bung Marco)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798408710&sign=bd6d23c4a34331bc950d236307e82594
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
@@ -44,17 +30,17 @@ https://play.hystreamer.com/live/5010878.m3u8?expire=1798406313&sign=396c5d95bac
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011399.m3u8?expire=1798405117&sign=a0e4087efa98f24dd3d094448dc1f6c1
+https://play.hystreamer.com/live/5011399.m3u8?expire=1798408718&sign=b9f7b6a075a87fda56eeef75c892aeb0
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011397.m3u8?expire=1798404917&sign=3660b50d56101a4ed1c2321f8a9ab297
+https://play.hystreamer.com/live/5011397.m3u8?expire=1798408518&sign=ff7f8bd260da1256017476655e58b925
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Bang Doel)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011398.m3u8?expire=1798405018&sign=b462390ee4c104d2b106d197c86276e6
+https://play.hystreamer.com/live/5011398.m3u8?expire=1798408618&sign=7ed65f68b786a4773c7a96052b8a14fd
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -74,7 +60,7 @@ https://play.hystreamer.com/live/5010887.m3u8?expire=1798405447&sign=666d1de1c49
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Nottingham Forest (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798405097&sign=4a7a88a7d8417d79018adc96d2ce533a
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798408698&sign=3d8b5aff448463ef183336fcb7fbdb47
 
 #----- Belgian Pro League -----
 #EXTGRP:Belgian Pro League
@@ -101,6 +87,8 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798407607&sign=111becc8f50
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5007611.m3u8?expire=1798406763&sign=6049f3a0e02053bd0f9395507490e13a
+
+#----- Israel Cup -----
 
 #----- Australia W-League -----
 
