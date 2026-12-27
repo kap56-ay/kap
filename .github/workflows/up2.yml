@@ -1,0 +1,43 @@
+name: Update cokott Pl2
+
+on:
+  workflow_dispatch: # Cuma bisa di-run manual & ditembak cron-job.org
+  # schedule: # INI DIMATIIN DULU, BIAR GAK BENTROK
+  #   - cron: '*/15 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-rama3
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Jalankan upd.py
+        run: python ft_pl1.py
+
+      - name: Commit & Push hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add plx2/*.txt
+          git diff --cached --quiet && echo "Tidak ada perubahan, skip push" || git commit -m "Update pl otomatis"
+          git push || echo "Gagal push, mungkin tidak ada perubahan"
