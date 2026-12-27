@@ -1,16 +1,4 @@
 #EXTM3U
-#----- Liga Portugal 2 -----
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SC Farense vs Portimonense SC (Queeny)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010881.m3u8?expire=1798420694&sign=5b964fb6d02954abb23f796d49c572a2
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SC Farense vs Portimonense SC (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011403.m3u8?expire=1798423549&sign=7f0be167995f25fe391d9f60a041c1c7
-
 #----- Australia W-League -----
 
 #----- Australia A-League -----
@@ -22,3 +10,5 @@ https://play.hystreamer.com/live/5011403.m3u8?expire=1798423549&sign=7f0be167995
 #----- Egyptian Premier League -----
 
 #----- Portuguese Primeria Liga -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
