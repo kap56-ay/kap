@@ -64,6 +64,16 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/99287f
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/KIKIKIA.m3u8
+#EXTINF:-1 tvg-name="Stade Toulousain vs RC Toulonnais 04:05 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Stade Toulousain vs RC Toulonnais 04:05 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/RPPP.m3u8
+#EXTINF:-1 tvg-name="Barcelona vs Real Madrid 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2133502539937009664/XMJBudfK.jpg" group-title="Basketball Liga ACB",Barcelona vs Real Madrid 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/7777.m3u8
 #EXTINF:-1 tvg-name="Difaa El Jadidi vs Berkane 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Morocco Botola Pro",Difaa El Jadidi vs Berkane 04:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -144,6 +154,4 @@ https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Slovakia U20 vs Sweden U20 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Slovakia U20 vs Sweden U20 04:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Houston Rockets vs Oklahoma City Thunder 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Houston Rockets vs Oklahoma City Thunder 04:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Stade Toulousain vs RC Toulonnais 04:05 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Upcoming",Stade Toulousain vs RC Toulonnais 04:05 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4

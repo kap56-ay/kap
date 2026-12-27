@@ -1,28 +1,4 @@
 #EXTM3U
-#----- Egyptian Premier League -----
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Zamalek SC (Bang Gondrong)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798414809&sign=1a353e20a104457afd9ad0335d16a144
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Zamalek SC (Mang Ujang)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007611.m3u8?expire=1798413969&sign=88927973694e6c0f1fa0e56dcd592ca4
-
-#----- Belgian Pro League -----
-#EXTGRP:Belgian Pro League
-#EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KV Mechelen vs Zulte-Waregem (Bang Jarot)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798413016&sign=813a8976ff1763c39f2f820666ec0928
-#EXTGRP:Belgian Pro League
-#EXTINF:-1 group-title="Belgian Pro League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", KV Mechelen vs Zulte-Waregem (Bang Tejo)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011396.m3u8?expire=1798414353&sign=45b29130b7e2479ac1306145a1880fae
-
 #----- Italian Serie B -----
 #EXTGRP:Italian Serie B
 #EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Bung Marco)
@@ -33,7 +9,7 @@ https://play.hystreamer.com/live/5010882.m3u8?expire=1798415912&sign=4d937e09f01
 #EXTINF:-1 group-title="Italian Serie B" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sampdoria vs Hellas Verona (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798412966&sign=c11f050873240aed061b74e2d13aca9e
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798416567&sign=beac180c200a2fc6b7bb86a66414f129
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
@@ -82,11 +58,18 @@ https://play.hystreamer.com/live/5010868.m3u8?expire=1798414175&sign=410f6298a4d
 #----- Jamaica Premier League -----
 
 #----- Liga Portugal 2 -----
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SC Farense vs Portimonense SC (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011403.m3u8?expire=1798416346&sign=93adbd206e1b3ed20e51049ae48d57cf
 
 #----- Australia W-League -----
 
 #----- Australia A-League -----
 
 #----- Indonesian Super League -----
+
+#----- Egyptian Premier League -----
 
 #----- Portuguese Primeria Liga -----
