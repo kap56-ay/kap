@@ -1,25 +1,10 @@
 #EXTM3U
 #----- Portuguese Primeria Liga -----
 #EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Bung Marco)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798501938&sign=b06acee4b0119434d907b914d64d7c60
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798501247&sign=c2ff0871479ce029a649db84546d62fe
-#EXTGRP:Portuguese Primeria Liga
 #EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (CLAY)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010887.m3u8?expire=1798504137&sign=57f6e1ad0c88e0e2c32a6370d1ac86ca
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798502085&sign=fd442f066e500660d43c58acaf235067
 #EXTGRP:Portuguese Primeria Liga
 #EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Porto vs Nacional da Madeira (Gabrix)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -34,7 +19,7 @@ https://play.hystreamer.com/live/5011427.m3u8?expire=1798503040&sign=339a999db75
 #EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Porto vs Nacional da Madeira (KOJIL)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011425.m3u8?expire=1798501048&sign=9b9e0d46c1af21c5996fa86aeeb68ece
+https://play.hystreamer.com/live/5011425.m3u8?expire=1798504649&sign=f10f9b1ff564433554939325914709dd
 #EXTGRP:Portuguese Primeria Liga
 #EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Porto vs Nacional da Madeira (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -44,6 +29,8 @@ https://play.hystreamer.com/live/5010868.m3u8?expire=1798503491&sign=3e8539c1242
 #----- Jamaica Premier League -----
 
 #----- United Arab Emirates Adnoc Pro-League -----
+
+#----- Israel Premier League -----
 
 #----- English Football League Championship -----
 
