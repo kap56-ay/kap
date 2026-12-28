@@ -1,36 +1,4 @@
 #EXTM3U
-#----- Egyptian Premier League -----
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Olympic El Qanal vs Petrojet (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011424.m3u8?expire=1798500636&sign=44c222ed496c1a4df3276413a35645d7
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Olympic El Qanal vs Petrojet (Bang Jarot)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798501417&sign=a6a3dfd4cdf46645ce50957baeb73147
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Olympic El Qanal vs Petrojet (Bang Tejo)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011419.m3u8?expire=1798501274&sign=dae2437a9403d47e8affa0656e8b3081
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ahly FC vs Ittihad Alexandria SC (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798501377&sign=b42e8d91702155d2f2411b3e10a84e1a
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ahly FC vs Ittihad Alexandria SC (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011426.m3u8?expire=1798501374&sign=8685eddf2f64206cfa16e2ce59c3f901
-#EXTGRP:Egyptian Premier League
-#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ahly FC vs Ittihad Alexandria SC (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011425.m3u8?expire=1798501048&sign=9b9e0d46c1af21c5996fa86aeeb68ece
-
 #----- Mali Premiere Division -----
 
 #----- Portuguese Primeria Liga -----
@@ -54,6 +22,11 @@ https://play.hystreamer.com/live/5010887.m3u8?expire=1798500537&sign=8f611bb4b93
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010876.m3u8?expire=1798502085&sign=fd442f066e500660d43c58acaf235067
+#EXTGRP:Portuguese Primeria Liga
+#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Porto vs Nacional da Madeira (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011427.m3u8?expire=1798503040&sign=339a999db753fe8e4adede925f0a4f61
 
 #----- Jamaica Premier League -----
 
