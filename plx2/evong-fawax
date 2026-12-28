@@ -1,4 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Globe Soccer Awards 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg" group-title="Globe Soccer Awards",Globe Soccer Awards 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/ORRR.m3u8
 #EXTINF:-1 tvg-name="Darts PDC World Championship 20:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship 20:45 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -9,11 +14,81 @@ http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.44/hls/55666.m3u8
+#EXTINF:-1 tvg-name="El Gouna vs Ghazl El Mahallah 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",El Gouna vs Ghazl El Mahallah 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAAAQQQQQ.m3u8
+#EXTINF:-1 tvg-name="Arab Contractors vs Abu Qir Semad 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",Arab Contractors vs Abu Qir Semad 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAAAQQQQ.m3u8
+#EXTINF:-1 tvg-name="Worthing vs Aldershot 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Worthing vs Aldershot 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAAAQQQ.m3u8
+#EXTINF:-1 tvg-name="Woking vs Yeovil 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Woking vs Yeovil 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAAAQQ.m3u8
+#EXTINF:-1 tvg-name="Tamworth vs Kidderminster 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Tamworth vs Kidderminster 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAAAQ.m3u8
+#EXTINF:-1 tvg-name="Sutton vs Southend 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Sutton vs Southend 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAAA.m3u8
+#EXTINF:-1 tvg-name="Hornchurch vs Boreham Wood 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Hornchurch vs Boreham Wood 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAAA.m3u8
+#EXTINF:-1 tvg-name="FC Halifax vs Scunthorpe 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",FC Halifax vs Scunthorpe 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AAA.m3u8
+#EXTINF:-1 tvg-name="Carlisle vs Hartlepool 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Carlisle vs Hartlepool 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555AA.m3u8
+#EXTINF:-1 tvg-name="Altrincham vs Barrow 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",Altrincham vs Barrow 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555A.m3u8
+#EXTINF:-1 tvg-name="AFC Fylde vs Gateshead 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="English National League",AFC Fylde vs Gateshead 23:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/I555.m3u8
+#EXTINF:-1 tvg-name="Al Anwar vs Al Raed 22:50 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Anwar vs Al Raed 22:50 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/U999AAAA.m3u8
+#EXTINF:-1 tvg-name="Snooker British Seniors Open 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker British Seniors Open 22:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.50/hls/H222.m3u8
 #EXTINF:-1 tvg-name="Harlequins W vs Loughborough W 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="English Premiership Rugby",Harlequins W vs Loughborough W 22:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/IBBBAA.m3u8
+#EXTINF:-1 tvg-name="Ski Jumping World Cup 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Ski Jumping",Ski Jumping World Cup 22:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/IBBBA.m3u8
 #EXTINF:-1 tvg-name="Al Taee vs Al Jeel 20:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Taee vs Al Jeel 20:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -24,11 +99,6 @@ http://193.47.62.55/hls/U999AA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/U999A.m3u8
-#EXTINF:-1 tvg-name="Borneo vs Madura United 20:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Indonesia Liga 1",Borneo vs Madura United 20:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/U999.m3u8
 #EXTINF:-1 tvg-name="Horse Racing --- CH 1 20:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="Horse Racing",Horse Racing --- CH 1 20:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -44,47 +114,3 @@ http://193.47.62.55/hls/vavavavaq.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/IBBBAA.m3u8
-#EXTINF:-1 tvg-name="Alpine Skiing World Cup Austria 16:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Alpine Skiing",Alpine Skiing World Cup Austria 16:45 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/IBBBA.m3u8
-#EXTINF:-1 tvg-name="Arema FC vs Persita 16:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="Indonesia Liga 1",Arema FC vs Persita 16:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/JYYY.m3u8
-#EXTINF:-1 tvg-name="Brisbane Heat vs Adelaide Strikers 16:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="Cricket BBL",Brisbane Heat vs Adelaide Strikers 16:15 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/IBBB.m3u8
-#EXTINF:-1 tvg-name="Sydney FC vs Macarthur FC 16:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Australia A-League",Sydney FC vs Macarthur FC 16:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/IBBBAA.m3u8
-#EXTINF:-1 tvg-name="El Gouna vs Ghazl El Mahallah 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Upcoming",El Gouna vs Ghazl El Mahallah 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Arab Contractors vs Abu Qir Semad 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Upcoming",Arab Contractors vs Abu Qir Semad 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Worthing vs Aldershot 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Worthing vs Aldershot 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Woking vs Yeovil 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Woking vs Yeovil 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Tamworth vs Kidderminster 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Tamworth vs Kidderminster 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Sutton vs Southend 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Sutton vs Southend 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Hornchurch vs Boreham Wood 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Hornchurch vs Boreham Wood 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="FC Halifax vs Scunthorpe 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",FC Halifax vs Scunthorpe 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Carlisle vs Hartlepool 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Carlisle vs Hartlepool 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Altrincham vs Barrow 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Altrincham vs Barrow 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="AFC Fylde vs Gateshead 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",AFC Fylde vs Gateshead 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Al Anwar vs Al Raed 22:50 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Anwar vs Al Raed 22:50 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4

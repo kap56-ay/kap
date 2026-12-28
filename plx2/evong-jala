@@ -1,17 +1,37 @@
 #EXTM3U
 #----- Saudi Arabia Division 1 -----
 #EXTGRP:Saudi Arabia Division 1
-#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Jandal vs Al Ula FC (ECA)
+#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Anwar Club vs Al-Raed SFC (Bang Jarot)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011418.m3u8?expire=1798481296&sign=b7878f516c63b13777f4f413c8526672
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798483407&sign=7fdb58562cf5df730532f2c01598aee9
 #EXTGRP:Saudi Arabia Division 1
-#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Tai vs Al Jeel (Bang Gondrong)
+#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Anwar Club vs Al-Raed SFC (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798478351&sign=b084945ad59f930681ae76d1be093414
+https://play.hystreamer.com/live/5011419.m3u8?expire=1798485689&sign=cb3f402a337a2765ad4618c01b73b63d
 
 #----- Egyptian Premier League -----
+#EXTGRP:Egyptian Premier League
+#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", El Gounah vs Ghazl El Mahallah (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011420.m3u8?expire=1798483175&sign=23ea437614a4a6b8ace5ca80c1ea773a
+#EXTGRP:Egyptian Premier League
+#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", El Gounah vs Ghazl El Mahallah (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798483650&sign=f624a8504fc21da69b049051d958af6c
+#EXTGRP:Egyptian Premier League
+#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", El Mokawloon El Arab vs Abou Qir Fertilizers SC (Bung Marco)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798484918&sign=65e205476aa005eb4e4766d08ce6ebac
+#EXTGRP:Egyptian Premier League
+#EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", El Mokawloon El Arab vs Abou Qir Fertilizers SC (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798483513&sign=45940b8e020f377417ea3b25f4c33b6a
 
 #----- Portuguese Primeria Liga -----
 
