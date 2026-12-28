@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Bandel" tvg-name="TRANS 7 | TV ONLINE (seven)" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/59e42ba7-a1d7-45af-a69e-8ca05ca51029.jpg" group-title="Nasional",TRANS 7 | TV ONLINE (seven)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://cdndirector.dailymotion.com/cdn/live/video/x8qckyq.m3u8?sec=3nX-REQCiWeDmEtb9mR-4OX1-z8lRYY1ObHzSRahwOmDM8fVrHvS5rTtd-qtMZ83T3RxppJX7q920jAEHgxGr6ucXUZMQLPgcizCb_3l7lc
+https://cdndirector.dailymotion.com/cdn/live/video/x8qckyq.m3u8?sec=-kB4oKfQsCXogCXh4fpjwp5kgCudq5ispVz7N4B7RVMVw28uQ1dV4eDjBtxlB940goIHEmHmhGXhhFKu-hYMv-hSK9U9vOLRXbdDhJMOs1s
 
 ====
 #tvg-logo="http://bandeltv.xyz/logo/livebtv.jpg",
@@ -24,9 +24,9 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.pcq2N7b9EsnN0b-0hswVxA_KKdRD0o3bAgMS3N3APFo
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.qpxAa26yoZg18GreN9hVYzwtM8RHwt0jrbWeHpeDvYA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.pcq2N7b9EsnN0b-0hswVxA_KKdRD0o3bAgMS3N3APFo
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.qpxAa26yoZg18GreN9hVYzwtM8RHwt0jrbWeHpeDvYA
 
 #EXTINF:0 tvg-id="ID" tvg-name="Indosiar" ch-number="808" tvg-logo="https://cdnjkt913.transvision.co.id:1000/image/web/channel/4028c6856c3db2cc016cd6e773b02392/25aba9a19bfa424ea7012dd0c25613f2.png" group-title="Nasional",Indosiar (my)
 http://iptv12k.com:35461/m260807962950028/111111/13451
@@ -37,9 +37,9 @@ http://iptv12k.com:35461/m260807962950028/111111/13451
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=9&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5IiwiaWQiOiI5IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.egCfdal-voIIPcwcLAL3-3cfsFSRIDR4SaaqB2oBacw
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=9&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5IiwiaWQiOiI5IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.5GdbijIjcnEPKrdsE06qFG5yC_o0I5VeLIqjw78Sdi8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=9&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5IiwiaWQiOiI5IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.egCfdal-voIIPcwcLAL3-3cfsFSRIDR4SaaqB2oBacw
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=9&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5IiwiaWQiOiI5IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.5GdbijIjcnEPKrdsE06qFG5yC_o0I5VeLIqjw78Sdi8
 
 #EXTINF:0 tvg-id="ID" tvg-name="Indosiar" ch-number="808" tvg-logo="https://cdnjkt913.transvision.co.id:1000/image/web/channel/4028c6856c3db2cc016cd6e773b02392/25aba9a19bfa424ea7012dd0c25613f2.png" group-title="Nasional",Indosiar (1)
 http://31.43.191.125:8080/live/restream/restream/34327.ts
@@ -69,9 +69,9 @@ https://bandeltv.xyz/2026/20Kdetik/index.m3u8?id=transtv
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.E2dinjMZlc9O2jAWKmoqDV_XSvWvdjMd97ZwaPVx4u0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.AyMHWkUsVncKiRz3LfWA7L3YYF2S75IK1hLV6-UFx-U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.E2dinjMZlc9O2jAWKmoqDV_XSvWvdjMd97ZwaPVx4u0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.AyMHWkUsVncKiRz3LfWA7L3YYF2S75IK1hLV6-UFx-U
 
 #EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/sctv.png" group-title="Nasional FHD",SCTV FHD 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -87,9 +87,9 @@ http://royaltv.world:25461/live/M8012/3422/101.ts
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=8&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4IiwiaWQiOiI4IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.bJp9Lwwd2_9Z9iAi6SSAGJrNwKqWRou3aTDpzjaoKZ8
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=8&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4IiwiaWQiOiI4IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.N-5-hS_FvjNwcvw8rzdCtSmmECGVpqHPUJ50HwhFrNU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=8&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4IiwiaWQiOiI4IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.bJp9Lwwd2_9Z9iAi6SSAGJrNwKqWRou3aTDpzjaoKZ8
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=8&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4IiwiaWQiOiI4IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.N-5-hS_FvjNwcvw8rzdCtSmmECGVpqHPUJ50HwhFrNU
 
 
 #EXTINF:-1 tvg-id="4" tvg-logo="https://www.visionplus.id/images/repository/373/437373-SNAPSHOT-l.png" group-title="Nasional",RCTI (V+B)
@@ -98,18 +98,18 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=8&token=eyJ0eX
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxIiwiaWQiOiIxIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.p66YJsqDrEIo2tXGNbr9EX0FwZa23v_b9yye-rMUqdM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxIiwiaWQiOiIxIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.Nnc54UMStiHU7kmkY4WGay3rx5yEZRuSQpSuPeRr-rk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxIiwiaWQiOiIxIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.p66YJsqDrEIo2tXGNbr9EX0FwZa23v_b9yye-rMUqdM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxIiwiaWQiOiIxIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.Nnc54UMStiHU7kmkY4WGay3rx5yEZRuSQpSuPeRr-rk
 #EXTINF:-1 tvg-id="201" tvg-name="RCTI World" tvg-logo="https://www.visionplus.id/images/repository/426/173426-LOGO-m.png" group-title="Nasional",RCTI World
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=201&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDEiLCJpZCI6IjIwMSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.zIO3uXQumjNXoG5DUAePv7RyDnmj7C4_VeWzthsXIug
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=201&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDEiLCJpZCI6IjIwMSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.PElz8hjkPc8XyHA4lFzcPgg_wKga4UshiyDGgnlsfIQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=201&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDEiLCJpZCI6IjIwMSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.zIO3uXQumjNXoG5DUAePv7RyDnmj7C4_VeWzthsXIug
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=201&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDEiLCJpZCI6IjIwMSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.PElz8hjkPc8XyHA4lFzcPgg_wKga4UshiyDGgnlsfIQ
 
 #EXTINF:-1 tvg-id="4" tvg-logo="https://www.visionplus.id/images/repository/373/437373-SNAPSHOT-l.png" group-title="Nasional",RCTI (R+B)
 #EXTVLCOPT:Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
@@ -136,9 +136,9 @@ https://bandeltv.xyz/sc1980/2025/Rplus/index.m3u8?id=gtv
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=3&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzIiwiaWQiOiIzIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.9Udpkxek6M_65KsljAicYXJZDiU-OpC_TPNIE9XVKmk
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=3&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzIiwiaWQiOiIzIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.AYtuyQRvEIxAMuQGfxQSBdd2igfgZi3XeRJjwBnLtos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=3&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzIiwiaWQiOiIzIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.9Udpkxek6M_65KsljAicYXJZDiU-OpC_TPNIE9XVKmk
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=3&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzIiwiaWQiOiIzIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.AYtuyQRvEIxAMuQGfxQSBdd2igfgZi3XeRJjwBnLtos
 
 #EXTINF:-1 tvg-id="202" tvg-name="GTV World" tvg-logo="https://www.visionplus.id/images/repository/424/173424-LOGO-m.png" group-title="Nasional",GTV World
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -146,9 +146,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=3&token=eyJ0eX
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=202&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDIiLCJpZCI6IjIwMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.UjsoDwQYeER1JD00uLIxA1du53Uizlr0ndWPM80aRZY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=202&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDIiLCJpZCI6IjIwMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.Dvth6cGAvulBrhQyMDlDRURLCL8TIXk6M2BwPbURxIo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=202&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDIiLCJpZCI6IjIwMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.UjsoDwQYeER1JD00uLIxA1du53Uizlr0ndWPM80aRZY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=202&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMDIiLCJpZCI6IjIwMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.Dvth6cGAvulBrhQyMDlDRURLCL8TIXk6M2BwPbURxIo
 
 #EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/mnctv.png" group-title="Nasional FHD", MNCTV - FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -158,9 +158,9 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjBDPZBjz1mTcbg--j3mZt4
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=2&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyIiwiaWQiOiIyIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.7lz4dk8azxKcPYBK2E0zprNNtHJsHiWbjfd0NTVYOdI
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=2&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyIiwiaWQiOiIyIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.5wYb8ixLhRTNottXSop8LaAagoFVnQhGHuoh2h7Dfek
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=2&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyIiwiaWQiOiIyIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.7lz4dk8azxKcPYBK2E0zprNNtHJsHiWbjfd0NTVYOdI
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=2&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyIiwiaWQiOiIyIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.5wYb8ixLhRTNottXSop8LaAagoFVnQhGHuoh2h7Dfek
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/374/437374-SNAPSHOT-l.png" group-title="Nasional",MNC TV (R+B)
 #EXTVLCOPT:Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
@@ -180,9 +180,9 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnniYFvbljSI_mNu3tYsKRW8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=10&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMCIsImlkIjoiMTAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ._xVtpU6GRYVv9NFu3Ipx6xgLE85osTVi0-dbYE64f9A
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=10&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMCIsImlkIjoiMTAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.fd2gDhwo8baS2jJgHjG_KZhrPPGyKOOvRnWBImOiMho
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=10&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMCIsImlkIjoiMTAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ._xVtpU6GRYVv9NFu3Ipx6xgLE85osTVi0-dbYE64f9A
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=10&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMCIsImlkIjoiMTAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.fd2gDhwo8baS2jJgHjG_KZhrPPGyKOOvRnWBImOiMho
 
 #EXTINF:-1 tvg-id="72" tvg-name="KLASIKTV" tvg-logo="https://www.visionplus.id/images/repository/339/860339-LOGO-m.png" group-title="Nasional",KLASIKTV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -190,9 +190,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=10&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=72&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MiIsImlkIjoiNzIiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.n206dQO3qydM2i7pAKshRk-Lm9I7XijBbUHaLdET7bc
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=72&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MiIsImlkIjoiNzIiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.LnHBmr-xO0DFoVDz9pbq6imphmU_0_N4f4tDkkTcXcI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=72&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MiIsImlkIjoiNzIiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.n206dQO3qydM2i7pAKshRk-Lm9I7XijBbUHaLdET7bc
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=72&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MiIsImlkIjoiNzIiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.LnHBmr-xO0DFoVDz9pbq6imphmU_0_N4f4tDkkTcXcI
 
 #EXTINF:-1 tvg-logo="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1634025439/01hhk6wf766ctnymbqpngh5sh5.png" group-title="Nasional FHD", MOJI TV fhd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -220,9 +220,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=19&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxOSIsImlkIjoiMTkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.IJO7dbykSx8g0WfuyBjY0laN4jjDVyXzqEnx3x6Rg5I
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=19&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxOSIsImlkIjoiMTkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.Jk-4xbBWsN37-WaobSZmY3PYaj2G9gCZyJVi9Pm-0Ng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=19&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxOSIsImlkIjoiMTkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.IJO7dbykSx8g0WfuyBjY0laN4jjDVyXzqEnx3x6Rg5I
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=19&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxOSIsImlkIjoiMTkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.Jk-4xbBWsN37-WaobSZmY3PYaj2G9gCZyJVi9Pm-0Ng
 
 #EXTINF:-1 tvg-id="MDTV" tvg-name="MDTV" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1740682833_tvchannels_v1.jpg" group-title="Nasional",MDTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -241,8 +241,8 @@ http://op-flashcon-digdayahd-1.dens.tv/h/h06/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=23&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMyIsImlkIjoiMjMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.hXn4g0eodC2rbdXamcbnqeku9-tnsUus1bOSvu3AWng
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=23&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMyIsImlkIjoiMjMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.hXn4g0eodC2rbdXamcbnqeku9-tnsUus1bOSvu3AWng
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=23&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMyIsImlkIjoiMjMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.XKwTC_XodA8rtE_6fhg2-fGzA6IlF86ygqwD18vxk84
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=23&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMyIsImlkIjoiMjMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.XKwTC_XodA8rtE_6fhg2-fGzA6IlF86ygqwD18vxk84
 
 
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -256,9 +256,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=11&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMSIsImlkIjoiMTEiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.f13Xp-R65syBFtP4bACoYQT0w96sJSwNEZUhOTPKrzc
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=11&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMSIsImlkIjoiMTEiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.0o7XS5aeZLN3zSvlOefc8fbecnShsDKmVNe1iwpmIpE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=11&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMSIsImlkIjoiMTEiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.f13Xp-R65syBFtP4bACoYQT0w96sJSwNEZUhOTPKrzc
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=11&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMSIsImlkIjoiMTEiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.0o7XS5aeZLN3zSvlOefc8fbecnShsDKmVNe1iwpmIpE
 
 #EXTINF:-1 tvg-id="Lokal" group-title="Nasional" tvg-logo="https://www.visionplus.id/images/repository/172/438172-SNAPSHOT-l.png" ch-number="11", RTV (oxy)
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
@@ -293,9 +293,9 @@ https://bandeltv.xyz/sc1980/2025/Rplus/index.m3u8?id=inews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=4&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0IiwiaWQiOiI0IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.fCcRDHagxVInnQDUbD0oWdrIIeStwurvYOCftv6jChQ
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=4&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0IiwiaWQiOiI0IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.jCuutMH4oGk0twfY50CcXptdOE2oY5H80VuIVj_zyjQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=4&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0IiwiaWQiOiI0IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.fCcRDHagxVInnQDUbD0oWdrIIeStwurvYOCftv6jChQ
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=4&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0IiwiaWQiOiI0IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.jCuutMH4oGk0twfY50CcXptdOE2oY5H80VuIVj_zyjQ
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/dzolfwJqS-E/maxresdefault.jpg?v=1" group-title="Nasional",TVone
 https://bandeltv.xyz/2026/ytlive-BG/dzolfwJqS-E.m3u8
@@ -313,9 +313,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=12&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMiIsImlkIjoiMTIiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.ZOGK2PVCBmNZww81lLpL2B382C6UzKiKLNTQDgZo5vk
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=12&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMiIsImlkIjoiMTIiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.RdsypleO3AHvJdknXhjeB9RTWou_7SZ5p96Phe2g_gY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=12&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMiIsImlkIjoiMTIiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.ZOGK2PVCBmNZww81lLpL2B382C6UzKiKLNTQDgZo5vk
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=12&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMiIsImlkIjoiMTIiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.RdsypleO3AHvJdknXhjeB9RTWou_7SZ5p96Phe2g_gY
 
 #EXTINF:-1 tvg-id="Lokal" group-title="Nasional" tvg-logo="https://www.visionplus.id/images/repository/384/437384-SNAPSHOT-l.png" ch-number="13", KOMPAS TV (v+) 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -323,9 +323,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=12&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=13&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMyIsImlkIjoiMTMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.k1hXxUNY-shtSQ0xRGE4a2aZYyVBIvxK1_ZzsYOD6KQ
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=13&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMyIsImlkIjoiMTMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.KjFTo9PUAT5cS_A0smw96sfLP3KoUBGuk7j4Lgv4gSs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=13&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMyIsImlkIjoiMTMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.k1hXxUNY-shtSQ0xRGE4a2aZYyVBIvxK1_ZzsYOD6KQ
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=13&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMyIsImlkIjoiMTMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.KjFTo9PUAT5cS_A0smw96sfLP3KoUBGuk7j4Lgv4gSs
 
 #EXTINF:0 tvg-id="ID" tvg-name="Kompas TV" ch-number="814" tvg-logo="https://cdnjkt913.transvision.co.id:1000/image/web/channel/4028c68572841ba301729ce2a0d83c16/af9dac66b4464fa7bd45fbcb57bbc605.jpg" group-title="Nasional",Kompas TV (oxy) 
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
@@ -350,9 +350,9 @@ https://bandeltv.xyz/2026/20Kdetik/index.m3u8?id=cnn
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=14&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNCIsImlkIjoiMTQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Yo8s_QkRXD15PWp-oVMI8UwPM6eR5DJbeuTXFORtmCs
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=14&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNCIsImlkIjoiMTQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.lvnZp8a6_fQhIXmLFxAxTl-0w_1t1eO0h_uJ4kzBnQQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=14&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNCIsImlkIjoiMTQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Yo8s_QkRXD15PWp-oVMI8UwPM6eR5DJbeuTXFORtmCs
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=14&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNCIsImlkIjoiMTQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.lvnZp8a6_fQhIXmLFxAxTl-0w_1t1eO0h_uJ4kzBnQQ
 
 #EXTINF:-1 tvg-id="Lokal" group-title="Nasional" tvg-logo="https://www.visionplus.id/images/repository/385/437385-SNAPSHOT-l.png" ch-number="14", Metro TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
@@ -385,9 +385,9 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=5&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1IiwiaWQiOiI1IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.tDiZ7I9D6Fz5OMrZg15ePqeFFdqPb8yYXVzLizUyDxM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=5&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1IiwiaWQiOiI1IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.Vi9JSF-UoAE_hALevqRQa8LF9Dwv3hKz8u37uJxbfzg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=5&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1IiwiaWQiOiI1IiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.tDiZ7I9D6Fz5OMrZg15ePqeFFdqPb8yYXVzLizUyDxM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=5&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1IiwiaWQiOiI1IiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.Vi9JSF-UoAE_hALevqRQa8LF9Dwv3hKz8u37uJxbfzg
 
 #EXTINF:-1 tvg-id="QmVyaXRhIFNhdHU" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/c2f01ed0-b8ba-45ae-8b44-dc09e69aaaa9.png" group-title="Nasional",BERITA SATU 
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -424,9 +424,9 @@ https://hgmtv.com:19360/garudatvlivestreaming/1080p.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=89&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4OSIsImlkIjoiODkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.E9wOJ0kGjK0eZZ0hNGBMHzyrZMeMWscDbyvlBJtgEr4
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=89&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4OSIsImlkIjoiODkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.QbuyFlXsAp4WoaKJTCLSLkGTUJD3o-biJEtIB0PMdBo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=89&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4OSIsImlkIjoiODkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.E9wOJ0kGjK0eZZ0hNGBMHzyrZMeMWscDbyvlBJtgEr4
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=89&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4OSIsImlkIjoiODkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.QbuyFlXsAp4WoaKJTCLSLkGTUJD3o-biJEtIB0PMdBo
 ===========
 #EXTINF:-1 tvg-id="153" tvg-name="Al Quran Al Kareem" tvg-logo="https://www.visionplus.id/images/repository/677/677-LOGO-m.png" group-title="RELIGI",Al Quran Al Kareem V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -434,9 +434,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=89&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=153&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTMiLCJpZCI6IjE1MyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.7C3lCmxnOaiGv1OLuEQHFvTbuGT7xX8SeOR_KqqFQMU
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=153&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTMiLCJpZCI6IjE1MyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.EbfhryFFEJ-3ejBxr0RSiLoIYFyFPJwJuu1Xr-z8rlU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=153&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTMiLCJpZCI6IjE1MyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.7C3lCmxnOaiGv1OLuEQHFvTbuGT7xX8SeOR_KqqFQMU
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=153&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTMiLCJpZCI6IjE1MyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.EbfhryFFEJ-3ejBxr0RSiLoIYFyFPJwJuu1Xr-z8rlU
 
 #EXTINF:-1 tvg-id="137" tvg-name="Muslim TV" tvg-logo="https://www.visionplus.id/images/repository/664/664-LOGO-m.png" group-title="RELIGI",Muslim TV V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -444,9 +444,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=153&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=137&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzciLCJpZCI6IjEzNyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.z6l68NfvOyyJZqHDyfcebkLxicZDEvDNeV0ALG1Tyi4
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=137&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzciLCJpZCI6IjEzNyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.VOPP-5I2a_yx7RJtmeMoGTsqN_VjT9L7VQmKWPuauIE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=137&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzciLCJpZCI6IjEzNyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.z6l68NfvOyyJZqHDyfcebkLxicZDEvDNeV0ALG1Tyi4
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=137&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzciLCJpZCI6IjEzNyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.VOPP-5I2a_yx7RJtmeMoGTsqN_VjT9L7VQmKWPuauIE
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dZdUbYd.png" tvg-id="" tvg-name="Ahsan TV" group-title="RELIGI",Ahsan TV
 #EXTVLCOPT:http-user-agent=android-R+
@@ -541,9 +541,9 @@ https://rinjanitv.cloud/hls/tvkabel.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=138&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzgiLCJpZCI6IjEzOCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.NNYl1ikUPMBASo5VNOwxzKpMp6bSZ6MN6T0dWxBAkpo
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=138&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzgiLCJpZCI6IjEzOCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.eqsCeso_MPnYYkGlAkhYNFiqSWLA1xsp6HF9IdofMI4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=138&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzgiLCJpZCI6IjEzOCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.NNYl1ikUPMBASo5VNOwxzKpMp6bSZ6MN6T0dWxBAkpo
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=138&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzgiLCJpZCI6IjEzOCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.eqsCeso_MPnYYkGlAkhYNFiqSWLA1xsp6HF9IdofMI4
 
 #EXTINF:-1 tvg-id="HopeChannelUkraine.ua@SD" tvg-logo="https://i.imgur.com/mUx2P29.png" http-user-agent="curl/8.16.0" group-title="RELIGI",Hope Channel Ukraine
 #EXTVLCOPT:http-user-agent=curl/8.16.0
@@ -561,9 +561,9 @@ https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.nGNkV8bWknOABE6xsLLQN6bjnXQsmD-dsXXrPKGMPmM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.qfIig2y91nbu9JVBYzfvbPJlukUgLWX-E0S1qlByp8A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.nGNkV8bWknOABE6xsLLQN6bjnXQsmD-dsXXrPKGMPmM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.qfIig2y91nbu9JVBYzfvbPJlukUgLWX-E0S1qlByp8A
 =====
 #EXTINF:-1 tvg-logo="https://app1-oxygen.mm.oxygen.id/oxygentv/assets/upload/channel/93a0add4ed871fcabfd7.png" group-title="Nasional", IDX CHANNEL (Oxy) 
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
@@ -598,9 +598,9 @@ https://bandeltv.xyz/sc1980/oxyBandel/index.m3u8?id=channelnewsasia
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=26&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNiIsImlkIjoiMjYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.7pb1cTYxPtNH0g2LU6YdQtVokhgfkEdNPOuMKmE5ZkM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=26&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNiIsImlkIjoiMjYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.VrXGipE2MgQAy60aD-9ybsn0l-dVZTexGdaz5Y9IybQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=26&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNiIsImlkIjoiMjYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.7pb1cTYxPtNH0g2LU6YdQtVokhgfkEdNPOuMKmE5ZkM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=26&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNiIsImlkIjoiMjYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.VrXGipE2MgQAy60aD-9ybsn0l-dVZTexGdaz5Y9IybQ
 
 
 
@@ -877,9 +877,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/zewdvsfpre/out/v
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=54&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NCIsImlkIjoiNTQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.x0gxNpVJe1XD3Qcxn4FyFLdRQchWR44y9hSP5JHcdRU
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=54&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NCIsImlkIjoiNTQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.dSKpsc7bcKfJjZk2GcBBqvL0UsVgzQivqqleJad2HpQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=54&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NCIsImlkIjoiNTQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.x0gxNpVJe1XD3Qcxn4FyFLdRQchWR44y9hSP5JHcdRU
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=54&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NCIsImlkIjoiNTQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.dSKpsc7bcKfJjZk2GcBBqvL0UsVgzQivqqleJad2HpQ
 
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/638/638-LOGO-m.png" group-title="movie Premium",AXN (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -887,9 +887,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=54&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=79&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3OSIsImlkIjoiNzkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.lrVDdKixwkX7PHG1QIylUc3XIqe48fBhocwsyLi2J3M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=79&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3OSIsImlkIjoiNzkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.u0kYvmqpJu7P8hCeJuJ2IQtGhJewtSCrX4LJ--GFYHo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=79&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3OSIsImlkIjoiNzkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.lrVDdKixwkX7PHG1QIylUc3XIqe48fBhocwsyLi2J3M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=79&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3OSIsImlkIjoiNzkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.u0kYvmqpJu7P8hCeJuJ2IQtGhJewtSCrX4LJ--GFYHo
 
 
 #EXTINF:-1 group-title="movie Premium" tvg-logo="https://www.visionplus.id/images/repository/616/616-LOGO-m.png",Galaxy Premium (Vision+)
@@ -898,9 +898,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=79&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=48&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OCIsImlkIjoiNDgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.iUGC_FTrhVAPhKnjwHA4fYt5m8gVpVKP5ec4QqjLJ5M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=48&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OCIsImlkIjoiNDgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.62inCqQlSejjhbLHJf6rmaPA0drQQ4H_O9dfitaeJp4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=48&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OCIsImlkIjoiNDgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.iUGC_FTrhVAPhKnjwHA4fYt5m8gVpVKP5ec4QqjLJ5M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=48&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OCIsImlkIjoiNDgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.62inCqQlSejjhbLHJf6rmaPA0drQQ4H_O9dfitaeJp4
 
 #EXTINF:-1 tvg-id="49" tvg-name="GALAXY" tvg-logo="https://www.visionplus.id/images/repository/617/617-LOGO-m.png" group-title="movie Premium",GALAXY
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -908,9 +908,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=48&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=49&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OSIsImlkIjoiNDkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.w9gq9VCrnmEnsykAb0gvCthAnmpIfxA0Lm2lj0mv9QE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=49&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OSIsImlkIjoiNDkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.D-GLy827IjcDYzO9eaJDco2mRrmHj4rQyxDQC8_JlEk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=49&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OSIsImlkIjoiNDkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.w9gq9VCrnmEnsykAb0gvCthAnmpIfxA0Lm2lj0mv9QE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=49&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0OSIsImlkIjoiNDkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.D-GLy827IjcDYzO9eaJDco2mRrmHj4rQyxDQC8_JlEk
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/645/645-LOGO-m.png" group-title="movie Premium",Rock Action (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -918,9 +918,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=49&token=eyJ0e
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=93&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MyIsImlkIjoiOTMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.yX07leR29LjhV1KmD4SmsUrs0ZH-HabYz6a2mqanCt4
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=93&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MyIsImlkIjoiOTMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.2-5XoOEtW9j6nmWXvRJ4M0ek_CD5tCwPN3mOMQfzgtI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=93&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MyIsImlkIjoiOTMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.yX07leR29LjhV1KmD4SmsUrs0ZH-HabYz6a2mqanCt4
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=93&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MyIsImlkIjoiOTMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.2-5XoOEtW9j6nmWXvRJ4M0ek_CD5tCwPN3mOMQfzgtI
 
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/644/644-LOGO-m.png" group-title="movie Premium",Rock Entertainment (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -928,9 +928,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=93&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=92&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MiIsImlkIjoiOTIiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.inqvBQ_fBNqQ5N7K9_0Tu-r5eq_KKIjkeg_wFT8t1qM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=92&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MiIsImlkIjoiOTIiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.ZnPOsQQGMq97LKN2DXKRMJn0FagcUr_NXfY-MHMI6mM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=92&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MiIsImlkIjoiOTIiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.inqvBQ_fBNqQ5N7K9_0Tu-r5eq_KKIjkeg_wFT8t1qM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=92&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5MiIsImlkIjoiOTIiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.ZnPOsQQGMq97LKN2DXKRMJn0FagcUr_NXfY-MHMI6mM
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/612/612-LOGO-m.png" group-title="movie Premium",Celestial Movies (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -938,9 +938,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=92&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=44&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NCIsImlkIjoiNDQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.klVE8cbVPHqFfmquH8XpwgDg5oFDWOyB6ukYwYEKOBs
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=44&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NCIsImlkIjoiNDQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.BLxuagbWaBo9TfMlevNMeayMQhllwuPthfwUSIurOVU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=44&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NCIsImlkIjoiNDQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.klVE8cbVPHqFfmquH8XpwgDg5oFDWOyB6ukYwYEKOBs
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=44&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NCIsImlkIjoiNDQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.BLxuagbWaBo9TfMlevNMeayMQhllwuPthfwUSIurOVU
 
 #EXTINF:-1 tvg-id="45" tvg-name="CCM" tvg-logo="https://www.visionplus.id/images/repository/613/613-LOGO-m.png" group-title="movie Premium",CCM
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -948,9 +948,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=44&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=45&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NSIsImlkIjoiNDUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.1O6hajAJ-zVZG64FM7uoI-ehQOT5Yj-Uh-_7GUOAEOg
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=45&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NSIsImlkIjoiNDUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.Bf0YlvYELHwX_XZYPI8RYDYq6I4QTZiS9c_jYemZQvc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=45&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NSIsImlkIjoiNDUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.1O6hajAJ-zVZG64FM7uoI-ehQOT5Yj-Uh-_7GUOAEOg
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=45&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NSIsImlkIjoiNDUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.Bf0YlvYELHwX_XZYPI8RYDYq6I4QTZiS9c_jYemZQvc
 
 #EXTINF:-1 tvg-id="ZeeBioskop.id@SD" group-title="movie Premium" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_zeebioskop.png",Zee Bioskop (Vision+) 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -958,9 +958,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=45&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=47&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NyIsImlkIjoiNDciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Qug-Jw0rTJONEp18KZXctnS_VjU03GLSkaQ7mqqcVeM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=47&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NyIsImlkIjoiNDciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.U0k-KEzHDl5i4AyQV8B8ThBh_sB6CKRKAgu2nfSFXro
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=47&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NyIsImlkIjoiNDciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Qug-Jw0rTJONEp18KZXctnS_VjU03GLSkaQ7mqqcVeM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=47&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NyIsImlkIjoiNDciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.U0k-KEzHDl5i4AyQV8B8ThBh_sB6CKRKAgu2nfSFXro
 
 #EXTINF:-1 tvg-id="CinemachiAction.uk@SD" group-title="movie Premium" tvg-logo="https://www.visionplus.id/images/repository/879/576879-SQUARE-l.jpg",Cineedge (Vision+) 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -968,9 +968,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=47&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=40&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MCIsImlkIjoiNDAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.mPyig_mVC0GAp8RW2U-HiWsptEbeon3saR8dH31zJ4A
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=40&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MCIsImlkIjoiNDAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.ViDnGUVII8_scHihalP75-OfFxTrcLqBLhZ7RFUEUjg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=40&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MCIsImlkIjoiNDAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.mPyig_mVC0GAp8RW2U-HiWsptEbeon3saR8dH31zJ4A
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=40&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MCIsImlkIjoiNDAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.ViDnGUVII8_scHihalP75-OfFxTrcLqBLhZ7RFUEUjg
 
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/610/610-LOGO-m.png" group-title="movie Premium",HitsMovies (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -978,9 +978,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=40&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.DNeurAxO7QJ2wXrvfeVr5dbgr9Mrqmz087RIQSJu3jM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.euyRcrfJYR7EdWBteph2xiuJMCXm6Xjl8Kjo_B5D4VY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.DNeurAxO7QJ2wXrvfeVr5dbgr9Mrqmz087RIQSJu3jM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.euyRcrfJYR7EdWBteph2xiuJMCXm6Xjl8Kjo_B5D4VY
 
 
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/360/273360-LOGO-m.png" group-title="movie Premium",ORIGINALS (Vision+)
@@ -989,9 +989,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=41&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=36&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNiIsImlkIjoiMzYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Fnqp4Ug7CadR_9X67LlhMm7XoHnvEBdgK_ipL12VQkc
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=36&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNiIsImlkIjoiMzYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.foUCVpU5FPDj-IGwgws-_98ohYE1a0kdhtUrHjHdH04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=36&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNiIsImlkIjoiMzYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Fnqp4Ug7CadR_9X67LlhMm7XoHnvEBdgK_ipL12VQkc
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=36&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNiIsImlkIjoiMzYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.foUCVpU5FPDj-IGwgws-_98ohYE1a0kdhtUrHjHdH04
 
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/392/273392-LOGO-m.png" group-title="movie Premium",Buddy Star (Vision+)
@@ -1000,9 +1000,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=36&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=37&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNyIsImlkIjoiMzciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Ydj9yFIrCY-_jCSwGKY2IQmWZR_VUsfZVey0cyvp2So
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=37&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNyIsImlkIjoiMzciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.sjKEmo-tt7wjGQnHcKwaGJ-wT-Z_onoicyphDxrvjE0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=37&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNyIsImlkIjoiMzciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Ydj9yFIrCY-_jCSwGKY2IQmWZR_VUsfZVey0cyvp2So
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=37&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzNyIsImlkIjoiMzciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.sjKEmo-tt7wjGQnHcKwaGJ-wT-Z_onoicyphDxrvjE0
 
 
 #EXTINF:-1  tvg-logo="https://www.visionplus.id/images/repository/397/273397-LOGO-m.png" group-title="movie Premium",Uniquest (Vision+)
@@ -1011,9 +1011,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=37&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=38&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOCIsImlkIjoiMzgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Q3OfIZlV83qTp20VVPll0E3ol1eRNmzEeBw5axGGgeY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=38&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOCIsImlkIjoiMzgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.rJvqcHE2gvxYAucmEq8iiD7ZHYJjfrNiF9e6wW20iqo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=38&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOCIsImlkIjoiMzgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Q3OfIZlV83qTp20VVPll0E3ol1eRNmzEeBw5axGGgeY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=38&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOCIsImlkIjoiMzgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.rJvqcHE2gvxYAucmEq8iiD7ZHYJjfrNiF9e6wW20iqo
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/394/273394-LOGO-m.png" group-title="movie Premium",SUPERRIX (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1021,9 +1021,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=38&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=39&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOSIsImlkIjoiMzkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.wexRPUIO9ZnSyjNtQt4X4rYhS-x2186RR9XGTClp-oU
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=39&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOSIsImlkIjoiMzkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.JQa8EP0CXmCSLBc2vAZbzR13DjkOiDkL8xrUNTnZtSA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=39&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOSIsImlkIjoiMzkiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.wexRPUIO9ZnSyjNtQt4X4rYhS-x2186RR9XGTClp-oU
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=39&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIzOSIsImlkIjoiMzkiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.JQa8EP0CXmCSLBc2vAZbzR13DjkOiDkL8xrUNTnZtSA
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/641/641-LOGO-m.png" group-title="movie Premium",Vision Prime (Vision+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1031,9 +1031,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=39&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=87&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4NyIsImlkIjoiODciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.zLvDKeaPwZSoWSFTQ9V-LT6zovgwzZe6-_udEFKQIDM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=87&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4NyIsImlkIjoiODciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.CNdL8gWF_-SJhRLEG1INiTDsVEgzPlmhnUzx7o1tm7I
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=87&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4NyIsImlkIjoiODciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.zLvDKeaPwZSoWSFTQ9V-LT6zovgwzZe6-_udEFKQIDM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=87&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4NyIsImlkIjoiODciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.CNdL8gWF_-SJhRLEG1INiTDsVEgzPlmhnUzx7o1tm7I
 
 
 #EXTINF:-1 tvg-id="Lokal" group-title="movie Premium" tvg-logo="https://www.visionplus.id/images/repository/609/609-LOGO-l.png" ch-number="41", Thrill V+
@@ -1042,9 +1042,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=87&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.DNeurAxO7QJ2wXrvfeVr5dbgr9Mrqmz087RIQSJu3jM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.euyRcrfJYR7EdWBteph2xiuJMCXm6Xjl8Kjo_B5D4VY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.DNeurAxO7QJ2wXrvfeVr5dbgr9Mrqmz087RIQSJu3jM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=41&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0MSIsImlkIjoiNDEiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.euyRcrfJYR7EdWBteph2xiuJMCXm6Xjl8Kjo_B5D4VY
 
 #EXTINF:-1 tvg-id="46" tvg-name="TVN Movies" tvg-logo="https://www.visionplus.id/images/repository/614/614-LOGO-m.png" group-title="movie Premium",TVN Movies (V+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1052,9 +1052,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=41&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=46&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NiIsImlkIjoiNDYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.llY4NQDox3g2-jYLxbjQhaZiDoMTyaBwBvuQi-8M0pI
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=46&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NiIsImlkIjoiNDYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.fKQrtma33Ic-Ks8BZ6hPFPMOf05hqCzotz1Xi6PKAcc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=46&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NiIsImlkIjoiNDYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.llY4NQDox3g2-jYLxbjQhaZiDoMTyaBwBvuQi-8M0pI
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=46&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI0NiIsImlkIjoiNDYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.fKQrtma33Ic-Ks8BZ6hPFPMOf05hqCzotz1Xi6PKAcc
 
 #EXTINF:-1 tvg-id="73" tvg-name="TVN" tvg-logo="https://www.visionplus.id/images/repository/103/458103-LOGO-m.png" group-title="movie Premium",TVN
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1062,9 +1062,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=46&token=eyJ0e
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=73&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MyIsImlkIjoiNzMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.lkGeKDkCQCfeFJbCKoo0IWiJTPAGY9Y_lFPxbnkEDYk
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=73&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MyIsImlkIjoiNzMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.zrJKUqBITMfdjubKQfzdoVU63Lq4Ttoht5K0JVkHrCQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=73&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MyIsImlkIjoiNzMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.lkGeKDkCQCfeFJbCKoo0IWiJTPAGY9Y_lFPxbnkEDYk
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=73&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3MyIsImlkIjoiNzMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.zrJKUqBITMfdjubKQfzdoVU63Lq4Ttoht5K0JVkHrCQ
 
 #EXTINF:-1 tvg-id="49" tvg-logo="https://www.visionplus.id/images/repository/635/635-LOGO-m.png" group-title="movie Premium", KIX HD (V+) 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1072,9 +1072,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=73&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=75&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NSIsImlkIjoiNzUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.fIJFP0XRF2iPYETl6PxaJ1-Z3INfRvlrtU17Z4noS6o
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=75&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NSIsImlkIjoiNzUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.0zklYF8MfAxlhsYluNPZGcaIZCp_5FrUyxvsyxxIgv4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=75&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NSIsImlkIjoiNzUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.fIJFP0XRF2iPYETl6PxaJ1-Z3INfRvlrtU17Z4noS6o
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=75&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NSIsImlkIjoiNzUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.0zklYF8MfAxlhsYluNPZGcaIZCp_5FrUyxvsyxxIgv4
 
 #EXTINF:-1 tvg-id="Arirang.id" tvg-name="Arirang" tvg-logo="https://object-streamo.emonaja.com/img/arirang.png" group-title="movie Premium", Arirang (V+)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1082,9 +1082,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=75&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=164&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjQiLCJpZCI6IjE2NCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.eu9Ay7mNyfm4LqjCjAu25f1ZjrtRYsUA2j2Rh-rwHb0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=164&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjQiLCJpZCI6IjE2NCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.6mLonjrauSBYZsAklQB5vpta7AtB0PmtBtUBjQghpEM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=164&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjQiLCJpZCI6IjE2NCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.eu9Ay7mNyfm4LqjCjAu25f1ZjrtRYsUA2j2Rh-rwHb0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=164&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjQiLCJpZCI6IjE2NCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.6mLonjrauSBYZsAklQB5vpta7AtB0PmtBtUBjQghpEM
 
 #EXTINF:-1 tvg-id="68" tvg-name="HITS Now" tvg-logo="https://www.visionplus.id/images/repository/376/612376-LOGO-m.png" group-title="movie Premium",HITS Now
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1092,9 +1092,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=164&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=68&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2OCIsImlkIjoiNjgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.WWn-jfJ_vqOhaSQQZ3eaV445qfZr79Vlg15symEh1sQ
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=68&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2OCIsImlkIjoiNjgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.AglPi7wsTasXu-iqqgxhy1zpSi71b2Tx6mTXariPCAE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=68&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2OCIsImlkIjoiNjgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.WWn-jfJ_vqOhaSQQZ3eaV445qfZr79Vlg15symEh1sQ
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=68&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2OCIsImlkIjoiNjgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.AglPi7wsTasXu-iqqgxhy1zpSi71b2Tx6mTXariPCAE
 
 #EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" group-title="movie Premium" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/My_Cinema_Europe_HD_1.jpg",My Cinema Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -1567,9 +1567,9 @@ https://stream.paroledivita.org/bejoy.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=57&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NyIsImlkIjoiNTciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.uYGyqRdPdpaOCExOBHZJysbYcTJRbfORtRvri-f_5c0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=57&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NyIsImlkIjoiNTciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.NE5VFQ7K5g4a2ixZqy0WRx8XZ0IpdxrIMicd9RnOi-M
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=57&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NyIsImlkIjoiNTciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.uYGyqRdPdpaOCExOBHZJysbYcTJRbfORtRvri-f_5c0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=57&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NyIsImlkIjoiNTciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.NE5VFQ7K5g4a2ixZqy0WRx8XZ0IpdxrIMicd9RnOi-M
 
 #EXTINF:-1 tvg-id="20" tvg-name="Mentari TV" tvg-logo="https://www.visionplus.id/images/repository/074/569074-LOGO-m.png" group-title="KIDS",Mentari TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1577,9 +1577,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=57&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=20&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMCIsImlkIjoiMjAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.W-wBECjOK1ro8lVeyjmFoi6YgQXqG1Fqyz9CfbuJ-1s
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=20&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMCIsImlkIjoiMjAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.GerE9ZFilAYQT1Nq3XC-S7SMTvAF7SJ-LjOmi8MNNY8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=20&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMCIsImlkIjoiMjAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.W-wBECjOK1ro8lVeyjmFoi6YgQXqG1Fqyz9CfbuJ-1s
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=20&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyMCIsImlkIjoiMjAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.GerE9ZFilAYQT1Nq3XC-S7SMTvAF7SJ-LjOmi8MNNY8
 
 #EXTINF:-1 tvg-id="56" tvg-name="Kids TV" tvg-logo="https://www.visionplus.id/images/repository/623/623-LOGO-m.png" group-title="KIDS",Kids TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1587,9 +1587,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=20&token=eyJ0e
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=56&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NiIsImlkIjoiNTYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Hh5OTzYq3LFJti0TdOTVhMsT-sqPDkjVnRhp2kyxQGg
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=56&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NiIsImlkIjoiNTYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.LkMXLFZhmBJJfS66R4A51oQKPSVerXT2abP-ZPnboUQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=56&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NiIsImlkIjoiNTYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.Hh5OTzYq3LFJti0TdOTVhMsT-sqPDkjVnRhp2kyxQGg
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=56&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1NiIsImlkIjoiNTYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.LkMXLFZhmBJJfS66R4A51oQKPSVerXT2abP-ZPnboUQ
 
 #EXTINF:-1 tvg-id="58" tvg-name="Cbeebies" tvg-logo="https://www.visionplus.id/images/repository/670/493670-LOGO-m.png" group-title="KIDS",Cbeebies
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1597,9 +1597,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=56&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=58&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1OCIsImlkIjoiNTgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.A356cMLYG4OZJGmm68vViIiCn2G0SLHY-DxG5a0DV7k
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=58&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1OCIsImlkIjoiNTgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.UtLwF1ustJGh1JhDGMnGD2O5vPm3ym4TPAwYROS0pMM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=58&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1OCIsImlkIjoiNTgiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.A356cMLYG4OZJGmm68vViIiCn2G0SLHY-DxG5a0DV7k
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=58&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI1OCIsImlkIjoiNTgiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.UtLwF1ustJGh1JhDGMnGD2O5vPm3ym4TPAwYROS0pMM
 
 
 #EXTINF:-1 tvg-id="60" tvg-name="Nick Jr" tvg-logo="https://www.visionplus.id/images/repository/147/75147-LOGO-m.png" group-title="KIDS",Nick Jr
@@ -1608,9 +1608,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=58&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=60&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MCIsImlkIjoiNjAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.FSUa6yRNXlMconkhHCV4s1Lz9sirjYrJlF19ifY9Fks
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=60&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MCIsImlkIjoiNjAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.3T0zlmfynGarzTcLzupdJn1V9eH2muwIdI0e7PK_CZY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=60&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MCIsImlkIjoiNjAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.FSUa6yRNXlMconkhHCV4s1Lz9sirjYrJlF19ifY9Fks
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=60&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MCIsImlkIjoiNjAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.3T0zlmfynGarzTcLzupdJn1V9eH2muwIdI0e7PK_CZY
 
 
 #EXTINF:-1 tvg-id="63" tvg-name="Zoo Moo" tvg-logo="https://www.visionplus.id/images/repository/626/626-LOGO-m.png" group-title="KIDS",Zoo Moo
@@ -1619,9 +1619,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=60&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=63&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MyIsImlkIjoiNjMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.SiPWnz_udPSQ2u1h-gCE4YV7GPg_Cwbe9H6nnHDg7rQ
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=63&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MyIsImlkIjoiNjMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.0IQ1jYtFj51QY2NdKEbzsx18LYjqDvJpeYMQb5Nilgk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=63&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MyIsImlkIjoiNjMiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.SiPWnz_udPSQ2u1h-gCE4YV7GPg_Cwbe9H6nnHDg7rQ
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=63&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2MyIsImlkIjoiNjMiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.0IQ1jYtFj51QY2NdKEbzsx18LYjqDvJpeYMQb5Nilgk
 
 #EXTINF:-1 tvg-id="64" tvg-name="Nick" tvg-logo="https://www.visionplus.id/images/repository/627/627-LOGO-m.png" group-title="KIDS",Nick
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1629,9 +1629,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=63&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=64&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NCIsImlkIjoiNjQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.qZDYqpFRPeq2p7HJFd0PGwVUEmSrCtPhHTkkR3bfuZ0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=64&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NCIsImlkIjoiNjQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.RR_F1YZJ5anBtQ-o9-y2DjoodahskBJXI4aXnkTjcV0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=64&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NCIsImlkIjoiNjQiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.qZDYqpFRPeq2p7HJFd0PGwVUEmSrCtPhHTkkR3bfuZ0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=64&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NCIsImlkIjoiNjQiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.RR_F1YZJ5anBtQ-o9-y2DjoodahskBJXI4aXnkTjcV0
 
 #EXTINF:-1 tvg-id="65" tvg-name="Animax" tvg-logo="https://www.visionplus.id/images/repository/628/628-LOGO-m.png" group-title="KIDS",Animax
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1639,9 +1639,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=64&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=65&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NSIsImlkIjoiNjUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.kJBAUKsEjSDQF4xZBFw-SlmP__ePZ039hrjMbj_ic8Y
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=65&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NSIsImlkIjoiNjUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.hnH-8sCB2jaPvFqNFWRwjrIW5vxa---b-oioezvUh6o
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=65&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NSIsImlkIjoiNjUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.kJBAUKsEjSDQF4xZBFw-SlmP__ePZ039hrjMbj_ic8Y
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=65&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NSIsImlkIjoiNjUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.hnH-8sCB2jaPvFqNFWRwjrIW5vxa---b-oioezvUh6o
 
 #EXTINF:-1 tvg-id="67" tvg-name="Dream Works" tvg-logo="https://www.visionplus.id/images/repository/630/630-LOGO-m.png" group-title="KIDS",Dream Works
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1649,9 +1649,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=65&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=67&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NyIsImlkIjoiNjciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.KEZeFOsHt1W9ORaGVgeYlRoLSaxjUXQg41CMYpn3ghw
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=67&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NyIsImlkIjoiNjciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.4Ds4ricXOCzMzJl4oWM6houAXgwqOPBFeszC2Evc6nM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=67&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NyIsImlkIjoiNjciLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.KEZeFOsHt1W9ORaGVgeYlRoLSaxjUXQg41CMYpn3ghw
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=67&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2NyIsImlkIjoiNjciLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.4Ds4ricXOCzMzJl4oWM6houAXgwqOPBFeszC2Evc6nM
 
 #EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-logo="https://i.imgur.com/RFhxfOx.png" group-title="KIDS",ducktv PLUS
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
@@ -1954,9 +1954,9 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88884642/hls/master.m3u8?ads._fw_app
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=80&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4MCIsImlkIjoiODAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.y2Ykk8cBYkrAl2Jnw7NditM8auh-sG8Snd7BebqAwQ4
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=80&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4MCIsImlkIjoiODAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.5cUQUEw9yrHp41OzAvLOVNjGCegjZVsaszXv9GC8UjU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=80&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4MCIsImlkIjoiODAiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.y2Ykk8cBYkrAl2Jnw7NditM8auh-sG8Snd7BebqAwQ4
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=80&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI4MCIsImlkIjoiODAiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.5cUQUEw9yrHp41OzAvLOVNjGCegjZVsaszXv9GC8UjU
 
 #EXTINF:-1 tvg-id="251" tvg-name="DENS Food Channel" tvg-logo="https://www.visionplus.id/images/repository/711/112711-LOGO-m.png" group-title="LIFESTYLE",DENS Food Channel V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1964,18 +1964,18 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=80&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=251&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTEiLCJpZCI6IjI1MSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.HjBotHHj0Yf53Gbm9Jhmexq_pwBMbqOsH4R7SM1xgW0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=251&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTEiLCJpZCI6IjI1MSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.fiC4NQsUST8VMYkK7uji8lHAa4mjwnZ4yQai5gqoAqM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=251&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTEiLCJpZCI6IjI1MSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.HjBotHHj0Yf53Gbm9Jhmexq_pwBMbqOsH4R7SM1xgW0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=251&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTEiLCJpZCI6IjI1MSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.fiC4NQsUST8VMYkK7uji8lHAa4mjwnZ4yQai5gqoAqM
 #EXTINF:-1 tvg-id="253" tvg-name="DENS Showbizz Channel" tvg-logo="https://www.visionplus.id/images/repository/712/112712-LOGO-m.png" group-title="LIFESTYLE",DENS Showbizz Channel V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=253&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTMiLCJpZCI6IjI1MyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.vrccXY5Dwxz2qkZiKpkz2hVxyRVxUltzGDAV_Zzxgbo
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=253&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTMiLCJpZCI6IjI1MyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.7ejRlfHN4KBTBkT9g4P22BIrlo5usLJY-Md3o_ZdPCI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=253&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTMiLCJpZCI6IjI1MyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.vrccXY5Dwxz2qkZiKpkz2hVxyRVxUltzGDAV_Zzxgbo
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=253&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIyNTMiLCJpZCI6IjI1MyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.7ejRlfHN4KBTBkT9g4P22BIrlo5usLJY-Md3o_ZdPCI
 
 #EXTINF:-1 tvg-id="Kitchen TV.id" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSawoKvQlvKaG22L6SUZstbMdgYMkHNyHQ42eWOExDBSQ&s=10" group-title="LIFESTYLE",Kitchen TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
@@ -2431,9 +2431,9 @@ https://dash2.antik.sk/stream/hisi_ngw/playlist_cbcs.mpd
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=101&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEiLCJpZCI6IjEwMSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.sLpd_JGm2HHBW4rVlSgxyQWv58ys15rGuuujNxRxrfE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=101&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEiLCJpZCI6IjEwMSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.-x_dqD81wsequwNv_Kewzbadtjrclic0PV-aMFqr7Xs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=101&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEiLCJpZCI6IjEwMSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.sLpd_JGm2HHBW4rVlSgxyQWv58ys15rGuuujNxRxrfE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=101&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEiLCJpZCI6IjEwMSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.-x_dqD81wsequwNv_Kewzbadtjrclic0PV-aMFqr7Xs
 
 #EXTINF:-1 tvg-id="102" tvg-name="BBC Earth" tvg-logo="https://www.visionplus.id/images/repository/671/493671-LOGO-m.png" group-title="PENGETAHUAN",BBC Earth V+
 ##KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -2441,9 +2441,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=101&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=102&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDIiLCJpZCI6IjEwMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.jQABy5PEJq9OafESbKxqzXun8_lnIRAKa_ueokvez1o
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=102&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDIiLCJpZCI6IjEwMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.r8tN21wm6rsf2OKzUV22C2b4uXxYZGHoBD2V2o1dnYo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=102&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDIiLCJpZCI6IjEwMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.jQABy5PEJq9OafESbKxqzXun8_lnIRAKa_ueokvez1o
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=102&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDIiLCJpZCI6IjEwMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.r8tN21wm6rsf2OKzUV22C2b4uXxYZGHoBD2V2o1dnYo
 
 #EXTINF:-1 tvg-id="103" tvg-name="Global Trekker" tvg-logo="https://www.visionplus.id/images/repository/649/649-LOGO-m.png" group-title="PENGETAHUAN",Global Trekker V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -2451,9 +2451,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=102&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=103&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDMiLCJpZCI6IjEwMyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Jlvdtj6VDRs5OYgYGlsw1wGJQ-4FBeLqTXDWwCxc5V0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=103&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDMiLCJpZCI6IjEwMyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.0iBQvpwxdVcFJqyrmD50_eVo-8kBc1MKOUG6TW0ya7A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=103&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDMiLCJpZCI6IjEwMyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Jlvdtj6VDRs5OYgYGlsw1wGJQ-4FBeLqTXDWwCxc5V0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=103&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDMiLCJpZCI6IjEwMyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.0iBQvpwxdVcFJqyrmD50_eVo-8kBc1MKOUG6TW0ya7A
 
 #EXTINF:-1 tvg-id="95" tvg-name="Crime Investigation" tvg-logo="https://www.visionplus.id/images/repository/646/646-LOGO-m.png" group-title="PENGETAHUAN",Crime Investigation V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -2461,18 +2461,18 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=103&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=95&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5NSIsImlkIjoiOTUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.EdSyeSL9AlHc-bDZuuIR2Z-cKGnYswQAQjn9we6ji-I
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=95&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5NSIsImlkIjoiOTUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.TLM7MGfEMUYMVE_V7L3DMg3jTIjSl6P6k_d3iPMY1IQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=95&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5NSIsImlkIjoiOTUiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.EdSyeSL9AlHc-bDZuuIR2Z-cKGnYswQAQjn9we6ji-I
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=95&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI5NSIsImlkIjoiOTUiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.TLM7MGfEMUYMVE_V7L3DMg3jTIjSl6P6k_d3iPMY1IQ
 #EXTINF:-1 tvg-id="104" tvg-name="History" tvg-logo="https://www.visionplus.id/images/repository/650/650-LOGO-m.png" group-title="PENGETAHUAN",History V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=104&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDQiLCJpZCI6IjEwNCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.eYabcghVs9KlC70etu1Omt6LEP0cKSeqe5X62OTDXO4
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=104&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDQiLCJpZCI6IjEwNCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.J81b2oPMdF0ZPml4Ydbcn2K4bD-HGRx_Cc02Gr1Sw0o
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=104&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDQiLCJpZCI6IjEwNCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.eYabcghVs9KlC70etu1Omt6LEP0cKSeqe5X62OTDXO4
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=104&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDQiLCJpZCI6IjEwNCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.J81b2oPMdF0ZPml4Ydbcn2K4bD-HGRx_Cc02Gr1Sw0o
 
 #EXTINF:-1 tvg-id="105" tvg-name="Love Nature" tvg-logo="https://www.visionplus.id/images/repository/682/295682-LOGO-m.png" group-title="PENGETAHUAN",Love Nature V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -2480,9 +2480,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=104&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=105&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDUiLCJpZCI6IjEwNSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.XpIKsjJcGjHB7h_I_lhx3buR4s5MaPtVG5IhJmFhMmU
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=105&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDUiLCJpZCI6IjEwNSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.WWJoyTBsT53M_2qphukDYG-PzeocEn9tB48fR8Pk8Oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=105&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDUiLCJpZCI6IjEwNSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.XpIKsjJcGjHB7h_I_lhx3buR4s5MaPtVG5IhJmFhMmU
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=105&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDUiLCJpZCI6IjEwNSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.WWJoyTBsT53M_2qphukDYG-PzeocEn9tB48fR8Pk8Oc
 
 #EXTINF:-1 cuid="1424" tvg-name="Outdoor America 🇺🇸" tvg-id="USBD1200020Y4" tvg-logo="https://i.imgur.com/UKfimFD.png" group-title="PENGETAHUAN",Outdoor America
 https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8
@@ -2631,9 +2631,9 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/c9sshqw4lf/
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=142&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDIiLCJpZCI6IjE0MiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9._GHaPRPSo_DrcbckhS-1RZGmN5n5crx8e19Y7rnQs7c
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=142&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDIiLCJpZCI6IjE0MiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.PSdb33b7so9WbWVT6sFnRrDGWN0lbg-WH32TvmTOpsQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=142&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDIiLCJpZCI6IjE0MiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9._GHaPRPSo_DrcbckhS-1RZGmN5n5crx8e19Y7rnQs7c
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=142&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDIiLCJpZCI6IjE0MiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.PSdb33b7so9WbWVT6sFnRrDGWN0lbg-WH32TvmTOpsQ
 
 #EXTINF: -1 tvg-id="now80s" tvg-logo="https://i.imgur.com/NANFO7v.png" group-title="MUSIC", NOW 70S
 https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
@@ -3380,9 +3380,9 @@ https://op-flashcon-digdayahd-1.dens.tv/s/s16/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=149&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDkiLCJpZCI6IjE0OSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.idUpmB1XYC4E4ofLlGxbNQ3lxoK8UfAlfGQLI6qPzy0
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=149&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDkiLCJpZCI6IjE0OSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.1WPX0sNg5YuWpVmG00RxBFB4OSx4dD4F0AU8nly-Wew
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=149&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDkiLCJpZCI6IjE0OSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.idUpmB1XYC4E4ofLlGxbNQ3lxoK8UfAlfGQLI6qPzy0
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=149&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDkiLCJpZCI6IjE0OSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.1WPX0sNg5YuWpVmG00RxBFB4OSx4dD4F0AU8nly-Wew
 
 #EXTINF:-1 tvg-id="BBCNews.uk@AsiaPacific" group-title="News" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180_BBC_NEWS_2025_12_03_10_30_32.jpg",BBC World News V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -3390,9 +3390,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=149&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=130&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzAiLCJpZCI6IjEzMCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.74CuOP-gOJ26nwRuFqXPrSMest1Y1Fv4DeeuambFP2M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=130&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzAiLCJpZCI6IjEzMCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.CWsuiPI6ilg4t35iWOat5_BkP5o9z5V4-tiXAHlgILk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=130&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzAiLCJpZCI6IjEzMCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.74CuOP-gOJ26nwRuFqXPrSMest1Y1Fv4DeeuambFP2M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=130&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzAiLCJpZCI6IjEzMCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.CWsuiPI6ilg4t35iWOat5_BkP5o9z5V4-tiXAHlgILk
 
 #EXTINF:-1 tvg-id="BloombergTV.us@Asia" group-title="News" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_bloomberg.png",Bloomberg V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -3400,9 +3400,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=130&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=133&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzMiLCJpZCI6IjEzMyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Zy43yyAKfU1oP8ShuA4RP9zVVqDfLtCdL0t691F4XNs
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=133&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzMiLCJpZCI6IjEzMyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.9valOuO9Nkn928sFYv0KvgDKtkROk_yxZ3bxba3hRcU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=133&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzMiLCJpZCI6IjEzMyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Zy43yyAKfU1oP8ShuA4RP9zVVqDfLtCdL0t691F4XNs
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=133&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzMiLCJpZCI6IjEzMyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.9valOuO9Nkn928sFYv0KvgDKtkROk_yxZ3bxba3hRcU
 
 
 
@@ -3412,9 +3412,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=133&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=155&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTUiLCJpZCI6IjE1NSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.upLCuGW9PV-_WCd32WrkyhDZnl46Pdgi8OegDZOQDeQ
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=155&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTUiLCJpZCI6IjE1NSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.eg3X1yhDqru7cVcdfLVIVD_gY3YVrF7eEe7Id6xYXGo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=155&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTUiLCJpZCI6IjE1NSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.upLCuGW9PV-_WCd32WrkyhDZnl46Pdgi8OegDZOQDeQ
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=155&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTUiLCJpZCI6IjE1NSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.eg3X1yhDqru7cVcdfLVIVD_gY3YVrF7eEe7Id6xYXGo
 
 
 #EXTINF:-1 tvg-id="CNBCAsia.sg@SD" group-title="News" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnbcasia.png",CNBC Asia V+
@@ -3423,9 +3423,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=155&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=131&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzEiLCJpZCI6IjEzMSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.lQAUETXezgiLha97gB4SRdlVlSVzi9ZfkTb4MXg4HeM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=131&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzEiLCJpZCI6IjEzMSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.eeSDtc0PRamDYc4Iw8Ik54zUuXkO5wIKGyKZFCJi1R8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=131&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzEiLCJpZCI6IjEzMSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.lQAUETXezgiLha97gB4SRdlVlSVzi9ZfkTb4MXg4HeM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=131&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzEiLCJpZCI6IjEzMSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.eeSDtc0PRamDYc4Iw8Ik54zUuXkO5wIKGyKZFCJi1R8
 
 #EXTINF:-1 tvg-id="132" tvg-name="FOX News" tvg-logo="https://www.visionplus.id/images/repository/662/662-LOGO-m.png" group-title="News",FOX News V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -3433,9 +3433,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=131&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=132&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzIiLCJpZCI6IjEzMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.1bWM0vLZ40hG6fLWCYSzMI4pboQQMFn2Q2WWVdsSz_c
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=132&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzIiLCJpZCI6IjEzMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.MvgPgB_8BZ8qdsGp8WkDECJZRSEciCJwusDJLqsmCJg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=132&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzIiLCJpZCI6IjEzMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.1bWM0vLZ40hG6fLWCYSzMI4pboQQMFn2Q2WWVdsSz_c
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=132&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMzIiLCJpZCI6IjEzMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.MvgPgB_8BZ8qdsGp8WkDECJZRSEciCJwusDJLqsmCJg
 
 
 #EXTINF:-1 tvg-id="DIM.ua@SD" group-title="News" tvg-logo="https://pic.dens.tv/tv_183x174/DIM_TV_1.jpg",DIM TV
@@ -3448,9 +3448,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.nGNkV8bWknOABE6xsLLQN6bjnXQsmD-dsXXrPKGMPmM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.qfIig2y91nbu9JVBYzfvbPJlukUgLWX-E0S1qlByp8A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.nGNkV8bWknOABE6xsLLQN6bjnXQsmD-dsXXrPKGMPmM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=146&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDYiLCJpZCI6IjE0NiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.qfIig2y91nbu9JVBYzfvbPJlukUgLWX-E0S1qlByp8A
 
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr@SD" group-title="News" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_euronews.png",Euronews V+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -3458,9 +3458,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=146&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=151&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTEiLCJpZCI6IjE1MSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.a_63hg_qZYIzgmrSbrVgTdEkBBXZZC82uQhd-DZhP1w
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=151&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTEiLCJpZCI6IjE1MSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.oKn8C3Ox7r71ESnwRBUdRzMYbOCHIvaBqIZCX88WR3A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=151&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTEiLCJpZCI6IjE1MSIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.a_63hg_qZYIzgmrSbrVgTdEkBBXZZC82uQhd-DZhP1w
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=151&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNTEiLCJpZCI6IjE1MSIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.oKn8C3Ox7r71ESnwRBUdRzMYbOCHIvaBqIZCX88WR3A
 
 
 
@@ -3470,9 +3470,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=151&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=147&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDciLCJpZCI6IjE0NyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.EQncN8oxs2Lb424r3MvjDBohGVu5UptNTjcbqjB_1Bo
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=147&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDciLCJpZCI6IjE0NyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.hiU-uVmQTK-_HVovn-uEqgUbtsONtCsX1Ccof2eX_vI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=147&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDciLCJpZCI6IjE0NyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.EQncN8oxs2Lb424r3MvjDBohGVu5UptNTjcbqjB_1Bo
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=147&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNDciLCJpZCI6IjE0NyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.hiU-uVmQTK-_HVovn-uEqgUbtsONtCsX1Ccof2eX_vI
 
 #EXTINF:-1 tvg-id="RT.ru@SD" group-title="News" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180-CL-RT_2025_10_24_15_49_57.jpg",RT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -3493,9 +3493,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h101/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=162&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjIiLCJpZCI6IjE2MiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.dMkl9OSVtV54wEsp9ykuGlPydy04hehwKL876T0JoiU
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=162&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjIiLCJpZCI6IjE2MiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.FM37rBKHVmodh88ha-N9rqIKMQ63Aae-zcU0ZzTpRpI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=162&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjIiLCJpZCI6IjE2MiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.dMkl9OSVtV54wEsp9ykuGlPydy04hehwKL876T0JoiU
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=162&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxNjIiLCJpZCI6IjE2MiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.FM37rBKHVmodh88ha-N9rqIKMQ63Aae-zcU0ZzTpRpI
 
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" group-title="News" tvg-logo="https://www.visionplus.id/images/repository/636/636-LOGO-m.png",NHK World Premium
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -3503,9 +3503,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=162&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=76&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NiIsImlkIjoiNzYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.qGgr67LjCLu_K8hsk0bPRQV9Ipm5FZiRLiOgBft-IHo
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=76&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NiIsImlkIjoiNzYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.MgPpWr4FAihbJTAwPtGSQQ6FFlNeVVQMLu8U1kTVtoY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=76&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NiIsImlkIjoiNzYiLCJpYXQiOjE3OTg0OTc5MjIsIm5iZiI6MTc5ODQ5NzkxNywiZXhwIjoxNzk4NTAxNTIyfQ.qGgr67LjCLu_K8hsk0bPRQV9Ipm5FZiRLiOgBft-IHo
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.m3u8?id=76&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3NiIsImlkIjoiNzYiLCJpYXQiOjE3OTg0OTg4MjUsIm5iZiI6MTc5ODQ5ODgyMCwiZXhwIjoxNzk4NTAyNDI1fQ.MgPpWr4FAihbJTAwPtGSQQ6FFlNeVVQMLu8U1kTVtoY
 
 
 #EXTINF:-1 tvg-id="WION.in@SD" group-title="News" tvg-logo="https://pic.dens.tv/tv_183x174/1615521253_square.jpg",WION
@@ -5907,9 +5907,9 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1012&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEyIiwiaWQiOiIxMDEyIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.cf_arSeoqo9x5SGiTSFo88gg0WxAiIMRysTdEXTNNTY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1012&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEyIiwiaWQiOiIxMDEyIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.lvDLrMJYhMc5SvRgiJhZ8Ao2Xab38UVQ3umtycINyjY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1012&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEyIiwiaWQiOiIxMDEyIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.cf_arSeoqo9x5SGiTSFo88gg0WxAiIMRysTdEXTNNTY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1012&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEyIiwiaWQiOiIxMDEyIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.lvDLrMJYhMc5SvRgiJhZ8Ao2Xab38UVQ3umtycINyjY
 
 #EXTINF:-1 tvg-id="Lokal" group-title="SPORT" tvg-logo="https://www.visionplus.id/images/repository/653/653-LOGO-m.png" ch-number="113", Sportstars 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -5917,9 +5917,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1012&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.cqNLqkhyd4lxgYGcMNPKTNuNnp8QptmsFlo3uxYnRV8
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.phX32GTFMsIifp7y6pBjQTRVMxZvAcWHtHCPubcALHs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NDk3OTIyLCJuYmYiOjE3OTg0OTc5MTcsImV4cCI6MTc5ODUwMTUyMn0.cqNLqkhyd4lxgYGcMNPKTNuNnp8QptmsFlo3uxYnRV8
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NDk4ODI1LCJuYmYiOjE3OTg0OTg4MjAsImV4cCI6MTc5ODUwMjQyNX0.phX32GTFMsIifp7y6pBjQTRVMxZvAcWHtHCPubcALHs
 
 #EXTINF:-1 tvg-id="Lokal" group-title="SPORT" tvg-logo="" ch-number="113", Sportstars 3
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -5927,9 +5927,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=114&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMTQiLCJpZCI6IjExNCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Db6hpDPyxhz6qRX0x5nMnC41fiT3SrS7GFIHGHdePew
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=114&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMTQiLCJpZCI6IjExNCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.civU31iQ4OOC_w6bwQ_C4x5p2VWHKjiYJ7a8ayRMYuY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=114&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMTQiLCJpZCI6IjExNCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Db6hpDPyxhz6qRX0x5nMnC41fiT3SrS7GFIHGHdePew
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=114&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMTQiLCJpZCI6IjExNCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.civU31iQ4OOC_w6bwQ_C4x5p2VWHKjiYJ7a8ayRMYuY
 
 #EXTINF:-1 tvg-id="122" tvg-name="beIN SPORTS" tvg-logo="https://www.visionplus.id/images/repository/771/198771-LOGO-m.png" group-title="SPORT",beIN SPORTS
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -5937,18 +5937,18 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=114&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.U8qwccc7uREb5yFji11JFC5Hlc_HC02Mznx6cYD1xMw
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.pLuKvdUJtAo7-u_ooxrYATMrVMsSvI3P3dASIxKTDTg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.U8qwccc7uREb5yFji11JFC5Hlc_HC02Mznx6cYD1xMw
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.pLuKvdUJtAo7-u_ooxrYATMrVMsSvI3P3dASIxKTDTg
 #EXTINF:-1 tvg-id="123" tvg-name="beIN SPORTS 2" tvg-logo="https://www.visionplus.id/images/repository/772/198772-LOGO-m.png" group-title="SPORT",beIN SPORTS 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Q3IfrkFOFyAhugwJadcIT4y2gtLb0mDiXkkKT1x4z_s
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.ov1Oo0KDMyhwRGqs0fQL4DroFAdz7BTRpRN4PPcH7X8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Q3IfrkFOFyAhugwJadcIT4y2gtLb0mDiXkkKT1x4z_s
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.ov1Oo0KDMyhwRGqs0fQL4DroFAdz7BTRpRN4PPcH7X8
 
 
 #EXTINF:-1 tvg-id="124" tvg-name="beIN SPORTS 3" tvg-logo="https://www.visionplus.id/images/repository/770/198770-LOGO-m.png" group-title="SPORT",beIN SPORTS 3
@@ -5957,9 +5957,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=124&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjQiLCJpZCI6IjEyNCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Fqmf6DJ0FZSbLpw7xS6UGb1fpfVt_2KdwJrCG509r34
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=124&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjQiLCJpZCI6IjEyNCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.0TRnHxZVROgLFBjqsJxljhh32yTJMn-40YlZTGAzVPI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=124&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjQiLCJpZCI6IjEyNCIsImlhdCI6MTc5ODQ5NzkyMiwibmJmIjoxNzk4NDk3OTE3LCJleHAiOjE3OTg1MDE1MjJ9.Fqmf6DJ0FZSbLpw7xS6UGb1fpfVt_2KdwJrCG509r34
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=124&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjQiLCJpZCI6IjEyNCIsImlhdCI6MTc5ODQ5ODgyNSwibmJmIjoxNzk4NDk4ODIwLCJleHAiOjE3OTg1MDI0MjV9.0TRnHxZVROgLFBjqsJxljhh32yTJMn-40YlZTGAzVPI
 
 
 #EXTINF:-1 tvg-id="115" tvg-name="Soccer Channel" tvg-logo="https://www.visionplus.id/images/repository/655/655-LOGO-m.png" group-title="SPORT",Soccer Channel
@@ -6578,88 +6578,65 @@ https://aktasari.pages.dev/ion26/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/S
 
 # Gagal mengambil playlist.
 
-#EXTINF:-1 tvg-id="club_tijuana_vs_puebla_29_12_2026" tvg-name="[LIVE] Club Tijuana vs Puebla 29/12/2026 | 04:00" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ffootball%2Fteam%2Fpxwrxlhg9j2ryk0%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ffootball%2Fteam%2Fkdj2ryoh66gq1zp%2Fimage%2Fsmall" group-title="Live club friendly",[LIVE] Club Tijuana vs Puebla 29/12/2026 | 04:00
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live1.zelvarmediatransit.com/live/channel33.flv?wsSecret=2acff4f644e1f8c3cbb5380d0f3e2682&wsABSTime=1798538957
-
 #EXTINF:-1 tvg-id="1l4rjztj7v70m7v" tvg-name="Unifacisa vs Fortaleza B. C." tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fk82re8t9o4zrepz%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fgx7lm73t1oor2wd%2Fimage%2Fsmall" group-title="Live 🏀 Basketball",Unifacisa vs Fortaleza B. C.
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=74e799c77664b33c7553663a42f52334&wsABSTime=1798538718
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=cb196f495f1385a968bfe5db6b0eaa57&wsABSTime=1798541474
 
 #EXTINF:-1 tvg-id="23xmvvfl5l06mg8" tvg-name="Ritesh Patil vs Aarjun Pandit" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fy0or5ofyj0kmwzv%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fl5erg1foe6kor8k%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",Ritesh Patil vs Aarjun Pandit
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel56.flv?wsSecret=438f8602a414021083c5d8494f199d99&wsABSTime=1798539031
+https://live1.zelvarmediatransit.com/live/channel56.flv?wsSecret=aa82bf1744b3c1790b975aa394fb8c0b&wsABSTime=1798541374
 
 #EXTINF:-1 tvg-id="2y8m4vfeoe6xml0" tvg-name="Corey Gaal vs Jera Staley" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fl7oqdwf6zlyr510%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2F2y8m4vf1gjxml07%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",Corey Gaal vs Jera Staley
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel58.flv?wsSecret=eb5eac72a3c8f37cb30b5549a01a7b9b&wsABSTime=1798538681
+https://live1.zelvarmediatransit.com/live/channel58.flv?wsSecret=b4e11c6e9097ecfb795e6faf53e94d57&wsABSTime=1798541025
 
 #EXTINF:-1 tvg-id="6ypq3kt7jjklmd7" tvg-name="NC-Wilmington vs columbia (sc)" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fgx7lm73tl8jr2wd%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fvjxm8xtjv72q6od%2Fimage%2Fsmall" group-title="Live 🏀 Basketball",NC-Wilmington vs columbia (sc)
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=e9b5674a5e5f185f3f69914f14cec23a&wsABSTime=1798539070
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=fae15cee078c93962e28ff6556e3c4fd&wsABSTime=1798541319
 
 #EXTINF:-1 tvg-id="6ypq3pfp9p37rd7" tvg-name="Zachary Adam-Gedge vs Evan Vasiliadis" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fjw2r0jf3ev1mz84%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2F318q6jfo441kro9%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",Zachary Adam-Gedge vs Evan Vasiliadis
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel59.flv?wsSecret=c135920b63348874c939bd0a8c6b2249&wsABSTime=1798538774
+https://live1.zelvarmediatransit.com/live/channel59.flv?wsSecret=853b608c404a03a9111fb7c0db4ec28b&wsABSTime=1798541126
 
 #EXTINF:-1 tvg-id="6ypq3pfp9pn1rd7" tvg-name="James Quattro vs Saahil Gupte" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fvjxm85f4gw4jm6o%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2F318q6jfojgv6ro9%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",James Quattro vs Saahil Gupte
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel57.flv?wsSecret=1b7ce033d3d496b992bf2e6b55e0fde1&wsABSTime=1798539127
+https://live1.zelvarmediatransit.com/live/channel57.flv?wsSecret=9242f424b0c6cbb239d3f3a0129dadd3&wsABSTime=1798541464
 
 #EXTINF:-1 tvg-id="8yomojf6p640q0j" tvg-name="Joseph Lee vs Ryan Corcoran" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fdn1m12f43168qoe%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fy0or5ofl30g7mwz%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",Joseph Lee vs Ryan Corcoran
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel51.flv?wsSecret=1d33447f521959ca6ff1fc3ad084b38f&wsABSTime=1798538846
-
-#EXTINF:-1 tvg-id="8yomovtgdnz7q0j" tvg-name="Southern vs Southern-New Orleans" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fd23xmv1t78dmg8n%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fgpxwrx5tdnkqyk0%2Fimage%2Fsmall" group-title="Live 🏀 Basketball",Southern vs Southern-New Orleans
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
-#EXTVLCOPT:http-origin=
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=c050d26398447b54856a6155eb1f9c64&wsABSTime=1798538975
+https://live1.zelvarmediatransit.com/live/channel51.flv?wsSecret=6e1edb7d90b1f8847ce6a171ea3245ae&wsABSTime=1798541189
 
 #EXTINF:-1 tvg-id="965mk8t26p5dm1g" tvg-name="Old Dominion vs Charleston Southern" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2F8y39mp4t74ymojx%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2F8y39mp4t75nmojx%2Fimage%2Fsmall" group-title="Live 🏀 Basketball",Old Dominion vs Charleston Southern
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=10ee516ee7965b806deb2a53479c9a55&wsABSTime=1798539136
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=3ee3117b37385c19089670feb475db59&wsABSTime=1798541410
 
 #EXTINF:-1 tvg-id="dj2ry1f9o7wer1z" tvg-name="Allie Bittner vs Scarlett Nicholson" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2F6ypq3pf068kkrd7%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2Fdn1m12fx1ozqoep%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",Allie Bittner vs Scarlett Nicholson
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel52.flv?wsSecret=afb8b9fa27bb24e07a6ee127435c357c&wsABSTime=1798538938
+https://live1.zelvarmediatransit.com/live/channel52.flv?wsSecret=32502f509387d7c3bf3e0cccc1b656c0&wsABSTime=1798541281
 
-#EXTINF:-1 tvg-id="dn1m17tp5v8vmoe" tvg-name="Winthrop vs Morris" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fz318q6ntl2kmo9j%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fzp5rzkt7dp5r82w%2Fimage%2Fsmall" group-title="Live 🏀 Basketball",Winthrop vs Morris
+#EXTINF:-1 tvg-id="pxwrx5txkkwxqyk" tvg-name="Towson University vs Johns Hopkins University" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2Fj1l4rjzt850m7vx%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Fbasketball%2Fteam%2F3glrwyt1gywqdyj%2Fimage%2Fsmall" group-title="Live 🏀 Basketball",Towson University vs Johns Hopkins University
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
 #EXTVLCOPT:http-origin=
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=85bdb14ef4581e16965b628a9109e159&wsABSTime=1798538883
-
-#EXTINF:-1 tvg-id="x7lm7nf26277q2w" tvg-name="Elena Mireles vs Anna Putilina" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2F4jwq2pf2kgwm0ve%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Ftennis%2Fteam%2F318q6jfo738oro9%2Fimage%2Fsmall" group-title="Live 🎾 Tennis",Elena Mireles vs Anna Putilina
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
-#EXTVLCOPT:http-origin=
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=ff0bd620e53d01b89c8bfd22e6002a6a&wsABSTime=1798538746
-
-#EXTINF:-1 tvg-id="xlbe6b320a56e1d7b" tvg-name="⁠Sawadika vs BoostGate Esports" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimgts.sportpulseapiz.com%2Flol%2Fteam%2F23xmvxjt356krg8%2Fimage%2Fsmall&away=https%3A%2F%2Fimgts.sportpulseapiz.com%2Flol%2Fteam%2F23xmvxjt3e43rg8%2Fimage%2Fsmall" group-title="Live 🎮 eSports",⁠Sawadika vs BoostGate Esports
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false
-#EXTVLCOPT:http-origin=
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel30.flv
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=7372c26cfe70e1c966bc9d54a3019571&wsABSTime=1798541062
 
 #EXTINF:-1 tvg-id="" tvg-name="Motherf*ckers (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/12/film-motherfckers-2026-lk21.jpg" group-title="VOD 2026",Motherf*ckers (2026) [BG]
 #EXTVLCOPT:http-referrer=https://playcdn.de/
