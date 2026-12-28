@@ -1,19 +1,14 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="NFL Red Zone" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football --:--",NFL Red Zone
+#EXTINF:-1 tvg-name="Dallas Cowboys vs Jacksonville Jaguars --- CH 1 09:20 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football",Dallas Cowboys vs Jacksonville Jaguars --- CH 1 09:20 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/LILILIAAA.m3u8
-#EXTINF:-1 tvg-name="Kansas City Chiefs vs San Francisco 49ers 05:25 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football",Kansas City Chiefs vs San Francisco 49ers 05:25 WITA
+http://193.47.62.55/hls/SESESE.m3u8
+#EXTINF:-1 tvg-name="Dallas Cowboys vs Jacksonville Jaguars --- CH 2 09:20 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football",Dallas Cowboys vs Jacksonville Jaguars --- CH 2 09:20 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/KIKIKIAAA.m3u8
-#EXTINF:-1 tvg-name="Las Vegas Raiders vs Tennessee Titans 05:05 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football",Las Vegas Raiders vs Tennessee Titans 05:05 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.41/hls/KIKIKIAAAA.m3u8
+http://193.47.62.55/hls/SESESEX.m3u8
 #EXTINF:-1 tvg-name="San Antonio Spurs vs Atlanta Hawks --- CH 1 08:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",San Antonio Spurs vs Atlanta Hawks --- CH 1 08:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -84,16 +79,6 @@ http://193.47.62.41/hls/ZZZZ.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/36dbf9ee-97d6-423c-9e7f-985102579216/master.m3u8
-#EXTINF:-1 tvg-name="Dallas Cowboys vs Jacksonville Jaguars --- CH 1 09:20 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football",Dallas Cowboys vs Jacksonville Jaguars --- CH 1 09:20 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/SESESE.m3u8
-#EXTINF:-1 tvg-name="Dallas Cowboys vs Jacksonville Jaguars --- CH 2 09:20 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg" group-title="NFL American Football",Dallas Cowboys vs Jacksonville Jaguars --- CH 2 09:20 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/SESESEX.m3u8
 #EXTINF:-1 tvg-name="Golden State Warriors vs Minnesota Timberwolves --- CH 1 09:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Golden State Warriors vs Minnesota Timberwolves --- CH 1 09:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
