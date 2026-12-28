@@ -1,6 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMING EVENT",Waiting Event
-#EXTVLCOPT:http-referrer=https://lattu.io/
-#EXTVLCOPT:http-origin=https://lattu.io/
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9fc9389ca6217bddda3c8777edeb65d2.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdfa785b62b2bb2a5465c4e1bdb9f9e12.png" group-title="Vietnam U19 Football Championship",T T Hanoi U19 vs Van Xuan Dan Phuong U19 S1 [13:00]
+#EXTVLCOPT:http-referrer=https://live2.kinxie.com/
+#EXTVLCOPT:http-origin=https://live2.kinxie.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
+https://live05.wecile.app/live/49572724.flv
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2F9fc9389ca6217bddda3c8777edeb65d2.png&away=https%3A%2F%2Fimg.cltvap.cc%2Ffootball%2Fteam%2Fdfa785b62b2bb2a5465c4e1bdb9f9e12.png" group-title="Vietnam U19 Football Championship",T T Hanoi U19 vs Van Xuan Dan Phuong U19 S2 [13:00]
+#EXTVLCOPT:http-referrer=https://live2.kinxie.com/
+#EXTVLCOPT:http-origin=https://live2.kinxie.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live05.gdidnxi.app/live/49572724_tsc.m3u8
