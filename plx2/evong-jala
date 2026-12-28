@@ -1,5 +1,12 @@
 #EXTM3U
+#----- India U21 DL -----
+
 #----- Australia W-League -----
+#EXTGRP:Australia W-League
+#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", WS Wanderers Women vs Canberra United Women (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798450956&sign=b4cd9e69555e0280194f5ef8f4c21522
 
 #----- Australia A-League -----
 
@@ -10,5 +17,3 @@
 #----- Egyptian Premier League -----
 
 #----- Portuguese Primeria Liga -----
-#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
-https://bandeltv.xyz/waitng_event_gemini.mp4
