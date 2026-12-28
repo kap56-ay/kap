@@ -1,12 +1,10 @@
 #EXTM3U
-#----- Australia W-League -----
-#EXTGRP:Australia W-League
-#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", WS Wanderers Women vs Canberra United Women (Bang Samson)
+#----- Australia A-League -----
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Bang Samson)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798458158&sign=670a97694d44787393ae8d144a4fcde3
-
-#----- Australia A-League -----
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798459408&sign=623e765e196597fc6c18b72803f28088
 #EXTGRP:Australia A-League
 #EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -17,6 +15,11 @@ https://play.hystreamer.com/live/5011408.m3u8?expire=1798457731&sign=89b7b528243
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010867.m3u8?expire=1798457757&sign=22049e3a3714a09c6c2b860b49bf9fd7
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Maman)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010897.m3u8?expire=1798458261&sign=bd97809ec2e50edb891ebd9da506d339
 
 #----- Indonesian Super League -----
 #EXTGRP:Indonesian Super League
@@ -29,6 +32,16 @@ https://play.hystreamer.com/live/5010885.m3u8?expire=1798458113&sign=b3e1ad2ca1a
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010599.m3u8?expire=1798459159&sign=f0682ce3dd42c7162eb776ed6a14d364
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Mr Yap)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010907.m3u8?expire=1798459655&sign=0349b8cb4b9af80574fa4ebb201fc078
+#EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Kun Kun)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798458729&sign=da73a9663dc4eec155a246bbbfd9d348
 
 #----- Qatari Stars Cup -----
 
