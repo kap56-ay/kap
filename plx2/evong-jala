@@ -11,10 +11,15 @@ https://play.hystreamer.com/live/5010878.m3u8?expire=1798471320&sign=50a6f4b3b71
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011416.m3u8?expire=1798472773&sign=a5bcfb3edc50825647ca2d8337ac9930
 #EXTGRP:Indonesian Super League
+#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Borneo FC Samarinda vs Madura United (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798474481&sign=9bd2a87ca158cafd67c833ec65e6e9d4
+#EXTGRP:Indonesian Super League
 #EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Borneo FC Samarinda vs Madura United (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011413.m3u8?expire=1798470764&sign=fcf7712db734e53ce349bd6c506a3c1e
+https://play.hystreamer.com/live/5011413.m3u8?expire=1798474367&sign=1ed1d0334d2bc6321802f1e83a711624
 #EXTGRP:Indonesian Super League
 #EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Borneo FC Samarinda vs Madura United (Bang Doel)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -35,13 +40,13 @@ https://play.hystreamer.com/live/5011414.m3u8?expire=1798472037&sign=7789a1ba539
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010887.m3u8?expire=1798472032&sign=8011a0ee6b1b364bcf3658439d6a4a0f
-#EXTGRP:Indonesian Super League
-#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Borneo FC Samarinda vs Madura United (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798472830&sign=7a39400eccc1e94bbdc89b400ca33166
 
 #----- Saudi Arabia Division 1 -----
+#EXTGRP:Saudi Arabia Division 1
+#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Jandal vs Al Ula FC (ECA)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011418.m3u8?expire=1798474091&sign=d03a83561f3070a6df89c62fced46bdc
 
 #----- Qatari Stars Cup -----
 
