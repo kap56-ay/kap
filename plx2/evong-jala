@@ -1,12 +1,7 @@
 #EXTM3U
-#----- Indonesian Super League -----
-#EXTGRP:Indonesian Super League
-#EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798465930&sign=29da3b479d2c9ce6f6658500ecb23f3c
-
 #----- MML W -----
+
+#----- Indonesian Super League -----
 
 #----- Saudi Arabia Division 1 -----
 
@@ -19,3 +14,5 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798465930&sign=29da3b479d2
 #----- Jamaica Premier League -----
 
 #----- United Arab Emirates Adnoc Pro-League -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
