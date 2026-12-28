@@ -22,6 +22,11 @@ https://play.hystreamer.com/live/5011425.m3u8?expire=1798508252&sign=c675943fe91
 https://play.hystreamer.com/live/5010868.m3u8?expire=1798507096&sign=5f251fb0fe70dea90c00d54c7767f632
 
 #----- Jamaica Premier League -----
+#EXTGRP:Jamaica Premier League
+#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Tru-Juice FC vs Molynes United (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798508842&sign=a831818b7564f3f06455912024c85e46
 
 #----- Saudi Arabia Division 1 -----
 
