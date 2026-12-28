@@ -1,26 +1,4 @@
 #EXTM3U
-#----- Australia A-League -----
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798463011&sign=91677e73dda2ac823a8788026f6bba5f
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Wak Bob)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011408.m3u8?expire=1798464935&sign=8b1a13cc1858aae0fb314c42d3466b5a
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798464959&sign=290f5e654c4f51d3318b60d58714eed4
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Maman)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010897.m3u8?expire=1798465463&sign=a77d5b4a36e17c029cf49e17eed6735c
-
 #----- Indonesian Super League -----
 #EXTGRP:Indonesian Super League
 #EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Robin Hood)
@@ -31,7 +9,7 @@ https://play.hystreamer.com/live/5010885.m3u8?expire=1798465314&sign=237f7bd4c0c
 #EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Mochi)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010599.m3u8?expire=1798462760&sign=62ca271718c676f957bdbf3b11191c3d
+https://play.hystreamer.com/live/5010599.m3u8?expire=1798466361&sign=d2dbda5ae17d5050e733f978aea95a3e
 #EXTGRP:Indonesian Super League
 #EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Mr Yap)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -41,7 +19,7 @@ https://play.hystreamer.com/live/5010907.m3u8?expire=1798463257&sign=a48b69f8fe6
 #EXTINF:-1 group-title="Indonesian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arema FC vs Persita Tangerang (Kun Kun)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798462330&sign=0a21a688649727f28b68bf128a9d20d2
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798465930&sign=29da3b479d2c9ce6f6658500ecb23f3c
 
 #----- MML W -----
 
@@ -52,3 +30,5 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798462330&sign=0a21a688649
 #----- Egyptian Premier League -----
 
 #----- Portuguese Primeria Liga -----
+
+#----- Jamaica Premier League -----
