@@ -1,46 +1,4 @@
 #EXTM3U
-#----- Portuguese Primeria Liga -----
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Maritimo vs Sporting Braga (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011423.m3u8?expire=1798500473&sign=ae34d64d013de264f801c0e17f44997e
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Maritimo vs Sporting Braga (Bang Doel)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011422.m3u8?expire=1798500165&sign=2b2a477c04223a7935021dc4373d9d52
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Maritimo vs Sporting Braga (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798500878&sign=b57ec8ed7f2f7f02f1d45cea9a0039a6
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Maritimo vs Sporting Braga (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798500751&sign=44e35feec3c0d1e9f21427a410943abf
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Bung Marco)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798498337&sign=6d9b70f0f54a7403b059408819f0b8d5
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798501247&sign=c2ff0871479ce029a649db84546d62fe
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (CLAY)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010887.m3u8?expire=1798500537&sign=8f611bb4b934356470d63cdd2b0af3cf
-#EXTGRP:Portuguese Primeria Liga
-#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798498484&sign=01770278abbb056c39044a59a4884a97
-
 #----- Egyptian Premier League -----
 #EXTGRP:Egyptian Premier League
 #EXTINF:-1 group-title="Egyptian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Olympic El Qanal vs Petrojet (Bang Wade)
@@ -74,6 +32,28 @@ https://play.hystreamer.com/live/5011426.m3u8?expire=1798501374&sign=8685eddf2f6
 https://play.hystreamer.com/live/5011425.m3u8?expire=1798501048&sign=9b9e0d46c1af21c5996fa86aeeb68ece
 
 #----- Mali Premiere Division -----
+
+#----- Portuguese Primeria Liga -----
+#EXTGRP:Portuguese Primeria Liga
+#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Bung Marco)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798501938&sign=b06acee4b0119434d907b914d64d7c60
+#EXTGRP:Portuguese Primeria Liga
+#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798501247&sign=c2ff0871479ce029a649db84546d62fe
+#EXTGRP:Portuguese Primeria Liga
+#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (CLAY)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798500537&sign=8f611bb4b934356470d63cdd2b0af3cf
+#EXTGRP:Portuguese Primeria Liga
+#EXTINF:-1 group-title="Portuguese Primeria Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Gil Vicente vs FC Arouca (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798502085&sign=fd442f066e500660d43c58acaf235067
 
 #----- Jamaica Premier League -----
 
