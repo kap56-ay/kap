@@ -4,9 +4,19 @@
 #EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", WS Wanderers Women vs Canberra United Women (Bang Samson)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798454556&sign=8d126b933dc5f94410626782fc3c5b34
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798458158&sign=670a97694d44787393ae8d144a4fcde3
 
 #----- Australia A-League -----
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011408.m3u8?expire=1798457731&sign=89b7b528243bce50b0a6d76ddc9a897c
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Macarthur FC (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798457757&sign=22049e3a3714a09c6c2b860b49bf9fd7
 
 #----- Indonesian Super League -----
 
