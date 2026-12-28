@@ -9,16 +9,16 @@ http://193.47.62.44/hls/yuyuyu.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.59/hls/LEEEEAA.m3u8
-#EXTINF:-1 tvg-name="Al Qanah vs Petrojet 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",Al Qanah vs Petrojet 02:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/LEEEEA.m3u8
 #EXTINF:-1 tvg-name="Al Ahly vs Al Ittihad 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",Al Ahly vs Al Ittihad 02:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.59/hls/LEEEE.m3u8
+#EXTINF:-1 tvg-name="Al Qanah vs Petrojet 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",Al Qanah vs Petrojet 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/LEEEEA.m3u8
 #EXTINF:-1 tvg-name="Vaxjo vs Brynas 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Vaxjo vs Brynas 02:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -59,52 +59,27 @@ http://193.47.62.55/hls/IBBBAA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JNNNN.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Cricket --:--",South Africa vs England
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.44/hls/55666.m3u8
+#EXTINF:-1 tvg-name="Darts PDC World Championship 03:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Upcoming",Darts PDC World Championship 03:15 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Arizona vs Duke 06:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Upcoming",Arizona vs Duke 06:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="FC Porto vs Nacional 04:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Upcoming",FC Porto vs Nacional 04:45 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Slovakia U20 vs USA U20 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Slovakia U20 vs USA U20 04:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Virginia Tech vs Army 03:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Upcoming",Virginia Tech vs Army 03:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Minnesota Wild vs Vegas Golden Knights 03:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Minnesota Wild vs Vegas Golden Knights 03:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Gil Vicente vs Arouca 02:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Upcoming",Gil Vicente vs Arouca 02:45 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Globe Soccer Awards 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg" group-title="Upcoming",Globe Soccer Awards 23:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Darts PDC World Championship 20:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Upcoming",Darts PDC World Championship 20:45 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="El Gouna vs Ghazl El Mahallah 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Upcoming",El Gouna vs Ghazl El Mahallah 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Arab Contractors vs Abu Qir Semad 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Upcoming",Arab Contractors vs Abu Qir Semad 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Worthing vs Aldershot 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Worthing vs Aldershot 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Woking vs Yeovil 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Woking vs Yeovil 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Tamworth vs Kidderminster 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Tamworth vs Kidderminster 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Sutton vs Southend 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Sutton vs Southend 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Hornchurch vs Boreham Wood 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Hornchurch vs Boreham Wood 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="FC Halifax vs Scunthorpe 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",FC Halifax vs Scunthorpe 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Carlisle vs Hartlepool 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Carlisle vs Hartlepool 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Altrincham vs Barrow 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",Altrincham vs Barrow 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="AFC Fylde vs Gateshead 23:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1937071184249585664/KMZJ0UXo.jpg" group-title="Upcoming",AFC Fylde vs Gateshead 23:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Al Anwar vs Al Raed 22:50 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Anwar vs Al Raed 22:50 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Snooker British Seniors Open 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Upcoming",Snooker British Seniors Open 22:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Harlequins W vs Loughborough W 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="Upcoming",Harlequins W vs Loughborough W 22:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Ski Jumping World Cup 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Upcoming",Ski Jumping World Cup 22:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Al Taee vs Al Jeel 20:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Taee vs Al Jeel 20:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Al Jandal vs Al Ula 20:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Jandal vs Al Ula 20:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Horse Racing --- CH 1 20:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="Upcoming",Horse Racing --- CH 1 20:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Horse Racing --- CH 2 20:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="Upcoming",Horse Racing --- CH 2 20:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Alpine Skiing World Cup Italy 18:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Upcoming",Alpine Skiing World Cup Italy 18:15 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
