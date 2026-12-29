@@ -14,6 +14,16 @@ http://193.47.62.55/hls/LLLLX.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8
+#EXTINF:-1 tvg-name="Phoenix Suns vs Golden State Warriors --- CH 1 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Phoenix Suns vs Golden State Warriors --- CH 1 10:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/KKKKfAA.m3u8
+#EXTINF:-1 tvg-name="Phoenix Suns vs Golden State Warriors --- CH 2 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Phoenix Suns vs Golden State Warriors --- CH 2 10:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8
 #EXTINF:-1 tvg-name="Boston Celtics vs Cleveland Cavaliers --- CH 1 09:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Boston Celtics vs Cleveland Cavaliers --- CH 1 09:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -87,10 +97,6 @@ http://193.47.62.50/hls/DNNNAAAA.m3u8
 #EXTINF:-1 tvg-name="Denver Nuggets vs Minnesota Timberwolves --- CH 1 11:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Denver Nuggets vs Minnesota Timberwolves --- CH 1 11:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Denver Nuggets vs Minnesota Timberwolves --- CH 2 11:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Denver Nuggets vs Minnesota Timberwolves --- CH 2 11:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Phoenix Suns vs Golden State Warriors --- CH 1 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs Golden State Warriors --- CH 1 10:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Phoenix Suns vs Golden State Warriors --- CH 2 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs Golden State Warriors --- CH 2 10:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="South Africa vs England 15:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Upcoming",South Africa vs England 15:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
