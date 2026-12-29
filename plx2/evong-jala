@@ -1,10 +1,5 @@
 #EXTM3U
 #----- Jamaica Premier League -----
-#EXTGRP:Jamaica Premier League
-#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Tru-Juice FC vs Molynes United (Bang Ucok)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010883.m3u8?expire=1798512443&sign=f3545f4c522503bd11a43f4255248cb0
 
 #----- Saudi Arabia Division 1 -----
 
@@ -17,3 +12,5 @@ https://play.hystreamer.com/live/5010883.m3u8?expire=1798512443&sign=f3545f4c522
 #----- English Premier League -----
 
 #----- Malaysian Super League -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
