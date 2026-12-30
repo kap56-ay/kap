@@ -1,21 +1,4 @@
 #EXTM3U
-#----- Thai League 1 -----
-#EXTGRP:Thai League 1
-#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798648930&sign=86900e5edacbc0b5a6f8920454981157
-#EXTGRP:Thai League 1
-#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798648994&sign=894cf536b9f1548274f7e573e6b25003
-#EXTGRP:Thai League 1
-#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Singha Chiangrai United vs Port FC (Wak Bob)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011458.m3u8?expire=1798648721&sign=99c3dfb86da728cdc55d200934674347
-
 #----- Malaysian Super League -----
 #EXTGRP:Malaysian Super League
 #EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Joker)
@@ -53,12 +36,12 @@ https://play.hystreamer.com/live/5011462.m3u8?expire=1798647685&sign=b71b3754810
 #EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (KOJIL)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011461.m3u8?expire=1798647174&sign=f4ea4c1b959143ff45facfed43023164
+https://play.hystreamer.com/live/5011461.m3u8?expire=1798650776&sign=56fb8dea2b192a7c2e5efc24a6e9d3ad
 #EXTGRP:Saudi Arabia Division 1
 #EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011460.m3u8?expire=1798646926&sign=0ed3319b9dd8139e0ccefec8e19a4c0f
+https://play.hystreamer.com/live/5011460.m3u8?expire=1798650527&sign=86fd73938347ecb5499da1994e8064a0
 
 #----- United Arab Emirates Adnoc Pro-League -----
 #EXTGRP:United Arab Emirates Adnoc Pro-League
