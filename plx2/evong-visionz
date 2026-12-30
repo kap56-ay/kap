@@ -1,23 +1,63 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: IBK Altos vs Jungkwangjang" tvg-logo="https://www.visionplus.id/images/repository/573/867573-SNAPSHOT-m.jpg" group-title="Women's Korean V-League",Women's Korean V-League 2026/27: IBK Altos vs Jungkwangjang [30 Dec 2026 17:00 WIB]
+#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Rayo Vallecano vs Atletico Madrid" tvg-logo="https://www.visionplus.id/images/repository/033/868033-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Rayo Vallecano vs Atletico Madrid [02 Jan 2027 19:55 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=112&type=license
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
 
-#EXTINF:-1 tvg-id="113" tvg-name="Men's Korean V-League 2026/27: KEPCO vs OK Savingsbank" tvg-logo="https://www.visionplus.id/images/repository/591/867591-SNAPSHOT-m.jpg" group-title="Men's Korean V-League",Men's Korean V-League 2026/27: KEPCO vs OK Savingsbank [30 Dec 2026 17:00 WIB]
+#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Levante vs Valencia" tvg-logo="https://www.visionplus.id/images/repository/069/868069-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Levante vs Valencia [02 Jan 2027 22:10 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+
+#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Sociedad vs Osasuna" tvg-logo="https://www.visionplus.id/images/repository/052/868052-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Sociedad vs Osasuna [03 Jan 2027 00:25 WIB]
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+
+#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Espanyol vs Barcelona" tvg-logo="https://www.visionplus.id/images/repository/079/868079-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Espanyol vs Barcelona [03 Jan 2027 02:55 WIB]
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+
+#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Villarreal vs Sevilla" tvg-logo="https://www.visionplus.id/images/repository/087/868087-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Villarreal vs Sevilla [03 Jan 2027 19:55 WIB]
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+
+#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Madrid vs Getafe" tvg-logo="https://www.visionplus.id/images/repository/106/868106-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Madrid vs Getafe [03 Jan 2027 22:10 WIB]
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMjAzNCwibmJmIjoxNzk4NjMyMDM0LCJleHAiOjE3OTg2MzU2MzR9.rJZDXoK26ckk2XjnMv9HXa2I68qVBM3sXyWVvorcb90
 
 #EXTINF:-1 tvg-id="113" tvg-name="Men's Korean V-League 2026/27: Wooricard vs Hyundai Skywalkers" tvg-logo="https://www.visionplus.id/images/repository/113/843113-SNAPSHOT-m.jpg" group-title="Upcoming",Men's Korean V-League 2026/27: Wooricard vs Hyundai Skywalkers [31 Dec 2026 17:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -25,9 +65,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: Hyundai Hillstate vs Korea ex Corp" tvg-logo="https://www.visionplus.id/images/repository/118/843118-SNAPSHOT-m.jpg" group-title="Upcoming",Women's Korean V-League 2026/27: Hyundai Hillstate vs Korea ex Corp [31 Dec 2026 17:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -45,9 +85,9 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: GS Caltex vs Soop" tvg-logo="https://www.visionplus.id/images/repository/836/842836-SNAPSHOT-m.jpg" group-title="Upcoming",Women's Korean V-League 2026/27: GS Caltex vs Soop [01 Jan 2027 14:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -65,9 +105,9 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: IBK Altos vs HK Pink Spiders" tvg-logo="https://www.visionplus.id/images/repository/119/841119-SNAPSHOT-m.jpg" group-title="Upcoming",Women's Korean V-League 2026/27: IBK Altos vs HK Pink Spiders [02 Jan 2027 14:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -85,66 +125,6 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMxMTQ0LCJuYmYiOjE3OTg2MzExNDQsImV4cCI6MTc5ODYzNDc0NH0.dNxKppl0H9P2fhwMjkLemERSs5FsmqlbBVaX0aL2UjM
-
-#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Rayo Vallecano vs Atletico Madrid" tvg-logo="https://www.visionplus.id/images/repository/033/868033-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Rayo Vallecano vs Atletico Madrid [02 Jan 2027 19:55 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-
-#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Levante vs Valencia" tvg-logo="https://www.visionplus.id/images/repository/069/868069-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Levante vs Valencia [02 Jan 2027 22:10 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-
-#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Sociedad vs Osasuna" tvg-logo="https://www.visionplus.id/images/repository/052/868052-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Sociedad vs Osasuna [03 Jan 2027 00:25 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-
-#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Espanyol vs Barcelona" tvg-logo="https://www.visionplus.id/images/repository/079/868079-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Espanyol vs Barcelona [03 Jan 2027 02:55 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-
-#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Villarreal vs Sevilla" tvg-logo="https://www.visionplus.id/images/repository/087/868087-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Villarreal vs Sevilla [03 Jan 2027 19:55 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-
-#EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Madrid vs Getafe" tvg-logo="https://www.visionplus.id/images/repository/106/868106-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Madrid vs Getafe [03 Jan 2027 22:10 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODYzMTE0NCwibmJmIjoxNzk4NjMxMTQ0LCJleHAiOjE3OTg2MzQ3NDR9.Cyhuz6RMGnAriklfWW_11LtxRoDpTMaA_B2tAE7IPXI
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NjMyMDM0LCJuYmYiOjE3OTg2MzIwMzQsImV4cCI6MTc5ODYzNTYzNH0.SBt1u-bq5YYFeikR1HXZ0Ece1Q7gPwxymv2ybrl4M00
