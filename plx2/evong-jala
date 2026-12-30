@@ -1,35 +1,39 @@
 #EXTM3U
-#----- United Arab Emirates Adnoc Pro-League -----
-#EXTGRP:United Arab Emirates Adnoc Pro-League
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Jazira(UAE) vs Baniyas Club (CLAY)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010887.m3u8?expire=1798662306&sign=d75a602da3bedddc7c42f7a26ad95116
-#EXTGRP:United Arab Emirates Adnoc Pro-League
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Jazira(UAE) vs Baniyas Club (Mang Ujang)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007611.m3u8?expire=1798663427&sign=a32ddf61d6642b875dc01181eabf25f1
-
-#----- Iraq Stars League -----
-
-#----- The Botola Pro -----
-#EXTGRP:The Botola Pro
-#EXTINF:-1 group-title="The Botola Pro" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wydad Temara vs Raja Club Athletic (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798663093&sign=52ffa57dd912b3c2aa0a8da9c645bfc3
-#EXTGRP:The Botola Pro
-#EXTINF:-1 group-title="The Botola Pro" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wydad Temara vs Raja Club Athletic (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011468.m3u8?expire=1798662998&sign=1854be1ee3fac79a72fa31675e6bf19d
-
-#----- Jordan Premier League -----
-
 #----- Israel Premier League -----
+#EXTGRP:Israel Premier League
+#EXTINF:-1 group-title="Israel Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Hapoel Haifa vs Maccabi Netanya (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011460.m3u8?expire=1798665943&sign=cc1db3ab9bb05f4dc4b10b510c4767fb
 
 #----- Liga Portugal 2 -----
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798667604&sign=fc2aa5e1dbdc2bcfffe15c56c1349dbd
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011469.m3u8?expire=1798667205&sign=b04c3f74fb0a242cf03c65751904fc19
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011461.m3u8?expire=1798665936&sign=94fd6f9d2d738e996d5ab512fcbf22b5
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (CLAY)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798666850&sign=37e611b5f6e05b16ff37ddc7ff2bc246
+#EXTGRP:Liga Portugal 2
+#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Feirense vs CD Tondela (Bang Gondrong)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798666161&sign=f85c75eabc532991c4abdbe330f9a275
+
+#----- The Botola Pro -----
 
 #----- English Premier League -----
 
@@ -38,3 +42,5 @@ https://play.hystreamer.com/live/5011468.m3u8?expire=1798662998&sign=1854be1ee3f
 #----- Australia W-League -----
 
 #----- Australia A-League -----
+
+#----- Saudi Professional League -----
