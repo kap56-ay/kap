@@ -27,7 +27,6 @@ DEFAULT_ENTRIES = [
     ("vod-indonesia", "https://bandeltv.xyz/2026/movie/indo/agenplaylist/index.php?key=CYUYWT"),
     ("vod-series", "https://bandeltv.xyz/2026/movie/seris/agenplaylist/index.php?key=SH9C5R"),
     ("vod-viu", "https://bandeltv.xyz/2026/movie/viu/agenplaylist/index.php?key=MSBFVQ"),
-    ("vod-hbo-max", "https://bandeltv.xyz/stream/HBOMAX/agenplaylist/index.php?key=V8CBLQ"),
     ("vod-vid-vis", "https://bandeltv.xyz/stream/VISOR/agenplaylist/index.php?key=8DF847"),
     ("vision-tv", "https://bandeltv.xyz/sc1980/2025/Kvision/v2/livetv1980.php"),
     ("sports", "https://bandeltv.xyz/ply4D/agenplaylist/index.php?key=63VDVP"),
