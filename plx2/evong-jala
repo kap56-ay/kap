@@ -27,6 +27,11 @@ https://play.hystreamer.com/live/5010867.m3u8?expire=1798641792&sign=821cf78a9f0
 https://play.hystreamer.com/live/5011458.m3u8?expire=1798641520&sign=6e9291df58b24695e9555d4b24f6b909
 
 #----- Malaysian Super League -----
+#EXTGRP:Malaysian Super League
+#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011447.m3u8?expire=1798644325&sign=5a2fbe5e26355e16f940d756dbb367d2
 
 #----- Saudi Arabia Division 1 -----
 
