@@ -1,11 +1,4 @@
 #EXTM3U
-#----- Israel Premier League -----
-#EXTGRP:Israel Premier League
-#EXTINF:-1 group-title="Israel Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Hapoel Haifa vs Maccabi Netanya (Bang Tejo)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011460.m3u8?expire=1798673149&sign=fe68a4430ae6b0841358213553956aed
-
 #----- Liga Portugal 2 -----
 #EXTGRP:Liga Portugal 2
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Gabrix)
@@ -26,7 +19,7 @@ https://play.hystreamer.com/live/5011461.m3u8?expire=1798673138&sign=e096d92eb7e
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (CLAY)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010887.m3u8?expire=1798670451&sign=c14754e453d79e97b7c87e44f6ea0de1
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798674053&sign=ee4da51ab99014161807bfd8a74a3140
 #EXTGRP:Liga Portugal 2
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Feirense vs CD Tondela (Bang Gondrong)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -34,6 +27,8 @@ https://play.hystreamer.com/live/5010887.m3u8?expire=1798670451&sign=c14754e453d
 https://play.hystreamer.com/live/5006865.m3u8?expire=1798673365&sign=540d79b73d5dbb07baf407c8cce5eee3
 
 #----- The Botola Pro -----
+
+#----- Israel Premier League -----
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
@@ -65,12 +60,12 @@ https://play.hystreamer.com/live/5010876.m3u8?expire=1798670733&sign=d94af4d7df2
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011471.m3u8?expire=1798670351&sign=88569ffcf0e4fe8cf108ac8c6d70a62e
+https://play.hystreamer.com/live/5011471.m3u8?expire=1798673952&sign=24420a420ec394566086ebd2ec00036c
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Bang Doel)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011470.m3u8?expire=1798669957&sign=12a88bae4ac17b76c1a73f1be13c0dcd
+https://play.hystreamer.com/live/5011470.m3u8?expire=1798673558&sign=a71cc6591889e9b8f7f0ee23de43b35d
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -96,6 +91,8 @@ https://play.hystreamer.com/live/5007611.m3u8?expire=1798671079&sign=f10439b1b72
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011473.m3u8?expire=1798671560&sign=193ed2a435442a6ece4451bbc55f7f62
+
+#----- Scottish Premiership -----
 
 #----- Jamaica Premier League -----
 
