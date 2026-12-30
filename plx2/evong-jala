@@ -4,7 +4,7 @@
 #EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Robin Hood)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798643496&sign=218a0a49efd07547a4af58b5eb75432e
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798647097&sign=f9b7fed900f6dac74ef6a46a13e515bf
 #EXTGRP:Thai League 1
 #EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Bang Samson)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -49,7 +49,25 @@ https://play.hystreamer.com/live/5009850.m3u8?expire=1798645281&sign=4841a048402
 https://play.hystreamer.com/live/5010868.m3u8?expire=1798646016&sign=b9ab882b1936dc6cd997f582eae4ba72
 
 #----- Saudi Arabia Division 1 -----
+#EXTGRP:Saudi Arabia Division 1
+#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011461.m3u8?expire=1798647174&sign=f4ea4c1b959143ff45facfed43023164
+#EXTGRP:Saudi Arabia Division 1
+#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011460.m3u8?expire=1798646926&sign=0ed3319b9dd8139e0ccefec8e19a4c0f
 
 #----- United Arab Emirates Adnoc Pro-League -----
 
+#----- Liga Portugal 2 -----
+
 #----- English Premier League -----
+
+#----- Jamaica Premier League -----
+
+#----- Australia W-League -----
+
+#----- Australia A-League -----
