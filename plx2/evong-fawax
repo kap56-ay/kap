@@ -1,4 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Al Saqer vs Hajer 20:20 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Al Saqer vs Hajer 20:20 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/JJ777AAAA.m3u8
 #EXTINF:-1 tvg-name="Kuching City FC vs Penang 20:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Malaysia Super League",Kuching City FC vs Penang 20:15 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -33,9 +38,13 @@ http://193.47.62.44/hls/55666.m3u8
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Fountain Gate vs Geita Gold 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Upcoming",Fountain Gate vs Geita Gold 21:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Al Naft vs Al Zawraa 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Upcoming",Al Naft vs Al Zawraa 21:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Al Minaa vs Al Shorta 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Upcoming",Al Minaa vs Al Shorta 21:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Al Buqaa vs Shabab Al Ordon 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1822960052237398016/a8ib4bau.jpg" group-title="Upcoming",Al Buqaa vs Shabab Al Ordon 21:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Shabab Al Ahli Dubai vs Ittihad Kalba 20:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Upcoming",Shabab Al Ahli Dubai vs Ittihad Kalba 20:55 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Al Wahda vs Hatta 20:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Upcoming",Al Wahda vs Hatta 20:55 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Al Saqer vs Hajer 20:20 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Saqer vs Hajer 20:20 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
