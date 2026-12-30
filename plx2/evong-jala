@@ -1,44 +1,31 @@
 #EXTM3U
-#----- Saudi Arabia Division 1 -----
-#EXTGRP:Saudi Arabia Division 1
-#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Adalah vs Al Zulfi (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011465.m3u8?expire=1798658448&sign=4317dd187d1db117211b330f8d7e8aaf
-#EXTGRP:Saudi Arabia Division 1
-#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Adalah vs Al Zulfi (Bang Doel)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011448.m3u8?expire=1798659390&sign=ef7362342c35bb7ca27b02a71ee0d675
-#EXTGRP:Saudi Arabia Division 1
-#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Adalah vs Al Zulfi (Wak Bob)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011464.m3u8?expire=1798658119&sign=a8ba1c6173d3f32c00cbdf645c8ac9fa
-#EXTGRP:Saudi Arabia Division 1
-#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Adalah vs Al Zulfi (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011461.m3u8?expire=1798657979&sign=afac2374637e7ec49d8e10afa52625e5
-
 #----- United Arab Emirates Adnoc Pro-League -----
 #EXTGRP:United Arab Emirates Adnoc Pro-League
 #EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Jazira(UAE) vs Baniyas Club (CLAY)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010887.m3u8?expire=1798658704&sign=9e9b76538b266cecefc65e5d8492980e
+https://play.hystreamer.com/live/5010887.m3u8?expire=1798662306&sign=d75a602da3bedddc7c42f7a26ad95116
 #EXTGRP:United Arab Emirates Adnoc Pro-League
 #EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Jazira(UAE) vs Baniyas Club (Mang Ujang)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007611.m3u8?expire=1798659824&sign=40281e08a8760ee335936fa4e82401a4
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798663427&sign=a32ddf61d6642b875dc01181eabf25f1
+
+#----- Iraq Stars League -----
 
 #----- The Botola Pro -----
+#EXTGRP:The Botola Pro
+#EXTINF:-1 group-title="The Botola Pro" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wydad Temara vs Raja Club Athletic (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798663093&sign=52ffa57dd912b3c2aa0a8da9c645bfc3
 #EXTGRP:The Botola Pro
 #EXTINF:-1 group-title="The Botola Pro" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wydad Temara vs Raja Club Athletic (Bang Wade)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011468.m3u8?expire=1798659397&sign=9b0d8c9e0bd187251a3499599fb6c3d6
+https://play.hystreamer.com/live/5011468.m3u8?expire=1798662998&sign=1854be1ee3fac79a72fa31675e6bf19d
+
+#----- Jordan Premier League -----
 
 #----- Liga Portugal 2 -----
 
