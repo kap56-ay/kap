@@ -1,34 +1,30 @@
 #EXTM3U
-#----- Thai League Cup -----
-#EXTGRP:Thai League Cup
-#EXTINF:-1 group-title="Thai League Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Ayutthaya FC vs Ratchaburi FC (Mochi)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010599.m3u8?expire=1798637643&sign=0b0ee7566ed35c3abaf5ccabadde1493
-
-#----- Australia A-League -----
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brisbane Roar vs Perth Glory (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798636293&sign=0e9acbaa97b7b3003f865b443c61f86a
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brisbane Roar vs Perth Glory (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798636927&sign=0e159ed2f7dc50ac3a51fbbf3ed9b2ae
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brisbane Roar vs Perth Glory (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798636338&sign=2952cf545f623d582062e2738e590d1b
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brisbane Roar vs Perth Glory (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798636180&sign=aed1b8648c2e3034ecf3d86e26a860b1
-
 #----- Thai League 1 -----
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Robin Hood)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798639895&sign=75dc2b809be2733bbcc4d84cffbdcfe2
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798641939&sign=53cd21a38e87224ef83b2c3742dd9d53
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Kun Kun)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798641727&sign=a79cce4ab470c50961c0007f1696b840
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798641792&sign=821cf78a9f0962eace84236ad986279f
+#EXTGRP:Thai League 1
+#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Singha Chiangrai United vs Port FC (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011458.m3u8?expire=1798641520&sign=6e9291df58b24695e9555d4b24f6b909
 
 #----- Malaysian Super League -----
 
