@@ -11,12 +11,12 @@ https://play.hystreamer.com/live/5011460.m3u8?expire=1798669545&sign=4c8c3bb48f8
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Gabrix)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798667604&sign=fc2aa5e1dbdc2bcfffe15c56c1349dbd
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798671207&sign=57c00d7058a3c69ff371be915b61a83e
 #EXTGRP:Liga Portugal 2
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011469.m3u8?expire=1798667205&sign=b04c3f74fb0a242cf03c65751904fc19
+https://play.hystreamer.com/live/5011469.m3u8?expire=1798670805&sign=1e0a2ff7b74edc678980a4d651b0dfdb
 #EXTGRP:Liga Portugal 2
 #EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (KOJIL)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -37,6 +37,16 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798669762&sign=7969139ddbe
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fulham vs Arsenal (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798670829&sign=feec21a8b887de59548f5fcdc770b3bf
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fulham vs Arsenal (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011472.m3u8?expire=1798671345&sign=ffec9008adc08b4e85efd933af28bc96
+#EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
@@ -46,6 +56,21 @@ https://play.hystreamer.com/live/5011471.m3u8?expire=1798670351&sign=88569ffcf0e
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011470.m3u8?expire=1798669957&sign=12a88bae4ac17b76c1a73f1be13c0dcd
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798668449&sign=a10751fe9aaf354a76440eed5b3052e3
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Newcastle United vs Nottingham Forest (Mang Ujang)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798671079&sign=f10439b1b72a699d8f68a0f012d9d6cd
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Coventry City vs Brentford (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011473.m3u8?expire=1798671560&sign=193ed2a435442a6ece4451bbc55f7f62
 
 #----- Jamaica Premier League -----
 
