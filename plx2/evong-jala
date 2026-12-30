@@ -47,6 +47,11 @@ https://play.hystreamer.com/live/5008079.m3u8?expire=1798670829&sign=feec21a8b88
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011472.m3u8?expire=1798671345&sign=ffec9008adc08b4e85efd933af28bc96
 #EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fulham vs Arsenal (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798670733&sign=d94af4d7df209cb8ae4ce3ead9b5c494
+#EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
@@ -60,7 +65,17 @@ https://play.hystreamer.com/live/5011470.m3u8?expire=1798669957&sign=12a88bae4ac
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798668449&sign=a10751fe9aaf354a76440eed5b3052e3
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798672050&sign=346f2a6697bc6eea01871ddcf5439733
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798672202&sign=4d66693b2128ecb9bf0ff8fcbc6f74a6
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Newcastle United vs Nottingham Forest (Maman)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010897.m3u8?expire=1798672127&sign=7235fc80e1ae0072b0c02cab4cc394ef
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Newcastle United vs Nottingham Forest (Mang Ujang)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
