@@ -1,29 +1,14 @@
 #EXTM3U
-#----- Jamaica Premier League -----
-#EXTGRP:Jamaica Premier League
-#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arnett Gardens vs Cavalier FC (Wak Simon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011428.m3u8?expire=1798523045&sign=b88bfc1b1aa51552970bd8c7a0779874
-#EXTGRP:Jamaica Premier League
-#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arnett Gardens vs Cavalier FC (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798523064&sign=84719c25d9e49560afb87f76f7500ac9
-#EXTGRP:Jamaica Premier League
-#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arnett Gardens vs Cavalier FC (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798523136&sign=2fe6e9f0971ecae0e9b8ab51e3d8da4c
+#----- Thai League Cup -----
+
+#----- Thai League 1 -----
+
+#----- Malaysian Super League -----
 
 #----- Saudi Arabia Division 1 -----
 
 #----- United Arab Emirates Adnoc Pro-League -----
 
-#----- Israel Premier League -----
-
-#----- English Football League Championship -----
-
 #----- English Premier League -----
-
-#----- Malaysian Super League -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
