@@ -49,6 +49,8 @@ def load_entries():
 
 def fetch_one(name, url, out_path):
     tmp_path = f"{out_path}.tmp"
+    last_err = ""
+
     for attempt in range(1, 4):
         cmd = [
             "curl", "-fsSL",
@@ -58,21 +60,32 @@ def fetch_one(name, url, out_path):
             "-H", "Connection: keep-alive",
             url, "-o", tmp_path,
         ]
-        if subprocess.run(cmd).returncode == 0:
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        if res.returncode == 0:
             break
+
+        err_lines = [line.strip() for line in (res.stderr or "").splitlines() if line.strip()]
+        last_err = err_lines[-1] if err_lines else f"exit code {res.returncode}"
+
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
         if attempt < 3:
             time.sleep(5)
     else:
-        print(f"GAGAL fetch: {name}")
+        print(f"GAGAL fetch: {name} | {url} | {last_err}")
         return False
 
-    with open(tmp_path, "r", encoding="utf-8", errors="replace") as f:
-        head = f.read(4096)
+    try:
+        with open(tmp_path, "r", encoding="utf-8", errors="replace") as f:
+            head = f.read(4096)
+    except OSError as e:
+        print(f"GAGAL baca tmp: {name} | {e}")
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)
+        return False
 
     if "#EXTM3U" not in head:
-        print(f"INVALID M3U: {name}")
+        print(f"INVALID M3U: {name} | {url}")
         print(head[:300])
         os.remove(tmp_path)
         return False
@@ -85,17 +98,26 @@ def fetch_one(name, url, out_path):
 def main():
     os.makedirs("plx2", exist_ok=True)
     entries = load_entries()
-    failed = 0
+    ok_items = []
+    failed_items = []
 
     for name, url in entries:
         out_path = os.path.join("plx2", f"{name}")
         print(f"Fetching {name}...")
-        if not fetch_one(name, url, out_path):
-            failed = 1
+        if fetch_one(name, url, out_path):
+            ok_items.append(name)
+        else:
+            failed_items.append((name, url))
 
-    if failed:
-        print("Sebagian playlist gagal diperbarui; file lama dipertahankan.")
-        sys.exit(1)
+    print(f"\nRingkasan: {len(ok_items)} OK, {len(failed_items)} GAGAL.")
+    if failed_items:
+        print("Daftar gagal (file lama dipertahankan):")
+        for name, url in failed_items:
+            print(f"  - {name}: {url}")
+
+        allow_partial = os.environ.get("ALLOW_PARTIAL_FAIL", "").strip().lower() in ("1", "true", "yes")
+        if not allow_partial:
+            sys.exit(1)
 
 
 if __name__ == "__main__":
