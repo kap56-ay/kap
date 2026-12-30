@@ -1,33 +1,4 @@
 #EXTM3U
-#----- Liga Portugal 2 -----
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798671207&sign=57c00d7058a3c69ff371be915b61a83e
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011469.m3u8?expire=1798670805&sign=1e0a2ff7b74edc678980a4d651b0dfdb
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011461.m3u8?expire=1798673138&sign=e096d92eb7eb94fa3a919cc08f4f0067
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", SL Benfica B vs Sporting CP B (CLAY)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010887.m3u8?expire=1798674053&sign=ee4da51ab99014161807bfd8a74a3140
-#EXTGRP:Liga Portugal 2
-#EXTINF:-1 group-title="Liga Portugal 2" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Feirense vs CD Tondela (Bang Gondrong)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798673365&sign=540d79b73d5dbb07baf407c8cce5eee3
-
-#----- The Botola Pro -----
-
 #----- Israel Premier League -----
 
 #----- English Premier League -----
@@ -45,17 +16,17 @@ https://play.hystreamer.com/live/5010882.m3u8?expire=1798673000&sign=7f09db5f5a3
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fulham vs Arsenal (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798670829&sign=feec21a8b887de59548f5fcdc770b3bf
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798674429&sign=0e4f6487b6c167735337be4d2b1b215e
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fulham vs Arsenal (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011472.m3u8?expire=1798671345&sign=ffec9008adc08b4e85efd933af28bc96
+https://play.hystreamer.com/live/5011472.m3u8?expire=1798674946&sign=20e97af6240fedf7395b0cad70a9153c
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fulham vs Arsenal (Om Jon)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798670733&sign=d94af4d7df209cb8ae4ce3ead9b5c494
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798674334&sign=eefab7fbf18c58b8625fb543f35c794c
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Manchester United vs Sunderland (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -85,14 +56,36 @@ https://play.hystreamer.com/live/5010897.m3u8?expire=1798672127&sign=7235fc80e1a
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Newcastle United vs Nottingham Forest (Mang Ujang)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007611.m3u8?expire=1798671079&sign=f10439b1b72a699d8f68a0f012d9d6cd
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798674679&sign=7779a8c8db61cfacf3e45a82d6554596
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Coventry City vs Brentford (Bang Wade)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011473.m3u8?expire=1798671560&sign=193ed2a435442a6ece4451bbc55f7f62
+https://play.hystreamer.com/live/5011473.m3u8?expire=1798675160&sign=3069a8b236216036f10d9569aedc1f66
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Aston Villa vs Liverpool (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798674809&sign=0439f19ee4d88356283491e7b881034b
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Aston Villa vs Liverpool (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011474.m3u8?expire=1798675229&sign=cab8b9fd8d3191a391ae605edeb04ca4
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Ipswich Town vs Chelsea (Bang Gondrong)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798673365&sign=540d79b73d5dbb07baf407c8cce5eee3
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Ipswich Town vs Chelsea (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011460.m3u8?expire=1798673149&sign=fe68a4430ae6b0841358213553956aed
 
 #----- Scottish Premiership -----
+
+#----- The Botola Pro -----
 
 #----- Jamaica Premier League -----
 
