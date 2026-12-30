@@ -1,9 +1,39 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Manchester United vs Sunderland 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Manchester United vs Sunderland 03:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/UUUU.m3u8
+#EXTINF:-1 tvg-name="Fulham vs Arsenal 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Fulham vs Arsenal 03:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/GGGGAAAA.m3u8
+#EXTINF:-1 tvg-name="Newcastle United vs Nottingham Forest 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Newcastle United vs Nottingham Forest 03:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/UUUUD.m3u8
+#EXTINF:-1 tvg-name="Crystal Palace vs Bournemouth 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Crystal Palace vs Bournemouth 03:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/GGGGAAA.m3u8
+#EXTINF:-1 tvg-name="Coventry vs Brentford 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Coventry vs Brentford 03:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/GGGGAA.m3u8
 #EXTINF:-1 tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts --:--",Darts PDC World Championship
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.41/hls/F7777.m3u8
+#EXTINF:-1 tvg-name="Virtus Bologna vs Olimpia Milano 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Basketball Euroleague",Virtus Bologna vs Olimpia Milano 03:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/D888AA.m3u8
 #EXTINF:-1 tvg-name="Lyon-Villeurbanne vs Olympiacos 03:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Basketball Euroleague",Lyon-Villeurbanne vs Olympiacos 03:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -133,16 +163,6 @@ http://193.47.62.41/hls/JV444.m3u8
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Ipswich Town vs Chelsea 04:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Upcoming",Ipswich Town vs Chelsea 04:15 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Manchester United vs Sunderland 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Upcoming",Manchester United vs Sunderland 03:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Fulham vs Arsenal 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Upcoming",Fulham vs Arsenal 03:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Newcastle United vs Nottingham Forest 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Upcoming",Newcastle United vs Nottingham Forest 03:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Crystal Palace vs Bournemouth 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Upcoming",Crystal Palace vs Bournemouth 03:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Coventry vs Brentford 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Upcoming",Coventry vs Brentford 03:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Dundee Utd vs Celtic 03:45 WITA" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Upcoming",Dundee Utd vs Celtic 03:45 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Rangers vs Dundee FC 03:45 WITA" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Upcoming",Rangers vs Dundee FC 03:45 WITA
@@ -166,8 +186,6 @@ https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Berkane vs FUS Rabat 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Upcoming",Berkane vs FUS Rabat 04:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Paris vs Crvena Zvezda 03:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Upcoming",Paris vs Crvena Zvezda 03:45 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Virtus Bologna vs Olimpia Milano 03:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Upcoming",Virtus Bologna vs Olimpia Milano 03:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Al Jazira vs Bani Yas 23:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Upcoming",Al Jazira vs Bani Yas 23:45 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
