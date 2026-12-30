@@ -1,5 +1,14 @@
 #EXTM3U
+#----- Australia W-League -----
+#EXTGRP:Australia W-League
+#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brisbane Roar Women vs Perth Glory Women (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798623191&sign=3f59d5ec92dcb824dfb27067f1a7d2a3
+
 #----- Thai League Cup -----
+
+#----- Australia A-League -----
 
 #----- Thai League 1 -----
 
@@ -10,5 +19,3 @@
 #----- United Arab Emirates Adnoc Pro-League -----
 
 #----- English Premier League -----
-#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
-https://bandeltv.xyz/waitng_event_gemini.mp4
