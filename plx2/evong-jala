@@ -1,16 +1,6 @@
 #EXTM3U
 #----- Thai League 1 -----
 #EXTGRP:Thai League 1
-#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798647097&sign=f9b7fed900f6dac74ef6a46a13e515bf
-#EXTGRP:Thai League 1
-#EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798645540&sign=cf0459192fc6ee815daac593a000a4ec
-#EXTGRP:Thai League 1
 #EXTINF:-1 group-title="Thai League 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Buriram United vs BG Pathum United (Kun Kun)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
@@ -46,7 +36,7 @@ https://play.hystreamer.com/live/5009850.m3u8?expire=1798648882&sign=10a5647aae1
 #EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798646016&sign=b9ab882b1936dc6cd997f582eae4ba72
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798649618&sign=228952b39f22891af2de990ff4b473f2
 
 #----- Saudi Arabia Division 1 -----
 #EXTGRP:Saudi Arabia Division 1
@@ -81,6 +71,8 @@ https://play.hystreamer.com/live/5011463.m3u8?expire=1798648462&sign=628463ee673
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010876.m3u8?expire=1798647623&sign=0298c9c4a1043fc6a78b0907cf10caca
+
+#----- Jordan Premier League -----
 
 #----- Liga Portugal 2 -----
 
