@@ -1,11 +1,4 @@
 #EXTM3U
-#----- Australia W-League -----
-#EXTGRP:Australia W-League
-#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brisbane Roar Women vs Perth Glory Women (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798630396&sign=12d2fee2f6f0f9d8cd255142c6487c8b
-
 #----- Thai League Cup -----
 #EXTGRP:Thai League Cup
 #EXTINF:-1 group-title="Thai League Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Ayutthaya FC vs Ratchaburi FC (Mochi)
