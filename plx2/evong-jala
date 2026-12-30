@@ -1,18 +1,4 @@
 #EXTM3U
-#----- United Arab Emirates Adnoc Pro-League -----
-#EXTGRP:United Arab Emirates Adnoc Pro-League
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Shabab Al Ahli vs Ittihad Kalba FC (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011463.m3u8?expire=1798655665&sign=287a3d98927140226080a5312905f01d
-#EXTGRP:United Arab Emirates Adnoc Pro-League
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Shabab Al Ahli vs Ittihad Kalba FC (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798654827&sign=2f156aa076d93fc5f20b9ba041eb6e70
-
-#----- Jordan Premier League -----
-
 #----- Iraq Stars League -----
 
 #----- Saudi Arabia Division 1 -----
@@ -36,6 +22,8 @@ https://play.hystreamer.com/live/5011464.m3u8?expire=1798654516&sign=8f6a30a00fe
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011461.m3u8?expire=1798654377&sign=dbe5b45dc424451f6fc303857cabdf56
+
+#----- United Arab Emirates Adnoc Pro-League -----
 
 #----- The Botola Pro -----
 
