@@ -1,26 +1,4 @@
 #EXTM3U
-#----- Malaysian Super League -----
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011447.m3u8?expire=1798651529&sign=f0e0e1d438b937f19a0c49464e947fcb
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Bang Doel)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011448.m3u8?expire=1798652185&sign=3d6035779654e18611c70333411a93b6
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798652484&sign=e7240bb59c2534385b9ff17a664fcbfa
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kuching City FC vs Penang FC (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798653219&sign=910bd4897725824a37358bc5919580fb
-
 #----- Saudi Arabia Division 1 -----
 #EXTGRP:Saudi Arabia Division 1
 #EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (Skyee)
@@ -36,12 +14,17 @@ https://play.hystreamer.com/live/5011462.m3u8?expire=1798651285&sign=d92bd3b519a
 #EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (KOJIL)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011461.m3u8?expire=1798650776&sign=56fb8dea2b192a7c2e5efc24a6e9d3ad
+https://play.hystreamer.com/live/5011461.m3u8?expire=1798654377&sign=dbe5b45dc424451f6fc303857cabdf56
 #EXTGRP:Saudi Arabia Division 1
 #EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Saqer vs Hajer (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011460.m3u8?expire=1798650527&sign=86fd73938347ecb5499da1994e8064a0
+https://play.hystreamer.com/live/5011460.m3u8?expire=1798654131&sign=d74da62a86e26d14a60437b45fe1ede0
+#EXTGRP:Saudi Arabia Division 1
+#EXTINF:-1 group-title="Saudi Arabia Division 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al-Adalah vs Al Zulfi (Bang Doel)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011448.m3u8?expire=1798652185&sign=3d6035779654e18611c70333411a93b6
 
 #----- United Arab Emirates Adnoc Pro-League -----
 #EXTGRP:United Arab Emirates Adnoc Pro-League
