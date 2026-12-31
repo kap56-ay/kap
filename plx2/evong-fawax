@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Minnesota Timberwolves vs Denver Nuggets --- CH 1 05:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Minnesota Timberwolves vs Denver Nuggets --- CH 1 05:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/SBBBAAA.m3u8
+#EXTINF:-1 tvg-name="Minnesota Timberwolves vs Denver Nuggets --- CH 2 05:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Minnesota Timberwolves vs Denver Nuggets --- CH 2 05:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8
 #EXTINF:-1 tvg-name="Indiana Pacers vs Orlando Magic --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Indiana Pacers vs Orlando Magic --- CH 1 04:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -119,7 +129,3 @@ http://193.47.62.59/hls/J888.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.41/hls/S777a.m3u8
-#EXTINF:-1 tvg-name="Minnesota Timberwolves vs Denver Nuggets --- CH 1 05:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Minnesota Timberwolves vs Denver Nuggets --- CH 1 05:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Minnesota Timberwolves vs Denver Nuggets --- CH 2 05:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Minnesota Timberwolves vs Denver Nuggets --- CH 2 05:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
