@@ -19,7 +19,7 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798731449&sign=dd71e1deb2e
 #EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Bang Rolly)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798730533&sign=8136d77ca5570fd55ab055e9d4bf8c7b
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798734137&sign=be10f43d577c39a8633b23f5e7fe6b90
 
 #----- Iraq Stars League -----
 
@@ -28,6 +28,11 @@ https://play.hystreamer.com/live/5010867.m3u8?expire=1798730533&sign=8136d77ca55
 #----- Egyptian Scores Cup -----
 
 #----- Saudi Professional League -----
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011485.m3u8?expire=1798734550&sign=538f2296ce1cb35f8756f6b8f4e315b5
 
 #----- Jamaica Premier League -----
 
