@@ -1,30 +1,20 @@
 #EXTM3U
-#----- Australia A-League -----
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Central Coast Mariners vs Melbourne City (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798721807&sign=e33f846eb7506c2a21d71c11a2aa960e
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Central Coast Mariners vs Melbourne City (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798720833&sign=44ebd4cdf1e47ed0ecb1c7f237e531a2
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Central Coast Mariners vs Melbourne City (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798721220&sign=db367419886f29ecbef8606e54f8ffe2
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Central Coast Mariners vs Melbourne City (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798720540&sign=a418fad20fe5da5a378a7e4312bb3762
-
 #----- Portuguese Cup -----
+#EXTGRP:Portuguese Cup
+#EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Robin Hood)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798725738&sign=fe3046659fe6753a6cbfe2dd478acf18
+#EXTGRP:Portuguese Cup
+#EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798726930&sign=fdd0d4d1f74c890b4319d54e5cca9dd3
 
 #----- Egyptian Scores Cup -----
 
 #----- Saudi Professional League -----
 
 #----- Jamaica Premier League -----
+
+#----- Australia A-League -----
