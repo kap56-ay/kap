@@ -26,6 +26,11 @@ https://play.hystreamer.com/live/5011491.m3u8?expire=1798759663&sign=9ad5fe6afd3
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5008079.m3u8?expire=1798759925&sign=8781a4e5425b565a690824fd4f17fb44
 #EXTGRP:Jamaica Premier League
+#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Racing United vs Molynes United (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798759638&sign=06ce28ba9cea648ba40a2150bded9ad2
+#EXTGRP:Jamaica Premier League
 #EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Tivoli Gardens vs Tru-Juice FC (Gabrix)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
