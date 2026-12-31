@@ -1,13 +1,4 @@
 #EXTM3U
-#----- Portuguese Cup -----
-#EXTGRP:Portuguese Cup
-#EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798735394&sign=5cbbe4444c822cfd1f4507241981e4d4
-
-#----- Iraq Stars League -----
-
 #----- Jordan Premier League -----
 
 #----- Oman Professional League -----
@@ -49,7 +40,7 @@ https://play.hystreamer.com/live/5011485.m3u8?expire=1798734550&sign=538f2296ce1
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798733462&sign=eab84c6ed89c32e9c0d85ba0d2ef3306
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798737063&sign=3fa555fd4902e086e6e83d2b83110c30
 #EXTGRP:Saudi Professional League
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
