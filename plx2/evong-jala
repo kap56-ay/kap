@@ -9,12 +9,12 @@ https://play.hystreamer.com/live/5010885.m3u8?expire=1798732941&sign=4cf13a4af56
 #EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Bang Samson)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798731793&sign=42d00b826e01dc5fd53bcff76544a629
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798735394&sign=5cbbe4444c822cfd1f4507241981e4d4
 #EXTGRP:Portuguese Cup
 #EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Kun Kun)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798731449&sign=dd71e1deb2ebe0a4790d1f3e69d8e5c6
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798735050&sign=9275940e83fdc2395c517e0fa173e40f
 #EXTGRP:Portuguese Cup
 #EXTINF:-1 group-title="Portuguese Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", FC Felgueiras vs CF Estrela Amadora SAD (Bang Rolly)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -25,14 +25,46 @@ https://play.hystreamer.com/live/5010867.m3u8?expire=1798734137&sign=be10f43d577
 
 #----- Jordan Premier League -----
 
+#----- Oman Professional League -----
+
 #----- Egyptian Scores Cup -----
+#EXTGRP:Egyptian Scores Cup
+#EXTINF:-1 group-title="Egyptian Scores Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Bank El Ahly (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798734277&sign=615b61f067a10afce7d34b6cd6d53c1c
+#EXTGRP:Egyptian Scores Cup
+#EXTINF:-1 group-title="Egyptian Scores Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Pyramids FC vs Bank El Ahly (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011486.m3u8?expire=1798735290&sign=5aa32a13c4446d224ba502b8757949b9
+#EXTGRP:Egyptian Scores Cup
+#EXTINF:-1 group-title="Egyptian Scores Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Zamalek SC vs Enppi (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798735214&sign=e887304fd744e39fb28bdbf75be4f0ec
 
 #----- Saudi Professional League -----
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798734607&sign=acfc126f4db9c79e9d01c0cd828bb610
 #EXTGRP:Saudi Professional League
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011485.m3u8?expire=1798734550&sign=538f2296ce1cb35f8756f6b8f4e315b5
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798733462&sign=eab84c6ed89c32e9c0d85ba0d2ef3306
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ettifaq vs Al Fayha (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798735501&sign=35aeaa191bfdc4bb823f4c973856a68f
 
 #----- Jamaica Premier League -----
 
