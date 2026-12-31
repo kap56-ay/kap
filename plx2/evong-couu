@@ -1,3 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/btvenggang.jpeg" group-title="UPCOMING EVENT",Waiting event
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Fmedia.chuoichientv.net%2Fmedia%2Fuploads%2F20250623_142827_59e374b9.png&away=https%3A%2F%2Fmedia.chuoichientv.net%2Fmedia%2Fuploads%2F20250623_142828_db5b8421.png" group-title="⚽️ Iraqi League",Al Karkh vs Zakho [31/12 18:15] HD2
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
