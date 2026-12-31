@@ -1,4 +1,19 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Polisi Tanzania vs Simba 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Tanzania Ligi Kuu Bara",Polisi Tanzania vs Simba 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.44/hls/V666.m3u8
+#EXTINF:-1 tvg-name="Zamalek vs Enppi 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Cup",Zamalek vs Enppi 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/F777AAAQAQQ.m3u8
+#EXTINF:-1 tvg-name="Pyramids vs National Bank Egypt 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Cup",Pyramids vs National Bank Egypt 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/F777AAAQAQ.m3u8
 #EXTINF:-1 tvg-name="Damac vs Al Jabalain 20:40 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Division 1",Damac vs Al Jabalain 20:40 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -49,13 +64,7 @@ http://193.47.62.41/hls/F777.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/JJJJAA.m3u8
-#EXTINF:-1 tvg-name="Polisi Tanzania vs Simba 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Upcoming",Polisi Tanzania vs Simba 21:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Al Gharraf vs Al Karma 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Upcoming",Al Gharraf vs Al Karma 21:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Al Ettifaq vs Al Fayha 21:10 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Ettifaq vs Al Fayha 21:10 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Zamalek vs Enppi 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Upcoming",Zamalek vs Enppi 21:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Pyramids vs National Bank Egypt 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Upcoming",Pyramids vs National Bank Egypt 21:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
