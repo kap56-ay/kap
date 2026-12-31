@@ -1,9 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts --:--",Darts PDC World Championship
+#EXTINF:-1 tvg-name="Detroit Pistons vs New Orleans Pelicans --- CH 1 08:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Detroit Pistons vs New Orleans Pelicans --- CH 1 08:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.41/hls/F7777.m3u8
+http://193.47.62.59/hls/QAQAQAA.m3u8
+#EXTINF:-1 tvg-name="Detroit Pistons vs New Orleans Pelicans --- CH 2 08:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Detroit Pistons vs New Orleans Pelicans --- CH 2 08:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/1aaaeb3c-7090-4f81-83af-ea8093216c2f/master.m3u8
+#EXTINF:-1 tvg-name="Florida Panthers vs Buffalo Sabres 08:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Florida Panthers vs Buffalo Sabres 08:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8
 #EXTINF:-1 tvg-name="Germany U20 vs Slovakia U20 06:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Hockey World Cup U20",Germany U20 vs Slovakia U20 06:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -19,17 +29,25 @@ https://live-ng.kinescopecdn.net/6f470276-5ffb-4251-a381-f34df04e3364/master.m3u
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.41/hls/6IIIAAQ.m3u8
-#EXTINF:-1 tvg-name="Golden State Warriors vs Houston Rockets 11:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Golden State Warriors vs Houston Rockets 11:00 WITA
+#EXTINF:-1 tvg-name="Golden State Warriors vs Houston Rockets --- CH 1 11:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Golden State Warriors vs Houston Rockets --- CH 1 11:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Utah Jazz vs New York Knicks 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Utah Jazz vs New York Knicks 10:00 WITA
+#EXTINF:-1 tvg-name="Golden State Warriors vs Houston Rockets --- CH 2 11:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Golden State Warriors vs Houston Rockets --- CH 2 11:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Phoenix Suns vs Philadelphia 76ers 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs Philadelphia 76ers 10:00 WITA
+#EXTINF:-1 tvg-name="Utah Jazz vs New York Knicks --- CH 1 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Utah Jazz vs New York Knicks --- CH 1 10:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Chicago Bulls vs Boston Celtics 09:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Chicago Bulls vs Boston Celtics 09:00 WITA
+#EXTINF:-1 tvg-name="Utah Jazz vs New York Knicks --- CH 2 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Utah Jazz vs New York Knicks --- CH 2 10:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Toronto Raptors vs Washington Wizards 08:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Toronto Raptors vs Washington Wizards 08:30 WITA
+#EXTINF:-1 tvg-name="Phoenix Suns vs Philadelphia 76ers --- CH 1 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs Philadelphia 76ers --- CH 1 10:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Detroit Pistons vs New Orleans Pelicans 08:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Detroit Pistons vs New Orleans Pelicans 08:00 WITA
+#EXTINF:-1 tvg-name="Phoenix Suns vs Philadelphia 76ers --- CH 2 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs Philadelphia 76ers --- CH 2 10:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Chicago Bulls vs Boston Celtics --- CH 1 09:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Chicago Bulls vs Boston Celtics --- CH 1 09:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Chicago Bulls vs Boston Celtics --- CH 2 09:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Chicago Bulls vs Boston Celtics --- CH 2 09:00 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Toronto Raptors vs Washington Wizards --- CH 1 08:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Toronto Raptors vs Washington Wizards --- CH 1 08:30 WITA
+https://bandeltv.xyz/film/waitng_event_gemini.mp4
+#EXTINF:-1 tvg-name="Toronto Raptors vs Washington Wizards --- CH 2 08:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Toronto Raptors vs Washington Wizards --- CH 2 08:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Los Angeles Kings vs Toronto Maple Leafs 11:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Los Angeles Kings vs Toronto Maple Leafs 11:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
@@ -42,6 +60,4 @@ https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Duke vs Georgia Tech 08:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="Upcoming",Duke vs Georgia Tech 08:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Boston Bruins vs Edmonton Oilers 08:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Boston Bruins vs Edmonton Oilers 08:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Florida Panthers vs Buffalo Sabres 08:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Florida Panthers vs Buffalo Sabres 08:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
