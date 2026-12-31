@@ -20,6 +20,11 @@ https://play.hystreamer.com/live/5009850.m3u8?expire=1798747869&sign=e06c53413bf
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010868.m3u8?expire=1798747838&sign=9ea618b50fcf0cf84ae913ffe6925eca
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ittihad vs Al Taawoun (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798749090&sign=c6d157114a71ba5e7c112154a7256f54
 
 #----- Oman Professional League -----
 
