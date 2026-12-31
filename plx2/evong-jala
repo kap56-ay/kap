@@ -1,28 +1,10 @@
 #EXTM3U
-#----- Saudi Professional League -----
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ittihad vs Al Taawoun (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798756291&sign=31a8198cf865beed6583cb03b966c021
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ittihad vs Al Taawoun (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011490.m3u8?expire=1798755022&sign=3e71a374171cec978ba9a6fbd4022b22
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ittihad vs Al Taawoun (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798755069&sign=f7e29b791e4a37839fd1d9d80e060523
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ittihad vs Al Taawoun (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798755086&sign=8bc2cf497c1b58e2dbeb74bb76c42e35
-
 #----- Jamaica Premier League -----
 
 #----- Australia A-League -----
 
+#----- Saudi Professional League -----
+
 #----- English Premier League -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
