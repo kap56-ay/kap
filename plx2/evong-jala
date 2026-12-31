@@ -1,16 +1,4 @@
 #EXTM3U
-#----- Jamaica Premier League -----
-#EXTGRP:Jamaica Premier League
-#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cavalier FC vs Mount Pleasant FA (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798766387&sign=72455d4075e175aa3b24fd83361ea1fb
-#EXTGRP:Jamaica Premier League
-#EXTINF:-1 group-title="Jamaica Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cavalier FC vs Mount Pleasant FA (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011492.m3u8?expire=1798767803&sign=313e43ff4bbe74d50e337cb00cb7b7ae
-
 #----- Australia A-League -----
 
 #----- English Football League Championship -----
@@ -18,3 +6,5 @@ https://play.hystreamer.com/live/5011492.m3u8?expire=1798767803&sign=313e43ff4bb
 #----- Saudi Professional League -----
 
 #----- English Premier League -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
