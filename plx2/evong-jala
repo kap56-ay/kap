@@ -1,11 +1,4 @@
 #EXTM3U
-#----- Egyptian Scores Cup -----
-#EXTGRP:Egyptian Scores Cup
-#EXTINF:-1 group-title="Egyptian Scores Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ahly FC vs Petrojet (ECA)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011508.m3u8?expire=1798835856&sign=5c8daac0509c0b7bf5747ab2c03be475
-
 #----- Qatar Amir Cup -----
 
 #----- Saudi Professional League -----
@@ -23,7 +16,7 @@ https://play.hystreamer.com/live/5011511.m3u8?expire=1798837014&sign=083fa56095a
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al Hilal (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798835567&sign=b7ee6e9b95ce52308522f298a05d11ce
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798839168&sign=a8decedf3e97b8d5c570a951e314f93f
 #EXTGRP:Saudi Professional League
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al Hilal (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
