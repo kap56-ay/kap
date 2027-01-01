@@ -1,5 +1,29 @@
 #EXTM3U
 #----- Australia A-League -----
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Auckland FC vs Adelaide United (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798785963&sign=080af223fab94a22776bfdb49f28fe30
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Auckland FC vs Adelaide United (Mr Yap)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010907.m3u8?expire=1798789192&sign=ccd7bd420f933428a5dc741a9490cf08
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Auckland FC vs Adelaide United (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011497.m3u8?expire=1798789128&sign=0e649829de1468769476d809fd83baa0
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Auckland FC vs Adelaide United (Maman)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010897.m3u8?expire=1798786546&sign=d65a2846a607ab9349b30904e59ac914
+
+#----- Japanese Emperor's Cup -----
+
+#----- Chinese Hong Kong Premier League -----
 
 #----- English Football League Championship -----
 
@@ -8,5 +32,3 @@
 #----- Welsh Premier League -----
 
 #----- English Premier League -----
-#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
-https://bandeltv.xyz/waitng_event_gemini.mp4
