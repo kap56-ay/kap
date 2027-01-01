@@ -1,11 +1,4 @@
 #EXTM3U
-#----- English Premier League -----
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Leeds United vs Everton (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798853788&sign=699e14d666257a2b68300e789c783095
-
 #----- Australia A-League -----
 
 #----- Australia W-League -----
@@ -16,6 +9,8 @@ https://play.hystreamer.com/live/5010878.m3u8?expire=1798853788&sign=699e14d6662
 
 #----- Malaysian Super League -----
 
+#----- English Premier League -----
+
 #----- Spanish Segunda Division -----
 
 #----- Italian Serie A -----
@@ -25,3 +20,5 @@ https://play.hystreamer.com/live/5010878.m3u8?expire=1798853788&sign=699e14d6662
 #----- French Ligue 1 -----
 
 #----- Portuguese Primeria Liga -----
+#EXTINF:-1 tvg-logo="https://bandeltv.xyz/logo/600.PNG" group-title="UPCOMMING JALA",Waiting event
+https://bandeltv.xyz/waitng_event_gemini.mp4
