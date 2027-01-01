@@ -22,6 +22,16 @@ https://play.hystreamer.com/live/5011497.m3u8?expire=1798789128&sign=0e649829de1
 https://play.hystreamer.com/live/5010897.m3u8?expire=1798790147&sign=66b526902c2e620535346cc9f645cc92
 
 #----- Japanese Emperor's Cup -----
+#EXTGRP:Japanese Emperor's Cup
+#EXTINF:-1 group-title="Japanese Emperor's Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kashima Antlers vs Gamba Osaka (Kun Kun)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798791709&sign=de208b8835d98120f6ff9a0c4bff8bf3
+#EXTGRP:Japanese Emperor's Cup
+#EXTINF:-1 group-title="Japanese Emperor's Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kashima Antlers vs Gamba Osaka (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798791624&sign=6e551ebf836a6abe9829d7a20169a997
 
 #----- Chinese Hong Kong Premier League -----
 
