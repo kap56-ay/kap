@@ -1,56 +1,25 @@
 #EXTM3U
-#----- Saudi Professional League -----
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al Hilal (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798840859&sign=28576a72ae2118c3e155e944e97a84a4
-
-#----- Welsh Premier League -----
-#EXTGRP:Welsh Premier League
-#EXTINF:-1 group-title="Welsh Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Colwyn Bay vs Caernarfon (Queeny)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010881.m3u8?expire=1798840721&sign=0bdd6b51cc0e1f3e94fb21989a3c344f
-#EXTGRP:Welsh Premier League
-#EXTINF:-1 group-title="Welsh Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Colwyn Bay vs Caernarfon (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011512.m3u8?expire=1798840536&sign=01293ab7d91f4b4305a2804fc8e7f6d2
-#EXTGRP:Welsh Premier League
-#EXTINF:-1 group-title="Welsh Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Colwyn Bay vs Caernarfon (Bang Gondrong)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798839959&sign=3a6af096104cc601c66933c8aeb70fdb
-#EXTGRP:Welsh Premier League
-#EXTINF:-1 group-title="Welsh Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Colwyn Bay vs Caernarfon (Bang Tejo)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011507.m3u8?expire=1798842053&sign=0696360445bdbe0923b59e7178255f48
-
-#----- English Football League Championship -----
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798839932&sign=8db9b77d313bc0aa688d6367803c9e08
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011513.m3u8?expire=1798841427&sign=c6a5f38b756fac486329f2ef4cef1903
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Bang Ucok)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010883.m3u8?expire=1798841512&sign=3dafe4063cddecc10df17a7be7cf1cfe
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798842387&sign=d5acb047e6ee12994ea33691af7d4dc9
-
 #----- English Premier League -----
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Leeds United vs Everton (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798843704&sign=707aeb0cd6e2b3df6ccce141b4018d1e
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Leeds United vs Everton (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011514.m3u8?expire=1798845472&sign=45f33ad3c9345b1027540538c51fa325
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Leeds United vs Everton (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798846226&sign=9387d399d5e92e74e6e7ffdce3f1413b
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Leeds United vs Everton (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798846248&sign=000ea6fbffae690d2e1dc512a97868e3
 
 #----- Australia A-League -----
 
@@ -58,12 +27,16 @@ https://play.hystreamer.com/live/5010876.m3u8?expire=1798842387&sign=d5acb047e6e
 
 #----- Chinese Hong Kong Premier League -----
 
+#----- Vietnam National Cup -----
+
 #----- Malaysian Super League -----
 
 #----- Spanish Segunda Division -----
 
-#----- Spanish La Liga -----
-
 #----- Italian Serie A -----
 
+#----- Spanish La Liga -----
+
 #----- French Ligue 1 -----
+
+#----- Portuguese Primeria Liga -----
