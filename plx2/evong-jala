@@ -1,21 +1,4 @@
 #EXTM3U
-#----- English Football League Championship -----
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Derby County vs Blackburn Rovers (Bang Ucok)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010883.m3u8?expire=1798835691&sign=e011613a38050e81207f3b56743e7b00
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798836329&sign=e4139073186309d3b8ae41f30db7fb6b
-#EXTGRP:English Football League Championship
-#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798835184&sign=3164701903f5f99ec24c200da25dacf1
-
 #----- Egyptian Scores Cup -----
 #EXTGRP:Egyptian Scores Cup
 #EXTINF:-1 group-title="Egyptian Scores Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ahly FC vs Petrojet (ECA)
@@ -45,7 +28,7 @@ https://play.hystreamer.com/live/5009850.m3u8?expire=1798835567&sign=b7ee6e9b95c
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al Hilal (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798833658&sign=9ed38ce57595edbcb8ecd70e8cd2c7b2
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798837258&sign=1503a4b603d54cf0f86f8171c6958569
 
 #----- Welsh Premier League -----
 #EXTGRP:Welsh Premier League
@@ -68,6 +51,28 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798836358&sign=11b50692948
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011507.m3u8?expire=1798834846&sign=2436c3f85efee5217bcd7f785bc3f865
+
+#----- English Football League Championship -----
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798836329&sign=e4139073186309d3b8ae41f30db7fb6b
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011513.m3u8?expire=1798837825&sign=dd44a9fe1e53817a28c213b5c76fcdbe
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798837911&sign=7f560740ac8d2ad84471bda38d9d1f2f
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Burnley vs Sheffield United (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798835184&sign=3164701903f5f99ec24c200da25dacf1
 
 #----- English Premier League -----
 
