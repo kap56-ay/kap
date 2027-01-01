@@ -9,6 +9,16 @@ http://193.47.62.55/hls/NNNN.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/NNNNX.m3u8
+#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks --- CH 1 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Phoenix Suns vs New York Knicks --- CH 1 10:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/OPPPA.m3u8
+#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks --- CH 2 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Phoenix Suns vs New York Knicks --- CH 2 10:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8
 #EXTINF:-1 tvg-name="Oklahoma City Thunder vs Miami Heat --- CH 1 09:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Oklahoma City Thunder vs Miami Heat --- CH 1 09:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -39,6 +49,11 @@ http://193.47.62.41/hls/OPPP.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8
+#EXTINF:-1 tvg-name="Dallas Stars vs New York Rangers 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Dallas Stars vs New York Rangers 10:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8
 #EXTINF:-1 tvg-name="USA U20 vs Sweden U20 --- CH 1 09:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Hockey World Cup U20",USA U20 vs Sweden U20 --- CH 1 09:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -99,9 +114,3 @@ https://live-ng.kinescopecdn.net/b05df00e-4cfe-42fa-97d4-63b60da0ca92/master.m3u
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.41/hls/S777a.m3u8
-#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks --- CH 1 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs New York Knicks --- CH 1 10:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks --- CH 2 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Phoenix Suns vs New York Knicks --- CH 2 10:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Dallas Stars vs New York Rangers 10:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Dallas Stars vs New York Rangers 10:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
