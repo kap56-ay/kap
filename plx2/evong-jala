@@ -1,34 +1,63 @@
 #EXTM3U
 #----- Saudi Professional League -----
 #EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798825523&sign=2fc2998a83e7f71483cfe6f5d9420088
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011505.m3u8?expire=1798828295&sign=ea1b39f89ebd0af8e691ea4351b609aa
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Bang Ucok)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010883.m3u8?expire=1798828490&sign=ba99a465c585cc95edc8aeb713435fef
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798827979&sign=7c66afb5d40248efd6158b01b0cf715b
-#EXTGRP:Saudi Professional League
 #EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Neom SC vs Al Ahli SC (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011506.m3u8?expire=1798827519&sign=5c6e5661da60e5fdd01dfc7ba5f3d129
+https://play.hystreamer.com/live/5011506.m3u8?expire=1798831120&sign=f30120bf242e1ae62ecee5f027687f91
+
+#----- English Football League One -----
+
+#----- English Football League Two -----
 
 #----- English Football League Championship -----
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bristol City vs West Ham United (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798829126&sign=25be3179ba8fc041fb16b5acf81e6a47
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bristol City vs West Ham United (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011510.m3u8?expire=1798829094&sign=f664e5c637c734cb07cee8662a94eb49
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bristol City vs West Ham United (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798831582&sign=493dbb970fc298652560b5763427a005
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Derby County vs Blackburn Rovers (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798828490&sign=ba99a465c585cc95edc8aeb713435fef
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Norwich City vs Lincoln City (Queeny)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010881.m3u8?expire=1798829099&sign=7e82b54cc4c431aa7a0d9ed2a7b99021
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Watford vs Queens Park Rangers (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011507.m3u8?expire=1798831243&sign=8392b941aabc58d8520eac622bdbd29b
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", West Bromwich Albion vs Stoke City (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011509.m3u8?expire=1798828821&sign=d778937023104a3f079d748191e6f776
+#EXTGRP:English Football League Championship
+#EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Southampton vs Cardiff City (Bang Gondrong)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798829157&sign=6c1327cc90900b2594fd1c7051ed288c
 
 #----- Egyptian Scores Cup -----
+#EXTGRP:Egyptian Scores Cup
+#EXTINF:-1 group-title="Egyptian Scores Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Ahly FC vs Petrojet (ECA)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011508.m3u8?expire=1798828652&sign=bc9ac843e99c04e8c4f8de45eb66f227
 
 #----- Welsh Premier League -----
 
