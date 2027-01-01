@@ -1,33 +1,45 @@
 #EXTM3U
-#----- Japanese Emperor's Cup -----
-#EXTGRP:Japanese Emperor's Cup
-#EXTINF:-1 group-title="Japanese Emperor's Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kashima Antlers vs Gamba Osaka (Kun Kun)
+#----- Saudi Professional League -----
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798798911&sign=0b57d358d5c5d21408990a7a9ee60542
-#EXTGRP:Japanese Emperor's Cup
-#EXTINF:-1 group-title="Japanese Emperor's Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kashima Antlers vs Gamba Osaka (Bang Rolly)
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798825523&sign=2fc2998a83e7f71483cfe6f5d9420088
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798798825&sign=cb90d0ead1fd5f4305c12d005ec2c671
-
-#----- Australia W-League -----
-#EXTGRP:Australia W-League
-#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Newcastle Jets Women vs Wellington Phoenix Women (ECA)
+https://play.hystreamer.com/live/5011505.m3u8?expire=1798828295&sign=ea1b39f89ebd0af8e691ea4351b609aa
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Bang Ucok)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011501.m3u8?expire=1798800080&sign=b8c4b65e402a0ab95fad9fbe88c4c253
-
-#----- Sichuan City Football League -----
-
-#----- Chinese Hong Kong Premier League -----
-
-#----- Australia A-League -----
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798828490&sign=ba99a465c585cc95edc8aeb713435fef
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Abha vs Al Fateh (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798827979&sign=7c66afb5d40248efd6158b01b0cf715b
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Neom SC vs Al Ahli SC (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011506.m3u8?expire=1798827519&sign=5c6e5661da60e5fdd01dfc7ba5f3d129
 
 #----- English Football League Championship -----
 
-#----- Saudi Professional League -----
+#----- Egyptian Scores Cup -----
 
 #----- Welsh Premier League -----
 
 #----- English Premier League -----
+
+#----- Australia A-League -----
+
+#----- Australia W-League -----
+
+#----- Chinese Hong Kong Premier League -----
+
+#----- Spanish Segunda Division -----
+
+#----- Spanish La Liga -----
