@@ -1,13 +1,23 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 1" tvg-logo="https://www.visionplus.id/images/repository/559/868559-SNAPSHOT-m.jpg" group-title="United Cup",United Cup 2027: Day 1 [01 Jan 2027 08:30 WIB]
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
+
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Rayo Vallecano vs Atletico Madrid" tvg-logo="https://www.visionplus.id/images/repository/033/868033-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Rayo Vallecano vs Atletico Madrid [02 Jan 2027 19:55 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Levante vs Valencia" tvg-logo="https://www.visionplus.id/images/repository/069/868069-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Levante vs Valencia [02 Jan 2027 22:10 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -15,9 +25,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Sociedad vs Osasuna" tvg-logo="https://www.visionplus.id/images/repository/052/868052-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Sociedad vs Osasuna [03 Jan 2027 00:25 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -25,9 +35,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="123" tvg-name="LaLiga 2 2026/27: Granada vs Almeria" tvg-logo="https://www.visionplus.id/images/repository/121/868121-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2 2026/27: Granada vs Almeria [03 Jan 2027 02:52 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -35,9 +45,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Espanyol vs Barcelona" tvg-logo="https://www.visionplus.id/images/repository/079/868079-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Espanyol vs Barcelona [03 Jan 2027 02:55 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -45,9 +55,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Villarreal vs Sevilla" tvg-logo="https://www.visionplus.id/images/repository/087/868087-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Villarreal vs Sevilla [03 Jan 2027 19:55 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -55,9 +65,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Madrid vs Getafe" tvg-logo="https://www.visionplus.id/images/repository/106/868106-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Madrid vs Getafe [03 Jan 2027 22:10 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -65,9 +75,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="123" tvg-name="LaLiga 2026/27: Malaga vs Elche" tvg-logo="https://www.visionplus.id/images/repository/141/868141-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Malaga vs Elche [04 Jan 2027 00:25 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -75,9 +85,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Racing de Santander vs Athletic Bilbao" tvg-logo="https://www.visionplus.id/images/repository/148/868148-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Racing de Santander vs Athletic Bilbao [04 Jan 2027 00:25 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -85,9 +95,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Celta Vigo vs Deportivo" tvg-logo="https://www.visionplus.id/images/repository/157/868157-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Celta Vigo vs Deportivo [04 Jan 2027 02:55 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -95,9 +105,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="123" tvg-name="LaLiga 2 2026/27: Leganes vs Celta Fortuna" tvg-logo="https://www.visionplus.id/images/repository/170/868170-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2 2026/27: Leganes vs Celta Fortuna [05 Jan 2027 00:52 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -105,9 +115,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="122" tvg-name="LaLiga 2026/27: Real Betis vs Alaves" tvg-logo="https://www.visionplus.id/images/repository/188/868188-SNAPSHOT-m.jpg" group-title="Upcoming",LaLiga 2026/27: Real Betis vs Alaves [05 Jan 2027 02:55 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -115,9 +125,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.P68k-s1fOppYFhS-ttJlKkIr1eyexll1IyF13W0IVxE
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjIiLCJpZCI6IjEyMiIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.qBw9uw524kXBCRS2_cFom53xBTnTlqkfwPDzUxiSLWw
 
 #EXTINF:-1 tvg-id="113" tvg-name="Men's Korean V-League 2026/27: Korean Air vs Samsung Bluefangs" tvg-logo="https://www.visionplus.id/images/repository/824/842824-SNAPSHOT-m.jpg" group-title="Upcoming",Men's Korean V-League 2026/27: Korean Air vs Samsung Bluefangs [01 Jan 2027 12:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -125,9 +135,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=122&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: GS Caltex vs Soop" tvg-logo="https://www.visionplus.id/images/repository/836/842836-SNAPSHOT-m.jpg" group-title="Upcoming",Women's Korean V-League 2026/27: GS Caltex vs Soop [01 Jan 2027 14:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -145,9 +155,9 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: IBK Altos vs HK Pink Spiders" tvg-logo="https://www.visionplus.id/images/repository/119/841119-SNAPSHOT-m.jpg" group-title="Upcoming",Women's Korean V-League 2026/27: IBK Altos vs HK Pink Spiders [02 Jan 2027 14:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -165,9 +175,9 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 
 #EXTINF:-1 tvg-id="113" tvg-name="Men's Korean V-League 2026/27: Hyundai Skywalkers vs Samsung Bluefangs" tvg-logo="https://www.visionplus.id/images/repository/default.png" group-title="Upcoming",Men's Korean V-League 2026/27: Hyundai Skywalkers vs Samsung Bluefangs [05 Jan 2027 17:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -175,9 +185,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: Korea ex Corp vs Soop" tvg-logo="https://www.visionplus.id/images/repository/default.png" group-title="Upcoming",Women's Korean V-League 2026/27: Korea ex Corp vs Soop [05 Jan 2027 17:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -195,9 +205,9 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/in
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY2MTIxLCJuYmYiOjE3OTg3NjYxMjEsImV4cCI6MTc5ODc2OTcyMX0.HnS7BCX4Yjx_xA8g5-FjBTXOTlWR-9hCdGwuZQDMKTY
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMDEwIiwiaWQiOiIxMDEwIiwiaWF0IjoxNzk4NzY3MDQyLCJuYmYiOjE3OTg3NjcwNDIsImV4cCI6MTc5ODc3MDY0Mn0.uZ1nu_-7a8xnUhD4aLjBFTaSxFl-XE290yKWfJ1e1i8
 
 #EXTINF:-1 tvg-id="112" tvg-name="Women's Korean V-League 2026/27: GS Caltex vs IBK Altos" tvg-logo="https://www.visionplus.id/images/repository/108/854108-SNAPSHOT-m.jpg" group-title="Upcoming",Women's Korean V-League 2026/27: GS Caltex vs IBK Altos [06 Jan 2027 17:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -209,25 +219,15 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=1010&token=eyJ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
 
-#EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 1" tvg-logo="https://www.visionplus.id/images/repository/559/868559-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Day 1 [01 Jan 2027 08:30 WIB]
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
-
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Night 1" tvg-logo="https://www.visionplus.id/images/repository/576/868576-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Night 1 [01 Jan 2027 16:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 2" tvg-logo="https://www.visionplus.id/images/repository/587/868587-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Day 2 [02 Jan 2027 06:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -235,9 +235,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Night 2" tvg-logo="https://www.visionplus.id/images/repository/602/868602-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Night 2 [02 Jan 2027 13:30 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -245,9 +245,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 3" tvg-logo="https://www.visionplus.id/images/repository/622/868622-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Day 3 [03 Jan 2027 06:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -255,9 +255,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Night 3" tvg-logo="https://www.visionplus.id/images/repository/634/868634-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Night 3 [03 Jan 2027 13:30 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -265,9 +265,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 4" tvg-logo="https://www.visionplus.id/images/repository/643/868643-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Day 4 [04 Jan 2027 06:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -275,9 +275,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Night 4" tvg-logo="https://www.visionplus.id/images/repository/664/868664-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Night 4 [04 Jan 2027 13:30 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -285,9 +285,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 5" tvg-logo="https://www.visionplus.id/images/repository/677/868677-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Day 5 [05 Jan 2027 06:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -295,9 +295,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Night 5" tvg-logo="https://www.visionplus.id/images/repository/686/868686-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Night 5 [05 Jan 2027 13:30 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -305,9 +305,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Day 6" tvg-logo="https://www.visionplus.id/images/repository/709/868709-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Day 6 [06 Jan 2027 06:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -315,9 +315,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 
 #EXTINF:-1 tvg-id="123" tvg-name="United Cup 2027: Night 6 QF (L)" tvg-logo="https://www.visionplus.id/images/repository/715/868715-SNAPSHOT-m.jpg" group-title="Upcoming",United Cup 2027: Night 6 QF (L) [06 Jan 2027 16:00 WIB]
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -325,6 +325,6 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NjEyMSwibmJmIjoxNzk4NzY2MTIxLCJleHAiOjE3OTg3Njk3MjF9.nY4lHEbEyfH60OLG0k7k4lbf8TRDr05te4CGTLq-76M
+https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=123&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiIxMjMiLCJpZCI6IjEyMyIsImlhdCI6MTc5ODc2NzA0MiwibmJmIjoxNzk4NzY3MDQyLCJleHAiOjE3OTg3NzA2NDJ9.g3yify_Ja9QxYgCEobOh34aFUzUMniptRs_WD8p_Q3U
