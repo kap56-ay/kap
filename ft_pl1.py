@@ -40,8 +40,12 @@ def load_entries():
     raw = os.environ.get("PLAYLISTS_JSON", "").strip()
     if not raw:
         return DEFAULT_ENTRIES
-    data = json.loads(raw)
-    return [(item["name"], item["url"]) for item in data]
+    try:
+        data = json.loads(raw)
+        return [(item["name"], item["url"]) for item in data if item.get("name") and item.get("url")]
+    except Exception as e:
+        print(f"WARN: PLAYLISTS_JSON tidak valid ({e}), fallback ke DEFAULT_ENTRIES.")
+        return DEFAULT_ENTRIES
 
 
 def fetch_one(name, url, out_path):
@@ -57,12 +61,18 @@ def fetch_one(name, url, out_path):
             "-H", "Connection: keep-alive",
             url, "-o", tmp_path,
         ]
-        res = subprocess.run(cmd, capture_output=True, text=True)
-        if res.returncode == 0:
+        try:
+            res = subprocess.run(cmd, capture_output=True, text=True)
+        except OSError as e:
+            last_err = str(e)
+            res = None
+
+        if res is not None and res.returncode == 0:
             break
 
-        err_lines = [line.strip() for line in (res.stderr or "").splitlines() if line.strip()]
-        last_err = err_lines[-1] if err_lines else f"exit code {res.returncode}"
+        if res is not None:
+            err_lines = [line.strip() for line in (res.stderr or "").splitlines() if line.strip()]
+            last_err = err_lines[-1] if err_lines else f"exit code {res.returncode}"
 
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
@@ -92,6 +102,16 @@ def fetch_one(name, url, out_path):
     return True
 
 
+def should_fail_on_partial():
+    strict = os.environ.get("STRICT_FAIL", "").strip().lower()
+    if strict in ("1", "true", "yes"):
+        return True
+    allow_raw = os.environ.get("ALLOW_PARTIAL_FAIL", "").strip().lower()
+    if allow_raw in ("0", "false", "no"):
+        return True
+    return False
+
+
 def main():
     os.makedirs("plx2", exist_ok=True)
     entries = load_entries()
@@ -101,7 +121,13 @@ def main():
     for name, url in entries:
         out_path = os.path.join("plx2", f"{name}")
         print(f"Fetching {name}...")
-        if fetch_one(name, url, out_path):
+        try:
+            ok = fetch_one(name, url, out_path)
+        except Exception as e:
+            print(f"ERROR tak terduga pada {name}: {e}")
+            ok = False
+
+        if ok:
             ok_items.append(name)
         else:
             failed_items.append((name, url))
@@ -112,9 +138,10 @@ def main():
         for name, url in failed_items:
             print(f"  - {name}: {url}")
 
-        allow_partial = os.environ.get("ALLOW_PARTIAL_FAIL", "").strip().lower() in ("1", "true", "yes")
-        if not allow_partial:
+        if should_fail_on_partial():
             sys.exit(1)
+
+    sys.exit(0)
 
 
 if __name__ == "__main__":
