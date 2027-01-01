@@ -1,11 +1,4 @@
 #EXTM3U
-#----- Saudi Professional League -----
-#EXTGRP:Saudi Professional League
-#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Neom SC vs Al Ahli SC (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011506.m3u8?expire=1798831120&sign=f30120bf242e1ae62ecee5f027687f91
-
 #----- English Football League One -----
 
 #----- English Football League Two -----
@@ -15,7 +8,7 @@ https://play.hystreamer.com/live/5011506.m3u8?expire=1798831120&sign=f30120bf242
 #EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bristol City vs West Ham United (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798829126&sign=25be3179ba8fc041fb16b5acf81e6a47
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798832729&sign=32c0a104c15b2408a06bfa58996c3ae2
 #EXTGRP:English Football League Championship
 #EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bristol City vs West Ham United (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -50,7 +43,7 @@ https://play.hystreamer.com/live/5011509.m3u8?expire=1798832422&sign=fedfa2a5acf
 #EXTINF:-1 group-title="English Football League Championship" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Southampton vs Cardiff City (Bang Gondrong)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798829157&sign=6c1327cc90900b2594fd1c7051ed288c
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798832758&sign=be6939fa818d808597615f81d0422949
 
 #----- Egyptian Scores Cup -----
 #EXTGRP:Egyptian Scores Cup
@@ -58,6 +51,20 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798829157&sign=6c1327cc909
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011508.m3u8?expire=1798832255&sign=e55b0003d81f42cc752d6af2b032dba6
+
+#----- Qatar Amir Cup -----
+
+#----- Saudi Professional League -----
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al Hilal (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798832829&sign=edfea67513b8bc171c781d31ae9a8172
+#EXTGRP:Saudi Professional League
+#EXTINF:-1 group-title="Saudi Professional League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Al Nassr vs Al Hilal (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011511.m3u8?expire=1798833413&sign=d2087b07237c4a0e79d0d82c3ee55b69
 
 #----- Welsh Premier League -----
 
