@@ -1,6 +1,8 @@
 #EXTM3U
 #----- Bangladesh Premier League -----
 
+#----- Myanmar Professional League -----
+
 #----- Cambodian League 2 -----
 
 #----- Guangdong Football Champions League -----
@@ -10,7 +12,7 @@
 #EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Robin Hood)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798893323&sign=fe588289e943e42d2ca805edb922ee1d
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798896925&sign=c0c5eb296f18704554c714dba4c45d97
 #EXTGRP:Australia A-League
 #EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Bang Samson)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -27,9 +29,17 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798895349&sign=ef9e9642ce2
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010867.m3u8?expire=1798894571&sign=a329a6d18b63c68dda58448dde42628a
 
-#----- Myanmar Professional League -----
-
 #----- Chinese Hong Kong Premier League -----
+#EXTGRP:Chinese Hong Kong Premier League
+#EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kowloon City vs Sha Tin (Mochi)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010599.m3u8?expire=1798896847&sign=c5c6835d67321cdfa9c209612adb695b
+#EXTGRP:Chinese Hong Kong Premier League
+#EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kowloon City vs Sha Tin (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011519.m3u8?expire=1798897120&sign=c52bfefdb89b94a662dca8f191030649
 
 #----- Vietnam National Cup -----
 
