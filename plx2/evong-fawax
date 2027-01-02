@@ -3,12 +3,12 @@
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.41/hls/GFFXF.m3u8
+http://193.47.62.41/hls/GFFXXF.m3u8
 #EXTINF:-1 tvg-name="Brighton vs Manchester United --- CH 2 20:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Brighton vs Manchester United --- CH 2 20:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798896583-0-0-5641fb5dc62c396fb6ed9a12cab77c2b&token=a6d3dac68b16bf34&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798900073-0-0-32a59b1c9690a769cf8a05e79a4c8ecb&token=44b173e1eec80af0&device=4&platform=rrty
 #EXTINF:-1 tvg-name="Dundee FC vs Dundee Utd --- CH 1 20:30 WITA" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="Scottish Premiership",Dundee FC vs Dundee Utd --- CH 1 20:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -18,7 +18,67 @@ http://193.47.62.55/hls/J111AAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4557680_gqzm.m3u8?auth_key=1798896583-0-0-5b275f1364bfb1ecb520e698a53d96e5&token=339673a5a23d508a&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4557680_gqzm.m3u8?auth_key=1798900073-0-0-e186a50e5a18a68f12c632fdbb87ef1e&token=711a04198aa7c9c5&device=4&platform=rrty
+#EXTINF:-1 tvg-name="Stade Rochelais vs Section Paloise 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Stade Rochelais vs Section Paloise 21:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111AAAAAQ.m3u8
+#EXTINF:-1 tvg-name="Al Faisaly vs Al Riyadh 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Saudi Premier League",Al Faisaly vs Al Riyadh 21:30 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111AAAAA.m3u8
+#EXTINF:-1 tvg-name="Tour de Ski World Cup 21:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Tour de Ski",Tour de Ski World Cup 21:15 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/HNNN.m3u8
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid --- CH 1 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Rayo Vallecano vs Atletico Madrid --- CH 1 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111AAAA.m3u8
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid --- CH 2 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Rayo Vallecano vs Atletico Madrid --- CH 2 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798898339-0-0-07028f38d9b345c61de6b01a25b4f21b&token=e4da6d5ed4141c03&device=4&platform=rrty
+#EXTINF:-1 tvg-name="Eibar vs Real Sociedad B 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Spanish Segunda Liga",Eibar vs Real Sociedad B 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111AA.m3u8
+#EXTINF:-1 tvg-name="Chipukizi vs Dodoma Jiji 21:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Tanzania Cup",Chipukizi vs Dodoma Jiji 21:15 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/dddda.m3u8
+#EXTINF:-1 tvg-name="Namungo vs Singida Black Stars 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Tanzania Ligi Kuu Bara",Namungo vs Singida Black Stars 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111AAA.m3u8
+#EXTINF:-1 tvg-name="Wealdstone vs Aldershot 21:00 WITA" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="English National League",Wealdstone vs Aldershot 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111A.m3u8
+#EXTINF:-1 tvg-name="Selangor vs Kelantan Red Warrior 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Malaysia Super League",Selangor vs Kelantan Red Warrior 21:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/KK111.m3u8
+#EXTINF:-1 tvg-name="United FC vs Al Ain 20:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="UAE League",United FC vs Al Ain 20:55 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/J111AAAAAA.m3u8
+#EXTINF:-1 tvg-name="Al Dhafra vs Ajman 20:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="UAE League",Al Dhafra vs Ajman 20:55 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/J111AAAAA.m3u8
 #EXTINF:-1 tvg-name="Melaka FC vs Terengganu 20:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Malaysia Super League",Melaka FC vs Terengganu 20:15 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -38,7 +98,7 @@ http://193.47.62.55/hls/J111AA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549214_gqzm.m3u8?auth_key=1798895203-0-0-70a374e24f9227781983082c409bc7bc&token=68ccd4f8f0767813&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549214_gqzm.m3u8?auth_key=1798898707-0-0-b38ad8c47e8c18470b610fb606e5130a&token=e3705d27c2e5dd79&device=4&platform=rrty
 #EXTINF:-1 tvg-name="Snooker Championship League --- Table 1 19:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker Championship League --- Table 1 19:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -49,31 +109,20 @@ http://193.47.62.55/hls/J111A.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/J111.m3u8
-#EXTINF:-1 tvg-name="Tour de Ski World Cup 17:25 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Tour de Ski",Tour de Ski World Cup 17:25 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/HNNN.m3u8
 #EXTINF:-1 tvg-name="Tennis United Cup" tvg-logo="https://pbs.twimg.com/profile_images/1585723234787508224/kvjrC1WN.jpg" group-title="Tennis --:--",Tennis United Cup
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-name="Stade Rochelais vs Section Paloise 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Upcoming",Stade Rochelais vs Section Paloise 21:30 WITA
+#EXTINF:-1 tvg-name="Al Diriyah vs Al Shabab 22:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Diriyah vs Al Shabab 22:55 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Al Faisaly vs Al Riyadh 21:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Upcoming",Al Faisaly vs Al Riyadh 21:30 WITA
+#EXTINF:-1 tvg-name="Lulea vs IF Bjorkloven 22:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Upcoming",Lulea vs IF Bjorkloven 22:15 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Upcoming",Rayo Vallecano vs Atletico Madrid 21:00 WITA
+#EXTINF:-1 tvg-name="Farjestad vs Timra 22:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Upcoming",Farjestad vs Timra 22:15 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Eibar vs Real Sociedad B 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Upcoming",Eibar vs Real Sociedad B 21:00 WITA
+#EXTINF:-1 tvg-name="Djurgarden vs Malmo 22:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Upcoming",Djurgarden vs Malmo 22:15 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Namungo vs Singida Black Stars 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Upcoming",Namungo vs Singida Black Stars 21:00 WITA
+#EXTINF:-1 tvg-name="Torino vs Venezia 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Upcoming",Torino vs Venezia 22:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Wealdstone vs Aldershot 21:00 WITA" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="Upcoming",Wealdstone vs Aldershot 21:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Selangor vs Kelantan Red Warrior 21:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Upcoming",Selangor vs Kelantan Red Warrior 21:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="United FC vs Al Ain 20:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Upcoming",United FC vs Al Ain 20:55 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Al Dhafra vs Ajman 20:55 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Upcoming",Al Dhafra vs Ajman 20:55 WITA
+#EXTINF:-1 tvg-name="Fiorentina vs Lazio 22:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Upcoming",Fiorentina vs Lazio 22:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
