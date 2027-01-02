@@ -3,7 +3,7 @@
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.41/hls/HYHYHY.m3u8
+http://193.47.62.41/hls/HYHYHYX.m3u8
 #EXTINF:-1 tvg-name="Bournemouth vs Aston Villa --- CH 2 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Bournemouth vs Aston Villa --- CH 2 01:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -29,6 +29,71 @@ http://193.47.62.50/hls/KR555AAAAQ.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/J999AAAQQQQ.m3u8
+#EXTINF:-1 tvg-name="Charlotte Hornets vs Cleveland Cavaliers --- CH 1 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Charlotte Hornets vs Cleveland Cavaliers --- CH 1 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ITTTA.m3u8
+#EXTINF:-1 tvg-name="Charlotte Hornets vs Cleveland Cavaliers --- CH 2 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Charlotte Hornets vs Cleveland Cavaliers --- CH 2 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/b3172921-5e1a-4243-94ff-ce7a8a6ae103/master.m3u8
+#EXTINF:-1 tvg-name="Finland U20 vs Switzerland U20 --- CH 1 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Hockey World Cup U20",Finland U20 vs Switzerland U20 --- CH 1 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ITTT.m3u8
+#EXTINF:-1 tvg-name="Finland U20 vs Switzerland U20 --- CH 2 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Hockey World Cup U20",Finland U20 vs Switzerland U20 --- CH 2 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/cc5419b4-2765-475e-8b72-ec3cb1fb4982/master.m3u8
+#EXTINF:-1 tvg-name="Florida Panthers vs Montreal Canadiens 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="NHL Hockey",Florida Panthers vs Montreal Canadiens 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live-ng.kinescopecdn.net/caa9c021-7877-4278-8020-0c722b50b203/master.m3u8
+#EXTINF:-1 tvg-name="Rodez vs Red Star 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="France Ligue 2",Rodez vs Red Star 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666AAAQQQA.m3u8
+#EXTINF:-1 tvg-name="Montpellier vs Guingamp 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="France Ligue 2",Montpellier vs Guingamp 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666AAAA.m3u8
+#EXTINF:-1 tvg-name="Grenoble vs Sochaux 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="France Ligue 2",Grenoble vs Sochaux 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666AAA.m3u8
+#EXTINF:-1 tvg-name="Dunkerque vs Boulogne 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="France Ligue 2",Dunkerque vs Boulogne 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666AA.m3u8
+#EXTINF:-1 tvg-name="Dijon vs Nantes 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="France Ligue 2",Dijon vs Nantes 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666A.m3u8
+#EXTINF:-1 tvg-name="Clermont vs Pau FC 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="France Ligue 2",Clermont vs Pau FC 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666.m3u8
+#EXTINF:-1 tvg-name="Widad Temara vs Difaa El Jadidi 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Morocco Botola Pro",Widad Temara vs Difaa El Jadidi 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666AAAQQA.m3u8
+#EXTINF:-1 tvg-name="Renaissance Zemamra vs Moghreb Tetouan 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Morocco Botola Pro",Renaissance Zemamra vs Moghreb Tetouan 02:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/NNN666AAAQA.m3u8
 #EXTINF:-1 tvg-name="Real Sociedad vs Osasuna --- CH 1 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Real Sociedad vs Osasuna --- CH 1 01:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -119,32 +184,6 @@ http://193.47.62.55/hls/J999AAAQQ.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.55/hls/J999AAAQ.m3u8
-#EXTINF:-1 tvg-name="Charlotte Hornets vs Cleveland Cavaliers --- CH 1 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Charlotte Hornets vs Cleveland Cavaliers --- CH 1 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Charlotte Hornets vs Cleveland Cavaliers --- CH 2 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Upcoming",Charlotte Hornets vs Cleveland Cavaliers --- CH 2 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Finland U20 vs Switzerland U20 --- CH 1 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Finland U20 vs Switzerland U20 --- CH 1 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Finland U20 vs Switzerland U20 --- CH 2 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Finland U20 vs Switzerland U20 --- CH 2 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Florida Panthers vs Montreal Canadiens 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="Upcoming",Florida Panthers vs Montreal Canadiens 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Rodez vs Red Star 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="Upcoming",Rodez vs Red Star 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Montpellier vs Guingamp 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="Upcoming",Montpellier vs Guingamp 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Grenoble vs Sochaux 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="Upcoming",Grenoble vs Sochaux 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Dunkerque vs Boulogne 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="Upcoming",Dunkerque vs Boulogne 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Dijon vs Nantes 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="Upcoming",Dijon vs Nantes 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Clermont vs Pau FC 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="Upcoming",Clermont vs Pau FC 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Widad Temara vs Difaa El Jadidi 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Upcoming",Widad Temara vs Difaa El Jadidi 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Renaissance Zemamra vs Moghreb Tetouan 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Upcoming",Renaissance Zemamra vs Moghreb Tetouan 02:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Stade Francais Paris vs Castres Olympique 23:35 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Upcoming",Stade Francais Paris vs Castres Olympique 23:35 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Lyon vs Racing 92 23:35 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Upcoming",Lyon vs Racing 92 23:35 WITA
