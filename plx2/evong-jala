@@ -44,6 +44,16 @@ https://play.hystreamer.com/live/5011520.m3u8?expire=1798900796&sign=43032e8143f
 
 #----- Italian Serie A -----
 #EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cagliari vs Genoa (Robin Hood)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798902659&sign=66005a4058c18b046f35aff95323b458
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cagliari vs Genoa (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798902630&sign=e7cbdda56cb7b1a6df046e6211c79fbd
+#EXTGRP:Italian Serie A
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cagliari vs Genoa (Kun Kun)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
