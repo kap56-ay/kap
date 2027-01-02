@@ -1,53 +1,4 @@
 #EXTM3U
-#----- Malaysian Super League -----
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Bang Tejo)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011521.m3u8?expire=1798912249&sign=ab172160ac158d30ecbbcc03076f2f5f
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Om Jon)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010876.m3u8?expire=1798913557&sign=b93ff8a9f75f14be69b46bb0d6ac8a4a
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Mang Ujang)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007611.m3u8?expire=1798910551&sign=0f58e21601123634709274ddfcdb95cf
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Selangor FC vs Kelantan Red Warrior (Queeny)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010881.m3u8?expire=1798911833&sign=c2fb32d2f7b5989fb2846181763d669a
-#EXTGRP:Malaysian Super League
-#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Selangor FC vs Kelantan Red Warrior (Bang Wade)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011527.m3u8?expire=1798911437&sign=1de6477739e34ecdb3ea0f1017e9f6c5
-
-#----- English Premier League -----
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brighton Hove Albion vs Manchester United (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011522.m3u8?expire=1798911755&sign=fc52ab6bd9e2c77b61260323bd88b108
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brighton Hove Albion vs Manchester United (Bang Doel)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011523.m3u8?expire=1798912883&sign=c67fa0c3372deda53c66b725aebfebed
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brighton Hove Albion vs Manchester United (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798913598&sign=61c829b775c004cd5733c6efbf0e081c
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brighton Hove Albion vs Manchester United (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798912824&sign=b2cdc08c61192d9b4212de77e9583f13
-
 #----- United Arab Emirates Adnoc Pro-League -----
 
 #----- Spanish La Liga -----
@@ -55,7 +6,7 @@ https://play.hystreamer.com/live/5010868.m3u8?expire=1798912824&sign=b2cdc08c611
 #EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (Gabrix)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798910985&sign=6842934347fa29234bd63492a50445e9
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798914586&sign=41808bd76f187a20b986147d2e4ef9c5
 #EXTGRP:Spanish La Liga
 #EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -77,12 +28,24 @@ https://play.hystreamer.com/live/5011524.m3u8?expire=1798911083&sign=43b8af7cd9e
 #EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Eibar vs Real Sociedad B (Bang Jarot)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798910981&sign=f90454cc98cb803babeaebdae140413d
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798914582&sign=21429d94329201a2d04ae3d7275f723b
 #EXTGRP:Spanish Segunda Division
 #EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Eibar vs Real Sociedad B (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011526.m3u8?expire=1798911322&sign=1998941ae3237c4b7f2b4b094e372f0c
+
+#----- Malaysian Super League -----
+#EXTGRP:Malaysian Super League
+#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Selangor FC vs Kelantan Red Warrior (Queeny)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010881.m3u8?expire=1798911833&sign=c2fb32d2f7b5989fb2846181763d669a
+#EXTGRP:Malaysian Super League
+#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Selangor FC vs Kelantan Red Warrior (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011527.m3u8?expire=1798911437&sign=1de6477739e34ecdb3ea0f1017e9f6c5
 
 #----- Qatar Amir Cup -----
 
@@ -113,6 +76,33 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798912134&sign=93ef8ca08be
 https://play.hystreamer.com/live/5011528.m3u8?expire=1798911334&sign=84c507dd30da3ffdf5ba584c51069cc5
 
 #----- Italian Campionato Primavera 1 -----
+
+#----- English Premier League -----
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arsenal vs Ipswich Town (Bang Doel)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011530.m3u8?expire=1798914420&sign=b26ef326dbd7b6e1a311cc1220ddb600
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arsenal vs Ipswich Town (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798913598&sign=61c829b775c004cd5733c6efbf0e081c
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arsenal vs Ipswich Town (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798914627&sign=cfa3a1f4f80477b18ef92b54e2f559b7
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011529.m3u8?expire=1798914325&sign=4b4a4b1f2573d46713b1597bb313cf0c
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sunderland vs Hull City (Mang Ujang)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798914377&sign=0be1a516d511d98e1526f2cd5fca21f1
 
 #----- French Ligue 1 -----
 
