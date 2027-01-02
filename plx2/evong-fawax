@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Espanyol vs FC Barcelona --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Espanyol vs FC Barcelona --- CH 1 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.59/hls/HYHYHYA.m3u8
+#EXTINF:-1 tvg-name="Espanyol vs FC Barcelona --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Espanyol vs FC Barcelona --- CH 2 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565685_gqzm.m3u8?auth_key=1798922793-0-0-5ff2f4c728632120007ca5328d7cdbda&token=e30c2b76603d9d25&device=4&platform=rrty
 #EXTINF:-1 tvg-name="Darts PDC World Championship 03:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Darts",Darts PDC World Championship 03:45 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -13,7 +23,7 @@ http://193.47.62.41/hls/ITTTAAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549202_gqzm.m3u8?auth_key=1798920921-0-0-9a3d9e7f237abdb12352c3c54d7c1fe8&token=bc23930769879c9c&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549202_gqzm.m3u8?auth_key=1798922671-0-0-cad3ee760fe0a3433721fde010e07c50&token=0536095b2a5a304a&device=4&platform=rrty
 #EXTINF:-1 tvg-name="Charlotte Hornets vs Cleveland Cavaliers --- CH 1 02:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Charlotte Hornets vs Cleveland Cavaliers --- CH 1 02:00 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -24,6 +34,61 @@ http://193.47.62.41/hls/ITTTA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://live-ng.kinescopecdn.net/b3172921-5e1a-4243-94ff-ce7a8a6ae103/master.m3u8
+#EXTINF:-1 tvg-name="Granada CF vs Almeria 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Spanish Segunda Liga",Granada CF vs Almeria 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ITTTAAAAQQQ.m3u8
+#EXTINF:-1 tvg-name="Troyes vs Rennes --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",Troyes vs Rennes --- CH 1 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/G777AAA.m3u8
+#EXTINF:-1 tvg-name="Troyes vs Rennes --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",Troyes vs Rennes --- CH 2 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550975_gqzm.m3u8?auth_key=1798922919-0-0-5fb35cc0393d19e05a97648d84c82320&token=fb4871cab80550ad&device=4&platform=rrty
+#EXTINF:-1 tvg-name="Toulouse vs Angers --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",Toulouse vs Angers --- CH 1 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/G777AA.m3u8
+#EXTINF:-1 tvg-name="Toulouse vs Angers --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",Toulouse vs Angers --- CH 2 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550974_gqzm.m3u8?auth_key=1798922919-0-0-497ad775676eab56d150ccea398cd0e7&token=d999a5e114d7edb2&device=4&platform=rrty
+#EXTINF:-1 tvg-name="AS Monaco vs Nice --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",AS Monaco vs Nice --- CH 1 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/G777A.m3u8
+#EXTINF:-1 tvg-name="AS Monaco vs Nice --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",AS Monaco vs Nice --- CH 2 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550972_gqzm.m3u8?auth_key=1798922919-0-0-15f274eb21607f14cb220ce8311b39e1&token=a778d1611a01849f&device=4&platform=rrty
+#EXTINF:-1 tvg-name="Lorient vs Auxerre --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",Lorient vs Auxerre --- CH 1 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/G777.m3u8
+#EXTINF:-1 tvg-name="Lorient vs Auxerre --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Ligue 1 France",Lorient vs Auxerre --- CH 2 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550971_gqzm.m3u8?auth_key=1798922919-0-0-316937726ba1b76c9be12bc7ac69be07&token=3447ecc205dea16c&device=4&platform=rrty
+#EXTINF:-1 tvg-name="Aviron Bayonnais vs Stade Toulousain 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="France Rugby Top14",Aviron Bayonnais vs Stade Toulousain 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ITTTAAAAQQ.m3u8
+#EXTINF:-1 tvg-name="IR Tanger vs COD Meknes 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Morocco Botola Pro",IR Tanger vs COD Meknes 04:00 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ITTTAAAAQ.m3u8
 #EXTINF:-1 tvg-name="Leinster vs Ulster 03:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Leinster vs Ulster 03:45 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -84,85 +149,6 @@ http://193.47.62.59/hls/NNN666AAAQQA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.59/hls/NNN666AAAQA.m3u8
-#EXTINF:-1 tvg-name="Real Sociedad vs Osasuna --- CH 1 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Real Sociedad vs Osasuna --- CH 1 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/UF666A.m3u8
-#EXTINF:-1 tvg-name="Real Sociedad vs Osasuna --- CH 2 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Spanish La Liga",Real Sociedad vs Osasuna --- CH 2 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565691_gqzm.m3u8?auth_key=1798919921-0-0-6cad80d5ab5b636941be049566277faa&token=5b33b7d23d9d49ca&device=4&platform=rrty
-#EXTINF:-1 tvg-name="Valladolid vs Burgos CF 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Spanish Segunda Liga",Valladolid vs Burgos CF 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/UF666.m3u8
-#EXTINF:-1 tvg-name="Newcastle Red Bulls vs Harlequins 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="English Premiership Rugby",Newcastle Red Bulls vs Harlequins 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/JV555AAAAA.m3u8
-#EXTINF:-1 tvg-name="Leicester Tigers vs Exeter Chiefs 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="English Premiership Rugby",Leicester Tigers vs Exeter Chiefs 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/JV555AA.m3u8
-#EXTINF:-1 tvg-name="Edinburgh vs Benetton 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Edinburgh vs Benetton 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/JV555AAAA.m3u8
-#EXTINF:-1 tvg-name="Cardiff Rugby vs Ospreys 01:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Cardiff Rugby vs Ospreys 01:30 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/JV555AAA.m3u8
-#EXTINF:-1 tvg-name="Connacht vs Munster 01:15 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="United Rugby Championship",Connacht vs Munster 01:15 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.59/hls/JV555A.m3u8
-#EXTINF:-1 tvg-name="Wisconsin vs Oklahoma 01:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Wisconsin vs Oklahoma 01:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/KR555.m3u8
-#EXTINF:-1 tvg-name="Vaxjo vs HV 71 01:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Vaxjo vs HV 71 01:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/KR555AAAA.m3u8
-#EXTINF:-1 tvg-name="Skelleftea vs Orebro 01:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Skelleftea vs Orebro 01:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/KR555AAA.m3u8
-#EXTINF:-1 tvg-name="Rogle vs Brynas 01:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Rogle vs Brynas 01:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/KR555AA.m3u8
-#EXTINF:-1 tvg-name="Linkoping vs Frolunda 01:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2129848037245657088/pwGvpq2C.jpg" group-title="Sweden Hockey SHL",Linkoping vs Frolunda 01:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/KR555A.m3u8
-#EXTINF:-1 tvg-name="Mora vs AIK 01:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2138383349232103424/2r1EPAhd.png" group-title="Sweden HockeyAllsvenskan",Mora vs AIK 01:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.50/hls/IIII.m3u8
-#EXTINF:-1 tvg-name="Germany U20 vs Norway U20 00:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Hockey World Cup U20",Germany U20 vs Norway U20 00:00 WITA
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://193.47.62.55/hls/J999AAAQ.m3u8
-#EXTINF:-1 tvg-name="Espanyol vs FC Barcelona --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Upcoming",Espanyol vs FC Barcelona --- CH 1 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Espanyol vs FC Barcelona --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Upcoming",Espanyol vs FC Barcelona --- CH 2 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Sporting Lisbon vs Santa Clara --- CH 1 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Upcoming",Sporting Lisbon vs Santa Clara --- CH 1 04:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Sporting Lisbon vs Santa Clara --- CH 2 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Upcoming",Sporting Lisbon vs Santa Clara --- CH 2 04:30 WITA
@@ -172,28 +158,6 @@ https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Czech Republic U20 vs Sweden U20 --- CH 1 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Czech Republic U20 vs Sweden U20 --- CH 1 04:30 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Czech Republic U20 vs Sweden U20 --- CH 2 04:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg" group-title="Upcoming",Czech Republic U20 vs Sweden U20 --- CH 2 04:30 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Granada CF vs Almeria 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="Upcoming",Granada CF vs Almeria 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Troyes vs Rennes --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",Troyes vs Rennes --- CH 1 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Troyes vs Rennes --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",Troyes vs Rennes --- CH 2 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Toulouse vs Angers --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",Toulouse vs Angers --- CH 1 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Toulouse vs Angers --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",Toulouse vs Angers --- CH 2 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="AS Monaco vs Nice --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",AS Monaco vs Nice --- CH 1 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="AS Monaco vs Nice --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",AS Monaco vs Nice --- CH 2 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Lorient vs Auxerre --- CH 1 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",Lorient vs Auxerre --- CH 1 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Lorient vs Auxerre --- CH 2 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="Upcoming",Lorient vs Auxerre --- CH 2 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Aviron Bayonnais vs Stade Toulousain 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Upcoming",Aviron Bayonnais vs Stade Toulousain 04:00 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="IR Tanger vs COD Meknes 04:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Upcoming",IR Tanger vs COD Meknes 04:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
 #EXTINF:-1 tvg-name="Snooker Championship League --- Table 1 19:00 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Upcoming",Snooker Championship League --- Table 1 19:00 WITA
 https://bandeltv.xyz/film/waitng_event_gemini.mp4
