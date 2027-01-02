@@ -1,4 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Tour de Ski World Cup 17:25 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Tour de Ski",Tour de Ski World Cup 17:25 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/HNNN.m3u8
 #EXTINF:-1 tvg-name="Alpine Skiing World Cup Slovenia 16:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Cross-country skiing",Alpine Skiing World Cup Slovenia 16:45 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -29,5 +34,3 @@ http://193.47.62.55/hls/bbbbAAA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-name="Tour de Ski World Cup 17:25 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Upcoming",Tour de Ski World Cup 17:25 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
