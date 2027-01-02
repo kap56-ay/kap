@@ -1,11 +1,4 @@
 #EXTM3U
-#----- Italian Serie A -----
-#EXTGRP:Italian Serie A
-#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", AS Roma vs Frosinone (Queeny)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010881.m3u8?expire=1798930585&sign=97cd0e625b7775c4919fff1df6315570
-
 #----- English Premier League -----
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Gabrix)
@@ -21,7 +14,7 @@ https://play.hystreamer.com/live/5011534.m3u8?expire=1798930390&sign=75b3c67d455
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Bang Jali)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798928003&sign=794ceb16934305fe252040d03eb13a04
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798931604&sign=c2a6ac50ccd053f2733981e49ba0538c
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -33,7 +26,7 @@ https://play.hystreamer.com/live/5010868.m3u8?expire=1798930758&sign=03bc84967b1
 #EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Sociedad vs CA Osasuna (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011536.m3u8?expire=1798927387&sign=04abc7acb56e7ced5da1507e1d23b764
+https://play.hystreamer.com/live/5011536.m3u8?expire=1798930988&sign=e7eb8a81ce542131f5b1549d726fbb60
 #EXTGRP:Spanish La Liga
 #EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Sociedad vs CA Osasuna (Bang Ucok)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -60,11 +53,13 @@ https://play.hystreamer.com/live/5011360.m3u8?expire=1798928990&sign=291142c5b2d
 #EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Valladolid CF vs Burgos CF (Nandez)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007291.m3u8?expire=1798928075&sign=92e610ca3a339246489e3e4f0d750bcf
+https://play.hystreamer.com/live/5007291.m3u8?expire=1798931676&sign=5f25cd67351367b1b241803c61a1b0bf
 
 #----- French Ligue 2 -----
 
 #----- The Botola Pro -----
+
+#----- Italian Serie A -----
 
 #----- French Ligue 1 -----
 
