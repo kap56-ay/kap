@@ -1,24 +1,10 @@
 #EXTM3U
-#----- Italian Campionato Primavera 1 -----
-
-#----- Chinese Hong Kong Premier League -----
-#EXTGRP:Chinese Hong Kong Premier League
-#EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kowloon City vs Sha Tin (Mochi)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010599.m3u8?expire=1798904051&sign=98300852c36c071325d1dce334e5204f
-#EXTGRP:Chinese Hong Kong Premier League
-#EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kowloon City vs Sha Tin (Wak Bob)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011519.m3u8?expire=1798904323&sign=8fd89ef0ed495dd796c0fc3ebd673fe9
-
 #----- Cambodian Premier League -----
 #EXTGRP:Cambodian Premier League
 #EXTINF:-1 group-title="Cambodian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Nagaworld FC vs Tiffy Army FC (Bang Gondrong)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798901328&sign=18a496f055e400e9e3e7f1d1e93a61ed
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798904929&sign=dca3a328162c27903927fbbc1fc5ad0a
 #EXTGRP:Cambodian Premier League
 #EXTINF:-1 group-title="Cambodian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Life FC vs Moi Kompong Dewa (Skyee)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -62,14 +48,26 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798901992&sign=9566cb5d541
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cagliari vs Genoa (Bang Rolly)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798901924&sign=aca46de29ad4ba717f178d24c447071d
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798905524&sign=901e7817744785fcc25447e8d743b2b2
+
+#----- Italian Campionato Primavera 1 -----
 
 #----- Malaysian Super League -----
+#EXTGRP:Malaysian Super League
+#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011521.m3u8?expire=1798905045&sign=10ea10fea5de4f9404817e8f8f2d285d
 #EXTGRP:Malaysian Super League
 #EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Om Jon)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010876.m3u8?expire=1798902753&sign=6160f0c6b35cc9afa53084ec08462dc7
+#EXTGRP:Malaysian Super League
+#EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Mang Ujang)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798903348&sign=401351754370b2996e4fb482fa388015
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
@@ -77,6 +75,11 @@ https://play.hystreamer.com/live/5010876.m3u8?expire=1798902753&sign=6160f0c6b35
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011522.m3u8?expire=1798904554&sign=9f8c33d74401dff613a93f5e22be41fd
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brighton Hove Albion vs Manchester United (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798902795&sign=6ad16bbc42c2b634c530ce0eddefdbbf
 
 #----- Spanish La Liga -----
 
