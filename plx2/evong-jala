@@ -22,6 +22,11 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798878826&sign=b1e44ad9324
 https://play.hystreamer.com/live/5010867.m3u8?expire=1798878840&sign=a42545a523c84e90e7b6c6face7509fd
 
 #----- Australia W-League -----
+#EXTGRP:Australia W-League
+#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC Women vs Brisbane Roar Women (Wak Simon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011515.m3u8?expire=1798880486&sign=82b9bb878cf39175806575fc7efef702
 
 #----- Chinese Hong Kong Premier League -----
 
