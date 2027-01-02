@@ -16,7 +16,7 @@ https://play.hystreamer.com/live/5008079.m3u8?expire=1798903986&sign=cbba6401966
 #EXTINF:-1 group-title="Vietnam National Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Song Lam Nghe An vs PVF-CAND FC (Bang Jarot)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798903776&sign=00b3bb28d79100740aaa6b74c4ead919
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798907379&sign=a0b55251026d5583a83326c693b07297
 #EXTGRP:Vietnam National Cup
 #EXTINF:-1 group-title="Vietnam National Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho (Mimi)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -67,7 +67,9 @@ https://play.hystreamer.com/live/5010876.m3u8?expire=1798906354&sign=67c920417a6
 #EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Mang Ujang)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007611.m3u8?expire=1798903348&sign=401351754370b2996e4fb482fa388015
+https://play.hystreamer.com/live/5007611.m3u8?expire=1798906950&sign=ff26536a571b50c51d7c355fb463f9fe
+
+#----- Scottish Premiership -----
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
@@ -92,6 +94,11 @@ https://play.hystreamer.com/live/5009850.m3u8?expire=1798906395&sign=b96467f4410
 https://play.hystreamer.com/live/5010868.m3u8?expire=1798905622&sign=c59f70349e832b36b2ee618c1a64c4d0
 
 #----- Spanish La Liga -----
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798907385&sign=affcd352e5137256ecb32d418f23426d
 
 #----- Spanish Segunda Division -----
 
