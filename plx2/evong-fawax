@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Alpine Skiing World Cup Slovenia 16:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Cross-country skiing",Alpine Skiing World Cup Slovenia 16:45 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbbAA.m3u8
+#EXTINF:-1 tvg-name="Sydney FC vs Brisbane Roar 16:40 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Australia A-League",Sydney FC vs Brisbane Roar 16:40 WITA
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
+#EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://193.47.62.55/hls/bbbb.m3u8
 #EXTINF:-1 tvg-name="Adelaide vs South East Melbourne 16:30 WITA" tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Basketball NBL",Adelaide vs South East Melbourne 16:30 WITA
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
@@ -39,7 +49,3 @@ http://193.47.62.55/hls/bbbbA.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
 #EXTVLCOPT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-name="Alpine Skiing World Cup Slovenia 16:45 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Upcoming",Alpine Skiing World Cup Slovenia 16:45 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
-#EXTINF:-1 tvg-name="Sydney FC vs Brisbane Roar 16:40 WITA" tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Upcoming",Sydney FC vs Brisbane Roar 16:40 WITA
-https://bandeltv.xyz/film/waitng_event_gemini.mp4
