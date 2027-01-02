@@ -23,7 +23,7 @@ https://play.hystreamer.com/live/5010883.m3u8?expire=1798930823&sign=9203f45543a
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Monza vs AC Milan (KOJIL)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011524.m3u8?expire=1798929089&sign=32e85acd7e93b138d8c05aadda93f104
+https://play.hystreamer.com/live/5011524.m3u8?expire=1798932691&sign=3770a9c9a9dd2219a69e87c2b56a911c
 
 #----- French Ligue 1 -----
 #EXTGRP:French Ligue 1
@@ -31,6 +31,16 @@ https://play.hystreamer.com/live/5011524.m3u8?expire=1798929089&sign=32e85acd7e9
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010876.m3u8?expire=1798931832&sign=0a26fcb931b9fed2689a07410c6e281b
+#EXTGRP:French Ligue 1
+#EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", AS Monaco vs OGC Nice (Bang Wade)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011540.m3u8?expire=1798932864&sign=317c6f24c156651df4eaaff026dfb792
+#EXTGRP:French Ligue 1
+#EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Toulouse FC vs Angers SCO (Bang Tejo)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011521.m3u8?expire=1798930257&sign=a4be0d47780f1d8cb20e8d88e477cab6
 #EXTGRP:French Ligue 1
 #EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Troyes vs Stade Rennais FC (Bang Jarot)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
