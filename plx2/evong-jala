@@ -1,40 +1,4 @@
 #EXTM3U
-#----- United Arab Emirates Adnoc Pro-League -----
-
-#----- Spanish La Liga -----
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798914586&sign=41808bd76f187a20b986147d2e4ef9c5
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011525.m3u8?expire=1798914719&sign=7840af52e625124e5afb8240521e0c46
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (Bang Ucok)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010883.m3u8?expire=1798915023&sign=cdaf04123b8f9efeda1cc40cddaf5bd2
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Rayo Vallecano vs Atletico Madrid (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011524.m3u8?expire=1798914684&sign=9cc33f8be618df90c0a5b20d05e7b1ea
-
-#----- Spanish Segunda Division -----
-#EXTGRP:Spanish Segunda Division
-#EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Eibar vs Real Sociedad B (Bang Jarot)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798914582&sign=21429d94329201a2d04ae3d7275f723b
-#EXTGRP:Spanish Segunda Division
-#EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Eibar vs Real Sociedad B (Wak Bob)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011526.m3u8?expire=1798914925&sign=aa6d41ae7f8c2dae53464b9540439c92
-
 #----- Qatar Amir Cup -----
 
 #----- Saudi Professional League -----
@@ -56,7 +20,7 @@ https://play.hystreamer.com/live/5008079.m3u8?expire=1798914953&sign=7ee1d589926
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fiorentina vs Lazio (Bang Gondrong)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798912134&sign=93ef8ca08be35af6cd5ee9f5f142bd39
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798915736&sign=d116a8e2e535c0c292ab4a8fbbf741ca
 #EXTGRP:Italian Serie A
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fiorentina vs Lazio (ECA)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -64,6 +28,8 @@ https://play.hystreamer.com/live/5006865.m3u8?expire=1798912134&sign=93ef8ca08be
 https://play.hystreamer.com/live/5011528.m3u8?expire=1798914935&sign=5843e2e2a757309e7c525897c5467b20
 
 #----- Italian Campionato Primavera 1 -----
+
+#----- Scottish Premiership -----
 
 #----- English Premier League -----
 #EXTGRP:English Premier League
@@ -77,6 +43,11 @@ https://play.hystreamer.com/live/5011530.m3u8?expire=1798914420&sign=b26ef326dbd
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5009850.m3u8?expire=1798913598&sign=61c829b775c004cd5733c6efbf0e081c
 #EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arsenal vs Ipswich Town (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011524.m3u8?expire=1798914684&sign=9cc33f8be618df90c0a5b20d05e7b1ea
+#EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Arsenal vs Ipswich Town (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
@@ -87,6 +58,21 @@ https://play.hystreamer.com/live/5010868.m3u8?expire=1798914627&sign=cfa3a1f4f80
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011531.m3u8?expire=1798914806&sign=d4c90baf00cdeb6958c96b8e9a35751c
 #EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798914586&sign=41808bd76f187a20b986147d2e4ef9c5
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011532.m3u8?expire=1798916183&sign=e972a00f173770099d338273ef2dfb2e
+#EXTGRP:English Premier League
+#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798915023&sign=cdaf04123b8f9efeda1cc40cddaf5bd2
+#EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Joker)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
@@ -95,7 +81,7 @@ https://play.hystreamer.com/live/5011529.m3u8?expire=1798914325&sign=4b4a4b1f257
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Nottingham Forest vs Fulham (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011521.m3u8?expire=1798912249&sign=ab172160ac158d30ecbbcc03076f2f5f
+https://play.hystreamer.com/live/5011521.m3u8?expire=1798915853&sign=b59397d04f8637163faf5bb94c3010d5
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Nottingham Forest vs Fulham (Om Jon)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -111,6 +97,24 @@ https://play.hystreamer.com/live/5010881.m3u8?expire=1798915430&sign=c169513306a
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5007611.m3u8?expire=1798914377&sign=0be1a516d511d98e1526f2cd5fca21f1
+
+#----- English Football League One -----
+
+#----- English Football League Two -----
+
+#----- Spanish La Liga -----
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Levante vs Valencia CF (Bang Jarot)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798914582&sign=21429d94329201a2d04ae3d7275f723b
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Levante vs Valencia CF (Wak Bob)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011533.m3u8?expire=1798916201&sign=de338b55f9974ec321b7bc65b13320f0
+
+#----- Spanish Segunda Division -----
 
 #----- French Ligue 1 -----
 
