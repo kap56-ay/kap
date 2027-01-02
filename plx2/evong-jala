@@ -1,26 +1,4 @@
 #EXTM3U
-#----- Australia A-League -----
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wellington Phoenix vs Newcastle Jets (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798882516&sign=9b0c286ff8880dc497ced32a56139597
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wellington Phoenix vs Newcastle Jets (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798879560&sign=fe813c0a455eb511073fc751b442ea25
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wellington Phoenix vs Newcastle Jets (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798882426&sign=514f8bd691a7b507712deaf68ea31afb
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Wellington Phoenix vs Newcastle Jets (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798882441&sign=e160ca0c85ad541ceaa59d2e52a543e5
-
 #----- Guangdong Football Champions League -----
 
 #----- Australia W-League -----
@@ -29,8 +7,25 @@ https://play.hystreamer.com/live/5010867.m3u8?expire=1798882441&sign=e160ca0c85a
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011515.m3u8?expire=1798880486&sign=82b9bb878cf39175806575fc7efef702
+#EXTGRP:Australia W-League
+#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Canberra United Women vs Melbourne Victory Women (Robin Hood)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798882516&sign=9b0c286ff8880dc497ced32a56139597
+#EXTGRP:Australia W-League
+#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Canberra United Women vs Melbourne Victory Women (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798883720&sign=256ee40f495871c81b9a6aef8e4b5bfd
+#EXTGRP:Australia W-League
+#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Canberra United Women vs Melbourne Victory Women (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798883768&sign=52564545f9db74ccbcd5c3d283acbc0b
 
 #----- Chinese Hong Kong Premier League -----
+
+#----- Australia A-League -----
 
 #----- Vietnam National Cup -----
 
