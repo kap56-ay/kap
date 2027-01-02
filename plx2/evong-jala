@@ -1,28 +1,4 @@
 #EXTM3U
-#----- Italian Serie A -----
-#EXTGRP:Italian Serie A
-#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Torino vs Venezia (Bung Marco)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010882.m3u8?expire=1798916628&sign=c49dcd7405bbf04d32322d23b4a847c2
-#EXTGRP:Italian Serie A
-#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Torino vs Venezia (Skyee)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5008079.m3u8?expire=1798918554&sign=06c22cb8239031672c6a53b15f53d9e5
-#EXTGRP:Italian Serie A
-#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fiorentina vs Lazio (Bang Gondrong)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798915736&sign=d116a8e2e535c0c292ab4a8fbbf741ca
-#EXTGRP:Italian Serie A
-#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fiorentina vs Lazio (ECA)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011528.m3u8?expire=1798918535&sign=16eb6f30d5e03e2d50dd5f71f6d504ac
-
-#----- Italian Campionato Primavera 1 -----
-
 #----- Scottish Premiership -----
 
 #----- English Premier League -----
@@ -60,7 +36,7 @@ https://play.hystreamer.com/live/5010878.m3u8?expire=1798918187&sign=ca32b9d5bc4
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Bang Ras)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011532.m3u8?expire=1798916183&sign=e972a00f173770099d338273ef2dfb2e
+https://play.hystreamer.com/live/5011532.m3u8?expire=1798919784&sign=d307a01090c1f237fc0771af28f7dce8
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Liverpool vs Coventry City (Bang Ucok)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -75,7 +51,7 @@ https://play.hystreamer.com/live/5011529.m3u8?expire=1798917927&sign=7350dac81f9
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Nottingham Forest vs Fulham (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011521.m3u8?expire=1798915853&sign=b59397d04f8637163faf5bb94c3010d5
+https://play.hystreamer.com/live/5011521.m3u8?expire=1798919455&sign=d4d465771386e7dde6c59dca41627267
 #EXTGRP:English Premier League
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Nottingham Forest vs Fulham (Om Jon)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -106,11 +82,27 @@ https://play.hystreamer.com/live/5011360.m3u8?expire=1798918184&sign=fc74398be4a
 #EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Levante vs Valencia CF (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011533.m3u8?expire=1798916201&sign=de338b55f9974ec321b7bc65b13320f0
+https://play.hystreamer.com/live/5011533.m3u8?expire=1798919802&sign=f3c02f0c040e84ca1be262009788a2c5
 
 #----- Spanish Segunda Division -----
 
+#----- United Arab Emirates Adnoc Pro-League -----
+
 #----- French Ligue 1 -----
+#EXTGRP:French Ligue 1
+#EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Stade Brestois 29 vs Marseille (Bung Marco)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010882.m3u8?expire=1798919739&sign=d196413eb3e0c5173596b4c4608fa949
+#EXTGRP:French Ligue 1
+#EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Stade Brestois 29 vs Marseille (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798918554&sign=06c22cb8239031672c6a53b15f53d9e5
+
+#----- The Botola Pro -----
+
+#----- Italian Serie A -----
 
 #----- Portuguese Primeria Liga -----
 
