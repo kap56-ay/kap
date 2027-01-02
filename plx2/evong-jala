@@ -1,18 +1,4 @@
 #EXTM3U
-#----- Chinese Hong Kong Premier League -----
-#EXTGRP:Chinese Hong Kong Premier League
-#EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Eastern District vs Lee Man (ECA)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011517.m3u8?expire=1798893805&sign=0f29b78330a1e45a6992b02d9f41deab
-
-#----- Australia W-League -----
-#EXTGRP:Australia W-League
-#EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", WS Wanderers Women vs Adelaide United Women (Mochi)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010599.m3u8?expire=1798890809&sign=7ccdf58d488f8f604ccd0bdaf2821256
-
 #----- Vietnam U19 Championship -----
 
 #----- Chinese Taiwan Mulan Football League -----
@@ -45,7 +31,9 @@ https://play.hystreamer.com/live/5011108.m3u8?expire=1798891748&sign=0ace9b7fe8c
 #EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Bang Rolly)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798890970&sign=0c94930f47b81320f3d9fb741c9bcf6f
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798894571&sign=a329a6d18b63c68dda58448dde42628a
+
+#----- Chinese Hong Kong Premier League -----
 
 #----- Vietnam National Cup -----
 
