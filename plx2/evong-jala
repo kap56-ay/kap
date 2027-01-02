@@ -1,34 +1,4 @@
 #EXTM3U
-#----- Bangladesh Premier League -----
-
-#----- Myanmar Professional League -----
-
-#----- Cambodian League 2 -----
-
-#----- Guangdong Football Champions League -----
-
-#----- Australia A-League -----
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Robin Hood)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798896925&sign=c0c5eb296f18704554c714dba4c45d97
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Bang Samson)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010871.m3u8?expire=1798896251&sign=63549764c1c313d37aaacea48fb3b126
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Kun Kun)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011108.m3u8?expire=1798895349&sign=ef9e9642ce2130a30274fa906c4f8c7a
-#EXTGRP:Australia A-League
-#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Bang Rolly)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010867.m3u8?expire=1798898172&sign=650115d5f15b1ed89e72053d298776da
-
 #----- Italian Campionato Primavera 1 -----
 
 #----- Chinese Hong Kong Premier League -----
@@ -36,16 +6,53 @@ https://play.hystreamer.com/live/5010867.m3u8?expire=1798898172&sign=650115d5f15
 #EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kowloon City vs Sha Tin (Mochi)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010599.m3u8?expire=1798896847&sign=c5c6835d67321cdfa9c209612adb695b
+https://play.hystreamer.com/live/5010599.m3u8?expire=1798900449&sign=f32318c2f13baef365b3c5e7545dfbb9
 #EXTGRP:Chinese Hong Kong Premier League
 #EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Kowloon City vs Sha Tin (Wak Bob)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011519.m3u8?expire=1798897120&sign=c52bfefdb89b94a662dca8f191030649
+https://play.hystreamer.com/live/5011519.m3u8?expire=1798900721&sign=67a9339b4ade27090d64dbcdf2696080
+
+#----- Cambodian Premier League -----
+#EXTGRP:Cambodian Premier League
+#EXTINF:-1 group-title="Cambodian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Nagaworld FC vs Tiffy Army FC (Bang Gondrong)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798901328&sign=18a496f055e400e9e3e7f1d1e93a61ed
+#EXTGRP:Cambodian Premier League
+#EXTINF:-1 group-title="Cambodian Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Life FC vs Moi Kompong Dewa (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798900384&sign=73f1489a39798c29b2eff24ee714df23
 
 #----- Vietnam National Cup -----
+#EXTGRP:Vietnam National Cup
+#EXTINF:-1 group-title="Vietnam National Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Song Lam Nghe An vs PVF-CAND FC (Bang Jarot)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798900172&sign=a9398de8407b04d31a6c2329b1fb6874
+#EXTGRP:Vietnam National Cup
+#EXTINF:-1 group-title="Vietnam National Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho (Mimi)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010454.m3u8?expire=1798900868&sign=8f69ee616065a3f7281ddc16dd3ff0d7
+#EXTGRP:Vietnam National Cup
+#EXTINF:-1 group-title="Vietnam National Cup" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bac Ninh vs Van Hien University (ECA)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011520.m3u8?expire=1798900796&sign=43032e8143f058ef8955103ea5288bb3
 
 #----- Italian Serie A -----
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cagliari vs Genoa (Kun Kun)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011108.m3u8?expire=1798901992&sign=9566cb5d5412065ea920646ad29ff999
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Cagliari vs Genoa (Bang Rolly)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010867.m3u8?expire=1798901924&sign=aca46de29ad4ba717f178d24c447071d
 
 #----- Malaysian Super League -----
 
