@@ -1,67 +1,63 @@
 #EXTM3U
-#----- English Premier League -----
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Gabrix)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010878.m3u8?expire=1798928988&sign=e41092fc79ab51f3e0192b67e96b1be0
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Joker)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011534.m3u8?expire=1798930390&sign=75b3c67d4556506e13ef7fdda350bbb6
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Bang Jali)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5009850.m3u8?expire=1798931604&sign=c2a6ac50ccd053f2733981e49ba0538c
-#EXTGRP:English Premier League
-#EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Bournemouth AFC vs Aston Villa (Bang Chellos)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798930758&sign=03bc84967b1ff097a8c500a4b084b1b0
-
-#----- Spanish La Liga -----
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Sociedad vs CA Osasuna (Bang Ras)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011536.m3u8?expire=1798930988&sign=e7eb8a81ce542131f5b1549d726fbb60
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Sociedad vs CA Osasuna (Bang Ucok)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010883.m3u8?expire=1798930823&sign=9203f45543a8024a65259c66b48c966e
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Sociedad vs CA Osasuna (Bang Doel)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011530.m3u8?expire=1798928825&sign=52908f60e76cbd3f7f42c258f5a7b376
-#EXTGRP:Spanish La Liga
-#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Sociedad vs CA Osasuna (KOJIL)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011524.m3u8?expire=1798929089&sign=32e85acd7e93b138d8c05aadda93f104
-
-#----- Spanish Segunda Division -----
-#EXTGRP:Spanish Segunda Division
-#EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Valladolid CF vs Burgos CF (Bang Jarot)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011360.m3u8?expire=1798928990&sign=291142c5b2d563830c80c69af2ccf7af
-#EXTGRP:Spanish Segunda Division
-#EXTINF:-1 group-title="Spanish Segunda Division" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Real Valladolid CF vs Burgos CF (Nandez)
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
-#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5007291.m3u8?expire=1798931676&sign=5f25cd67351367b1b241803c61a1b0bf
-
 #----- French Ligue 2 -----
 
 #----- The Botola Pro -----
 
 #----- Italian Serie A -----
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Monza vs AC Milan (Gabrix)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010878.m3u8?expire=1798932589&sign=a8a89e6004afa7b21da48e9464fe3ec0
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Monza vs AC Milan (Bang Ras)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011539.m3u8?expire=1798932475&sign=e712426b0bfedb40f2737da289b6f1a5
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Monza vs AC Milan (Bang Ucok)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010883.m3u8?expire=1798930823&sign=9203f45543a8024a65259c66b48c966e
+#EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Monza vs AC Milan (KOJIL)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011524.m3u8?expire=1798929089&sign=32e85acd7e93b138d8c05aadda93f104
 
 #----- French Ligue 1 -----
+#EXTGRP:French Ligue 1
+#EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Lorient vs AJ Auxerre (Om Jon)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010876.m3u8?expire=1798931832&sign=0a26fcb931b9fed2689a07410c6e281b
+#EXTGRP:French Ligue 1
+#EXTINF:-1 group-title="French Ligue 1" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Troyes vs Stade Rennais FC (Bang Jarot)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011360.m3u8?expire=1798932591&sign=d3111f539620b9a45d0dddb8aca19f83
+
+#----- Spanish La Liga -----
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", RCD Espanyol de Barcelona vs FC Barcelona (Joker)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011537.m3u8?expire=1798932145&sign=1add949a74aac01b25bd76fc18ed8344
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", RCD Espanyol de Barcelona vs FC Barcelona (Bang Doel)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011538.m3u8?expire=1798932433&sign=e9207cf13110fe85f7880a6ec9d16a5b
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", RCD Espanyol de Barcelona vs FC Barcelona (Bang Jali)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5009850.m3u8?expire=1798931604&sign=c2a6ac50ccd053f2733981e49ba0538c
+#EXTGRP:Spanish La Liga
+#EXTINF:-1 group-title="Spanish La Liga" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", RCD Espanyol de Barcelona vs FC Barcelona (Bang Chellos)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798932443&sign=d11284e8c5f68ac1bf28524a64902d97
 
 #----- Portuguese Primeria Liga -----
 
@@ -70,3 +66,5 @@ https://play.hystreamer.com/live/5007291.m3u8?expire=1798931676&sign=5f25cd67351
 #----- Vietnam National Cup -----
 
 #----- United Arab Emirates Adnoc Pro-League -----
+
+#----- Spanish Segunda Division -----
