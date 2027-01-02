@@ -11,7 +11,7 @@ https://play.hystreamer.com/live/5011515.m3u8?expire=1798884088&sign=70e669ab191
 #EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Canberra United Women vs Melbourne Victory Women (Robin Hood)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010885.m3u8?expire=1798882516&sign=9b0c286ff8880dc497ced32a56139597
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798886119&sign=5251c8281c1c70332efdb58ef3c9eb38
 #EXTGRP:Australia W-League
 #EXTINF:-1 group-title="Australia W-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Canberra United Women vs Melbourne Victory Women (Bang Samson)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -24,6 +24,11 @@ https://play.hystreamer.com/live/5010871.m3u8?expire=1798883720&sign=256ee40f495
 https://play.hystreamer.com/live/5010867.m3u8?expire=1798883768&sign=52564545f9db74ccbcd5c3d283acbc0b
 
 #----- Chinese Hong Kong Premier League -----
+#EXTGRP:Chinese Hong Kong Premier League
+#EXTINF:-1 group-title="Chinese Hong Kong Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Eastern District vs Lee Man (ECA)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5011517.m3u8?expire=1798886601&sign=afa1b427c285da89540997da3fcd11c3
 
 #----- Australia A-League -----
 
