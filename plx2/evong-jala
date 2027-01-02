@@ -4,7 +4,7 @@
 #EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Bang Tejo)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5011521.m3u8?expire=1798908647&sign=1ecf0200d276188c53c7126dbbbc2f6a
+https://play.hystreamer.com/live/5011521.m3u8?expire=1798912249&sign=ab172160ac158d30ecbbcc03076f2f5f
 #EXTGRP:Malaysian Super League
 #EXTINF:-1 group-title="Malaysian Super League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Melaka FC vs Terengganu FC (Om Jon)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
@@ -46,7 +46,7 @@ https://play.hystreamer.com/live/5009850.m3u8?expire=1798909995&sign=910016ca033
 #EXTINF:-1 group-title="English Premier League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Brighton Hove Albion vs Manchester United (Bang Chellos)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5010868.m3u8?expire=1798909222&sign=dc251597fe4da2acab88145076ed30b5
+https://play.hystreamer.com/live/5010868.m3u8?expire=1798912824&sign=b2cdc08c61192d9b4212de77e9583f13
 
 #----- United Arab Emirates Adnoc Pro-League -----
 
@@ -97,15 +97,22 @@ https://play.hystreamer.com/live/5011526.m3u8?expire=1798911322&sign=1998941ae32
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5010882.m3u8?expire=1798909424&sign=7f3ada67000e2484fdcc877ebb23c735
 #EXTGRP:Italian Serie A
+#EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Torino vs Venezia (Skyee)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5008079.m3u8?expire=1798911350&sign=272749023596172e79a4a9a0cdf0e470
+#EXTGRP:Italian Serie A
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fiorentina vs Lazio (Bang Gondrong)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
-https://play.hystreamer.com/live/5006865.m3u8?expire=1798908532&sign=e93d2497041a8af1c48968bb323bcb14
+https://play.hystreamer.com/live/5006865.m3u8?expire=1798912134&sign=93ef8ca08be35af6cd5ee9f5f142bd39
 #EXTGRP:Italian Serie A
 #EXTINF:-1 group-title="Italian Serie A" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Fiorentina vs Lazio (ECA)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
 #EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
 https://play.hystreamer.com/live/5011528.m3u8?expire=1798911334&sign=84c507dd30da3ffdf5ba584c51069cc5
+
+#----- Italian Campionato Primavera 1 -----
 
 #----- French Ligue 1 -----
 
