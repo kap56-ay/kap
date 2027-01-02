@@ -17,7 +17,25 @@ https://play.hystreamer.com/live/5010599.m3u8?expire=1798890809&sign=7ccdf58d488
 
 #----- Chinese Taiwan Mulan Football League -----
 
+#----- Bangladesh Premier League -----
+
+#----- Myanmar Professional League -----
+
+#----- Cambodian League 2 -----
+
+#----- Guangdong Football Champions League -----
+
 #----- Australia A-League -----
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Robin Hood)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010885.m3u8?expire=1798889720&sign=90e3f6c2bd87d98f42e09befe9a212e2
+#EXTGRP:Australia A-League
+#EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Bang Samson)
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
+#EXTVLCOPT:http-origin=https://jlbfpc.jlbfyh.com
+https://play.hystreamer.com/live/5010871.m3u8?expire=1798892651&sign=be06f8859d0386692ccd7db3be2f9994
 #EXTGRP:Australia A-League
 #EXTINF:-1 group-title="Australia A-League" tvg-logo="http://bandeltv.xyz/sc1980/2025/jalalive/jalalive.jpg", Sydney FC vs Brisbane Roar (Kun Kun)
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com
